@@ -73,7 +73,7 @@ def download(url: str, dst: Path) -> None:
         shutil.copyfileobj(r, f, 1024 * 1024)
 
 
-def build_portable(version: str, upstream_dir: Path, work: Path) -> Path:
+def build_portable(version: str, repo: str, upstream_dir: Path, work: Path) -> Path:
     rebranded = work / "LiquidGram.rebranded.exe"
     featured = work / "LiquidGram.exe"
 
@@ -81,6 +81,8 @@ def build_portable(version: str, upstream_dir: Path, work: Path) -> Path:
         sys.executable, ROOT / "tools" / "rebrand" / "patch.py",
         "--src", upstream_dir / "MawGram.exe",
         "--dst", rebranded,
+        "--version", version,
+        "--repo", repo,
     ])
     print(f"rebranded sha256 {sha256(rebranded)}")
 
@@ -145,7 +147,11 @@ def make_setup(version: str, app_dir: Path, dist: Path) -> Path:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--version", default="0.7.0", help="LiquidGram/MawGram version (default 0.7.0)")
+    ap.add_argument("--version", default="0.7.5", help="LiquidGram version (default 0.7.5)")
+    ap.add_argument("--mawgram-version", default="0.7.0",
+                    help="upstream MawGram version to download (default 0.7.0)")
+    ap.add_argument("--repo", default="icyzeNGH/LiquidGram",
+                    help="GitHub owner/repo baked into the updater (default icyzeNGH/LiquidGram)")
     ap.add_argument("--mawgram-zip", help="path to upstream MawGram-portable-x64.zip")
     ap.add_argument("--mawgram-url", help="custom URL for the upstream portable zip")
     ap.add_argument("--skip-portable", action="store_true", help="skip the portable zip")
@@ -154,6 +160,7 @@ def main() -> int:
     args = ap.parse_args()
 
     version = args.version
+    mawgram_version = args.mawgram_version
     work = ROOT / "build" / "work"
     cache = ROOT / "build" / "cache"
     dist = ROOT / "dist"
@@ -164,8 +171,8 @@ def main() -> int:
         if not upstream_zip.is_file():
             raise SystemExit(f"upstream zip not found: {upstream_zip}")
     else:
-        url = args.mawgram_url or DEFAULT_UPSTREAM_URL.format(version=version)
-        upstream_zip = cache / f"MawGram-{version}-portable-x64.zip"
+        url = args.mawgram_url or DEFAULT_UPSTREAM_URL.format(version=mawgram_version)
+        upstream_zip = cache / f"MawGram-{mawgram_version}-portable-x64.zip"
         if not upstream_zip.is_file():
             download(url, upstream_zip)
         else:
@@ -183,7 +190,7 @@ def main() -> int:
         raise SystemExit(f"expected one MawGram.exe in upstream zip, found {len(exes)}")
     upstream_dir = exes[0].parent
 
-    app_dir = build_portable(version, upstream_dir, work)
+    app_dir = build_portable(version, args.repo, upstream_dir, work)
 
     outputs: list[Path] = []
     if not args.skip_portable and not args.skip_zip:

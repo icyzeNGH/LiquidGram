@@ -1,5 +1,11 @@
 # -*- coding: utf-8 -*-
-"""Rebrand the portable MawGram 0.7.0 exe into LiquidGram.exe (no compilation)."""
+"""Rebrand the portable MawGram exe into LiquidGram.exe (no compilation).
+
+The patch is tied to the upstream MawGram build (currently 0.7.0).  The
+LiquidGram version (default 0.7.5) and the GitHub repository used by the
+built-in updater (default icyzeNGH/LiquidGram) are configurable so future
+LiquidGram releases can be cut without recompiling.
+"""
 import argparse
 import bisect
 import json
@@ -20,16 +26,41 @@ ap.add_argument("--tools-dir", default=os.path.join(os.path.dirname(os.path.absp
 ap.add_argument("--icon-dir", default=os.path.normpath(os.path.join(
     os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets", "icon")),
     help="directory with liquidgram.ico and liquidgram_256_post7.png")
+ap.add_argument("--version", default="0.7.5",
+                help="LiquidGram version written to the updater and version resource (default 0.7.5)")
+ap.add_argument("--repo", default="icyzeNGH/LiquidGram",
+                help="GitHub owner/repo used by the built-in updater (default icyzeNGH/LiquidGram)")
 args = ap.parse_args()
 
 SRC = args.src
 DST = args.dst
 TOOLS = args.tools_dir
 ICON = args.icon_dir
+VERSION = args.version
+REPO = args.repo
+
+if not re.fullmatch(r"\d+\.\d+\.\d+(?:\.\d+)?", VERSION):
+    raise SystemExit(f"bad --version: {VERSION!r} (expected X.Y.Z or X.Y.Z.W)")
+if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", REPO):
+    raise SystemExit(f"bad --repo: {REPO!r} (expected owner/name)")
 
 BASE = 0x140000000
 OLD = "MawGram"
 NEW = "LiquidGram"
+UPSTREAM_REPOS = ("metawka/MawGram", "mawwki/MawGram")
+
+
+def rebrand_text(text):
+    """MawGram -> LiquidGram plus repo/version redirects for updater strings."""
+    for old_repo in UPSTREAM_REPOS:
+        text = text.replace(old_repo, REPO)
+    # strings already rebranded from a previous LiquidGram release still carry
+    # the upstream GitHub owner (mawwki/LiquidGram, metawka/LiquidGram)
+    for old_owner in ("mawwki", "metawka"):
+        text = text.replace(old_owner + "/" + NEW, REPO)
+    text = text.replace(OLD, NEW)
+    text = text.replace("LiquidGram/0.7.0", f"LiquidGram/{VERSION}")
+    return text
 
 orig = open(SRC, "rb").read()
 data = bytearray(orig)
@@ -110,28 +141,35 @@ print("DefaultData: old units %d new units %d new rva %#x" % (dd_old_units, new_
 # ---------------------------------------------------------------------------
 # 2. UTF-16 literals
 # ---------------------------------------------------------------------------
-KEEP = {0, 27, 28, 29, 41, 42, 43, 44, 45, 47, 48, 76, 87}
-
-
 def full_lit_text(l):
     o = off(l["rva"])
     return orig[o:o + l["chars"] * 2].decode("utf-16-le")
 
 
-for i in KEEP:
-    assert OLD in full_lit_text(lits[i]), i
-repl = [l for i, l in enumerate(lits) if i not in KEEP and l["rva"] < 0x11600000]
+# The setup-asset check in the updater looks for a literal name prefix.  Our
+# release assets are versioned (LiquidGram-0.7.5-setup-x64.exe), so accept any
+# "LiquidGram-" prefixed .exe instead of the upstream "MawGram-setup-x64".
+SETUP_PREFIX_OLD = "MawGram-setup-x64"
+SETUP_PREFIX_NEW = "LiquidGram-"
+
+
+def lit_new_text(txt):
+    if txt == SETUP_PREFIX_OLD:
+        return SETUP_PREFIX_NEW
+    return rebrand_text(txt)
+
+
+repl = [l for l in lits if l["rva"] < 0x11600000]
 for i, l in enumerate(lits):
-    if l["rva"] < 0x11600000 and i not in KEEP:
+    if l["rva"] < 0x11600000:
         assert OLD in full_lit_text(l), (i, hex(l["rva"]))
-    if i in KEEP:
-        assert l["refs_ptr"] == [] and l["table_slot"] is None
-print("lits to replace:", len(repl), "keep:", len(KEEP), "rsrc lits:", sum(1 for l in lits if l["rva"] >= 0x11600000))
+print("lits to replace:", len(repl), "rsrc lits:", sum(1 for l in lits if l["rva"] >= 0x11600000))
 
 lit_map = {}
 for l in repl:
-    nt = full_lit_text(l).replace(OLD, NEW)
-    assert len(nt) == l["chars"] + 3 * full_lit_text(l).count(OLD)
+    old_text = full_lit_text(l)
+    nt = lit_new_text(old_text)
+    assert nt != old_text, (hex(l["rva"]), old_text)
     nb = nt.encode("utf-16-le") + b"\x00\x00"
     nrva = alloc(nb, 2)
     lit_map[l["rva"]] = (nrva, len(nt), nt)
@@ -244,11 +282,35 @@ for old_rva, sites in ASCII_SITES:
     e = orig.index(b"\x00", o)
     old_text = orig[o:e].decode("utf-8")
     assert OLD in old_text, (hex(old_rva), old_text)
-    nt = old_text.replace(OLD, NEW)
+    nt = rebrand_text(old_text)
+    assert nt != old_text, (hex(old_rva), old_text)
     nrva = alloc(nt.encode("utf-8") + b"\x00", 8)
     for s in sites:
         patch_disp32(s, nrva, expect_target=old_rva)
     print("  ascii %#x -> %#x (%d->%d) sites=%s" % (old_rva, nrva, len(old_text.encode()), len(nt.encode()), [hex(x) for x in sites]))
+
+# Presets catalog URL (ASCII, not part of the generic table because it also
+# carries a raw length immediate and a pointer to the end of the string).
+CAT_OLD = 0x7ECC250
+CAT_SITE = 0x565BAA
+CAT_END_SITE = 0x565BC4
+CAT_LEN_MOV = 0x565BB6
+co = off(CAT_OLD)
+ce = orig.index(b"\x00", co)
+cat_old_text = orig[co:ce].decode("utf-8")
+assert cat_old_text == "https://raw.githubusercontent.com/mawwki/MawGram/main/presets/catalog.json", cat_old_text
+cat_new_text = rebrand_text(cat_old_text)
+assert cat_new_text != cat_old_text
+cat_rva = alloc(cat_new_text.encode("utf-8") + b"\x00", 8)
+clo = off(CAT_LEN_MOV)
+assert orig[clo:clo + 2] == b"\x41\xb8", (hex(CAT_LEN_MOV), orig[clo:clo + 6].hex())
+cat_old_span = struct.unpack_from("<i", orig, clo + 2)[0]  # strlen + 1
+assert cat_old_span == len(cat_old_text) + 1, (cat_old_span, len(cat_old_text))
+cat_new_span = len(cat_new_text) + 1
+patch_disp32(CAT_SITE, cat_rva, expect_target=CAT_OLD)
+patch_disp32(CAT_END_SITE, cat_rva + cat_old_span, expect_target=CAT_OLD + cat_old_span)
+struct.pack_into("<i", data, clo + 2, cat_new_span)
+print("  ascii presets catalog %#x -> %#x (%r -> %r)" % (CAT_OLD, cat_rva, cat_old_text, cat_new_text))
 
 UTF8_STRINGS = [(0x7EC9070, 0x7EC8EF0), (0x7EC9368, 0x7EC8F88)]
 for old_rva, slot in UTF8_STRINGS:
@@ -256,7 +318,7 @@ for old_rva, slot in UTF8_STRINGS:
     e = orig.index(b"\x00", o)
     old_text = orig[o:e].decode("utf-8")
     assert OLD in old_text, (hex(old_rva), old_text)
-    nt = old_text.replace(OLD, NEW)
+    nt = rebrand_text(old_text)
     nrva = alloc(nt.encode("utf-8") + b"\x00", 8)
     so = off(slot)
     assert struct.unpack_from("<Q", orig, so)[0] == BASE + old_rva, hex(slot)
@@ -342,10 +404,27 @@ def modify_ver(n):
         n["value"] = nv
         n["wValueLength"] = len(nv) // 2
         print("  version %s: %r -> %r" % (n["key"], s, s.replace(OLD, NEW)))
+    elif n["key"] in ("FileVersion", "ProductVersion"):
+        s = n["value"].decode("utf-16-le").rstrip("\x00")
+        nv = (VER4 + "\x00").encode("utf-16-le")
+        n["value"] = nv
+        n["wValueLength"] = len(nv) // 2
+        print("  version %s: %r -> %r" % (n["key"], s, VER4))
     for c in n["children"]:
         modify_ver(c)
 
 
+parts = [int(x) for x in VERSION.split(".")]
+while len(parts) < 4:
+    parts.append(0)
+VER4 = ".".join(str(x) for x in parts)
+ver_ms = (parts[0] << 16) | parts[1]
+ver_ls = (parts[2] << 16) | parts[3]
+fv = bytearray(root["value"])
+assert len(fv) >= 52 and struct.unpack_from("<I", fv, 0)[0] == 0xFEEF04BD, fv[:8].hex()
+struct.pack_into("<IIII", fv, 8, ver_ms, ver_ls, ver_ms, ver_ls)
+root["value"] = bytes(fv)
+print("  fixed version info -> %s (%08x %08x)" % (VER4, ver_ms, ver_ls))
 modify_ver(root)
 ver_new = serialize_node(root)
 root2 = parse_node(ver_new, 0, len(ver_new))
@@ -356,6 +435,45 @@ assert struct.unpack_from("<I", orig, de_ver)[0] == VER_RVA
 assert struct.unpack_from("<I", orig, de_ver + 4)[0] == VER_SIZE
 struct.pack_into("<II", data, de_ver, ver_new_rva, len(ver_new))
 print("version info: %d -> %d bytes at rva %#x" % (VER_SIZE, len(ver_new), ver_new_rva))
+
+# ---------------------------------------------------------------------------
+# 4b. Updater version string + portable update PowerShell script
+# ---------------------------------------------------------------------------
+# kExteraBase ("0.7.0" at 0x7eb3cb8) is what the updater compares against and
+# what VersionText() reports.  It sits in an ASCII literal block, so overwrite
+# it in place (only same-length X.Y.Z versions are supported).
+if len(VERSION) != 5:
+    raise SystemExit("in-place updater version patch requires a 5-char X.Y.Z version, got %r" % VERSION)
+ko = off(0x7EB3CB8)
+assert orig[ko:ko + 6] == b"0.7.0\x00", orig[ko:ko + 6]
+data[ko:ko + 5] = VERSION.encode("ascii")
+print("  updater version (kExteraBase) 0.7.0 -> %s" % VERSION)
+
+# The portable-update PowerShell script is a single ASCII literal.  Instead of
+# relocating it (the block has no room to grow) rebrand it in place, keeping
+# the result no longer than the original, and fix the length immediate.
+PS_RVA = 0x7EB3F30
+PS_LEN = 0x2261
+PS_LEN_MOV = 0x2E5765C
+PS_SITE = 0x2E57662
+po = off(PS_RVA)
+ps_old = orig[po:po + PS_LEN]
+assert ps_old[-1] == 0 and ps_old.count(b"MawGram") == 2, ps_old.count(b"MawGram")
+ps_text = ps_old[:-1]
+ps_new = ps_text.replace(
+    b"MawGram did not close in time, files were not touched.",
+    b"LiquidGram did not close, files were not touched.",
+)
+ps_new = ps_new.replace(b"'MawGram.exe'", b"'LiquidGram.exe'")
+assert b"MawGram" not in ps_new and len(ps_new) <= len(ps_text), len(ps_new)
+assert ps_new != ps_text
+data[po:po + len(ps_new)] = ps_new
+data[po + len(ps_new):po + PS_LEN] = b"\x00" * (PS_LEN - len(ps_new))
+plo = off(PS_LEN_MOV)
+assert orig[plo:plo + 2] == b"\x41\xb8" and struct.unpack_from("<i", orig, plo + 2)[0] == PS_LEN
+struct.pack_into("<i", data, plo + 2, len(ps_new) + 1)
+patch_disp32(PS_SITE, PS_RVA, expect_target=PS_RVA)
+print("  updater PowerShell script rebranded in place: %d -> %d bytes" % (PS_LEN, len(ps_new) + 1))
 
 # ---------------------------------------------------------------------------
 # 5. RT_ICON images + group icon sizes
