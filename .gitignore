@@ -1,0 +1,14 @@
+# build outputs and local working directories
+/dist/
+/build/work/
+/build/cache/
+
+# never commit Telegram account data or local runtime files
+/tdata/
+*.log
+*.lnk
+
+# python
+__pycache__/
+*.pyc
+.venv/

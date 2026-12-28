@@ -1,0 +1,2509 @@
+[
+ {
+  "lit_rva": 130978080,
+  "lit_off": 130972448,
+  "chars": 43,
+  "delta": 0,
+  "site": 21645538,
+  "site_off": 21642466,
+  "bytes": "488d1537488406",
+  "first": "lea rdx, [rip + 0x6844837]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   21645529,
+   "r8d, 0x2b",
+   "41b82b000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x6844837] ; call 0x7287bf0 ; mov rax, rbx ; add rsp, 0x30 ; pop rbx",
+  "text": "https://github.com/metawka/MawGram/relea"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 21619394,
+  "site_off": 21616322,
+  "bytes": "488d1507b08406",
+  "first": "lea rdx, [rip + 0x684b007]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   21619388,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x684b007] ; lea rcx, [rbp - 8] ; call 0x7287bf0 ; nop  ; mov qword ptr [rsp + 0x30], 7",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 21619777,
+  "site_off": 21616705,
+  "bytes": "488d1588ae8406",
+  "first": "lea rdx, [rip + 0x684ae88]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   21619771,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x684ae88] ; lea rcx, [rbp - 8] ; call 0x7287bf0 ; nop  ; mov qword ptr [rsp + 0x30], 7",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 21620153,
+  "site_off": 21617081,
+  "bytes": "488d1510ad8406",
+  "first": "lea rdx, [rip + 0x684ad10]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   21620147,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x684ad10] ; lea rcx, [rbp - 8] ; call 0x7287bf0 ; nop  ; mov qword ptr [rsp + 0x30], 7",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 21620529,
+  "site_off": 21617457,
+  "bytes": "488d1598ab8406",
+  "first": "lea rdx, [rip + 0x684ab98]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   21620523,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x684ab98] ; lea rcx, [rbp - 8] ; call 0x7287bf0 ; nop  ; mov qword ptr [rsp + 0x30], 7",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 21923624,
+  "site_off": 21920552,
+  "bytes": "488d15a10b8006",
+  "first": "lea rdx, [rip + 0x6800ba1]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   21923618,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x6800ba1] ; lea rcx, [rbp - 0x41] ; call 0x7287bf0 ; lea rdx, [rbp - 0x41] ; mov edi, 0x41",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 42742925,
+  "site_off": 42739853,
+  "bytes": "488d153c5e4205",
+  "first": "lea rdx, [rip + 0x5425e3c]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   42742919,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x5425e3c] ; lea rcx, [rsp + 0x40] ; call 0x7287bf0 ; nop  ; mov r8d, 0x10",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 42743035,
+  "site_off": 42739963,
+  "bytes": "488d15ce5d4205",
+  "first": "lea rdx, [rip + 0x5425dce]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   42743029,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x5425dce] ; lea rcx, [rsp + 0x28] ; call 0x7287bf0 ; nop  ; mov r8d, 8",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 46699816,
+  "site_off": 46696744,
+  "bytes": "488d15a1fd0505",
+  "first": "lea rdx, [rip + 0x505fda1]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   46699810,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x505fda1] ; lea rcx, [rsp + 0x78] ; call 0x7287bf0 ; nop  ; mov ebx, 0x5c",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 47844114,
+  "site_off": 47841042,
+  "bytes": "488d15b787f404",
+  "first": "lea rdx, [rip + 0x4f487b7]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   47844108,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f487b7] ; lea rcx, [rbp - 0x40] ; call 0x7287bf0 ; nop  ; lea rdx, [rbp - 0x40]",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 48226323,
+  "site_off": 48223251,
+  "bytes": "488d15b6b2ee04",
+  "first": "lea rdx, [rip + 0x4eeb2b6]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48226317,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4eeb2b6] ; lea rcx, [rsp + 0x48] ; call 0x7287bf0 ; nop  ; mov rdx, qword ptr [rsp + 0x48]",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 48534060,
+  "site_off": 48530988,
+  "bytes": "488d159d00ea04",
+  "first": "lea rdx, [rip + 0x4ea009d]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48534054,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4ea009d] ; mov rbx, rcx ; call 0x7287bf0 ; mov rax, rbx ; add rsp, 0x30",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 48536041,
+  "site_off": 48532969,
+  "bytes": "488d15e0f8e904",
+  "first": "lea rdx, [rip + 0x4e9f8e0]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48536031,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e9f8e0] ; lea rcx, [rsp + 0x68] ; call 0x7287bf0 ; or edi, 0x60000 ; lea r15, [rsp + 0x68]",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 48579821,
+  "site_off": 48576749,
+  "bytes": "488d15dc4de904",
+  "first": "lea rdx, [rip + 0x4e94ddc]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48579815,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e94ddc] ; lea rcx, [rbp - 0x78] ; call 0x7287bf0 ; nop  ; bts edi, 0xe",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 49208683,
+  "site_off": 49205611,
+  "bytes": "488d155eb5df04",
+  "first": "lea rdx, [rip + 0x4dfb55e]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49208677,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4dfb55e] ; lea rcx, [rbp - 0x40] ; call 0x7287bf0 ; nop  ; lea rdx, [rbp - 0x40]",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 49527083,
+  "site_off": 49524011,
+  "bytes": "488d159ed9da04",
+  "first": "lea rdx, [rip + 0x4dad99e]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49527077,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4dad99e] ; lea rcx, [rbp + 0x58] ; call 0x7287bf0 ; bts esi, 0x15 ; lea rcx, [rbp + 0x58]",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 49834394,
+  "site_off": 49831322,
+  "bytes": "488d152f29d604",
+  "first": "lea rdx, [rip + 0x4d6292f]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49834388,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4d6292f] ; lea rcx, [rsp + 0x78] ; call 0x7287bf0 ; nop  ; mov rdx, qword ptr [rsp + 0x78]",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 61505602,
+  "site_off": 61502530,
+  "bytes": "488d1587122404",
+  "first": "lea rdx, [rip + 0x4241287]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   61505596,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4241287] ; lea rcx, [rbp - 0x70] ; call 0x7287bf0 ; nop  ; bts edi, 8",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 62675215,
+  "site_off": 62672143,
+  "bytes": "488d15ba391204",
+  "first": "lea rdx, [rip + 0x41239ba]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   62675209,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x41239ba] ; lea rcx, [rbp - 0x49] ; call 0x7287bf0 ; lea rdx, [rbp - 0x49] ; mov esi, 0xd",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 62792452,
+  "site_off": 62789380,
+  "bytes": "488d15c56f1004",
+  "first": "lea rdx, [rip + 0x4106fc5]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   62792446,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4106fc5] ; lea rcx, [rbp - 0x60] ; call 0x7287bf0 ; bts esi, 0x11 ; bts esi, 9",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978512,
+  "lit_off": 130972880,
+  "chars": 7,
+  "delta": 0,
+  "site": 64154141,
+  "site_off": 64151069,
+  "bytes": "488d15aca8fb03",
+  "first": "lea rdx, [rip + 0x3fba8ac]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   64154135,
+   "r8d, 7",
+   "41b807000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x3fba8ac] ; lea rcx, [rbp + 0xc0] ; call 0x7287bf0 ; nop  ; call 0x5082dc0",
+  "text": "MawGram"
+ },
+ {
+  "lit_rva": 130978528,
+  "lit_off": 130972896,
+  "chars": 12,
+  "delta": 0,
+  "site": 21619731,
+  "site_off": 21616659,
+  "bytes": "488d15c6ae8406",
+  "first": "lea rdx, [rip + 0x684aec6]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   21619725,
+   "r8d, 0xc",
+   "41b80c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x684aec6] ; lea rcx, [rbp - 0x38] ; call 0x7287bf0 ; nop  ; mov r8d, 7",
+  "text": "MawGram Link"
+ },
+ {
+  "lit_rva": 132012352,
+  "lit_off": 132006720,
+  "chars": 15,
+  "delta": 0,
+  "site": 37812729,
+  "site_off": 37809657,
+  "bytes": "488d15405f9d05",
+  "first": "lea rdx, [rip + 0x59d5f40]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   37812723,
+   "r8d, 0xf",
+   "41b80f000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x59d5f40] ; call 0x7287bf0 ; jmp 0x240fb7f ; mov rcx, rdx ; call 0x2af0",
+  "text": "Команда MawGram"
+ },
+ {
+  "lit_rva": 132012440,
+  "lit_off": 132006808,
+  "chars": 22,
+  "delta": 0,
+  "site": 37833668,
+  "site_off": 37830596,
+  "bytes": "488d15cd0d9d05",
+  "first": "lea rdx, [rip + 0x59d0dcd]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   37833662,
+   "r8d, 0x16",
+   "41b816000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x59d0dcd] ; lea rcx, [rsp + 0x70] ; call 0x7287bf0 ; nop  ; mov dword ptr [rsp + 0x28], r15d",
+  "text": "MawGram Supporter Gift"
+ },
+ {
+  "lit_rva": 132012496,
+  "lit_off": 132006864,
+  "chars": 41,
+  "delta": 0,
+  "site": 37834144,
+  "site_off": 37831072,
+  "bytes": "488d15290c9d05",
+  "first": "lea rdx, [rip + 0x59d0c29]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   37834138,
+   "r8d, 0x29",
+   "41b829000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x59d0c29] ; lea rcx, [rbp - 0x68] ; call 0x7287bf0 ; lea rdx, [rbp - 0x68] ; mov ebx, 0x11d",
+  "text": "Котик Комару • подарок от команды MawGra"
+ },
+ {
+  "lit_rva": 132012584,
+  "lit_off": 132006952,
+  "chars": 15,
+  "delta": 0,
+  "site": 37810115,
+  "site_off": 37807043,
+  "bytes": "488d155e6a9d05",
+  "first": "lea rdx, [rip + 0x59d6a5e]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   37810109,
+   "r8d, 0xf",
+   "41b80f000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x59d6a5e] ; lea rcx, [rsp + 0x70] ; call 0x7287bf0 ; nop  ; mov rdx, qword ptr [rsp + 0x70]",
+  "text": "Подарок MawGram"
+ },
+ {
+  "lit_rva": 132012632,
+  "lit_off": 132007000,
+  "chars": 29,
+  "delta": 0,
+  "site": 37816773,
+  "site_off": 37813701,
+  "bytes": "488d158c509d05",
+  "first": "lea rdx, [rip + 0x59d508c]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   37816767,
+   "r8d, 0x1d",
+   "41b81d000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x59d508c] ; lea rcx, [rbp + 0x20] ; call 0x7287bf0 ; lea rcx, [rbp + 0x20] ; mov ebx, 0x45",
+  "text": "Спасибо за поддержку MawGram!"
+ },
+ {
+  "lit_rva": 132012840,
+  "lit_off": 132007208,
+  "chars": 17,
+  "delta": 0,
+  "site": 37819312,
+  "site_off": 37816240,
+  "bytes": "488d1571479d05",
+  "first": "lea rdx, [rip + 0x59d4771]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   37819306,
+   "r8d, 0x11",
+   "41b811000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x59d4771] ; lea rcx, [rsp + 0x60] ; call 0x7287bf0 ; mov esi, 0x20 ; mov dword ptr [rsp + 0x58], esi",
+  "text": "Модерация MawGram"
+ },
+ {
+  "lit_rva": 132012840,
+  "lit_off": 132007208,
+  "chars": 17,
+  "delta": 0,
+  "site": 37822373,
+  "site_off": 37819301,
+  "bytes": "488d157c3b9d05",
+  "first": "lea rdx, [rip + 0x59d3b7c]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   37822367,
+   "r8d, 0x11",
+   "41b811000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x59d3b7c] ; call 0x7287bf0 ; nop  ; mov rax, qword ptr [rbx + 8] ; test rax, rax",
+  "text": "Модерация MawGram"
+ },
+ {
+  "lit_rva": 132013056,
+  "lit_off": 132007424,
+  "chars": 26,
+  "delta": 0,
+  "site": 37819884,
+  "site_off": 37816812,
+  "bytes": "488d150d469d05",
+  "first": "lea rdx, [rip + 0x59d460d]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   37819878,
+   "r8d, 0x1a",
+   "41b81a000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x59d460d] ; lea rcx, [rsp + 0x60] ; call 0x7287bf0 ; bts esi, 0xa ; mov rcx, r12",
+  "text": "Забанить в клиенте MawGram"
+ },
+ {
+  "lit_rva": 132013112,
+  "lit_off": 132007480,
+  "chars": 27,
+  "delta": 0,
+  "site": 37820003,
+  "site_off": 37816931,
+  "bytes": "488d15ce459d05",
+  "first": "lea rdx, [rip + 0x59d45ce]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   37819997,
+   "r8d, 0x1b",
+   "41b81b000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x59d45ce] ; lea rcx, [rsp + 0x60] ; call 0x7287bf0 ; bts esi, 0xb ; mov dword ptr [rsp + 0x58], esi",
+  "text": "Разбанить в клиенте MawGram"
+ },
+ {
+  "lit_rva": 132013280,
+  "lit_off": 132007648,
+  "chars": 57,
+  "delta": 0,
+  "site": 37820393,
+  "site_off": 37817321,
+  "bytes": "488d15f0449d05",
+  "first": "lea rdx, [rip + 0x59d44f0]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   37820387,
+   "r8d, 0x39",
+   "41b839000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x59d44f0] ; lea rcx, [rsp + 0x60] ; call 0x7287bf0 ; bts esi, 0xf ; or esi, 0x10",
+  "text": "Это бан только в клиенте MawGram, не бло"
+ },
+ {
+  "lit_rva": 132132352,
+  "lit_off": 132126720,
+  "chars": 18,
+  "delta": 0,
+  "site": 39666186,
+  "site_off": 39663114,
+  "bytes": "488d15efeb8205",
+  "first": "lea rdx, [rip + 0x582ebef]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   39666180,
+   "r8d, 0x12",
+   "41b812000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x582ebef] ; lea rcx, [rsp + 0x40] ; call 0x7287bf0 ; nop  ; mov qword ptr [rsp + 0x28], rsi",
+  "text": "Забанить в MawGram"
+ },
+ {
+  "lit_rva": 132373888,
+  "lit_off": 132368256,
+  "chars": 52,
+  "delta": 0,
+  "site": 42742863,
+  "site_off": 42739791,
+  "bytes": "488d152aa95705",
+  "first": "lea rdx, [rip + 0x557a92a]",
+  "call": "0x727a7e0",
+  "len_mov": [
+   42742856,
+   "r8, 0xffffffffffffffff",
+   "49c7c0ffffffff"
+  ],
+  "std": false,
+  "seq": "lea rdx, [rip + 0x557a92a] ; lea rcx, [rsp + 0x28] ; call 0x727a7e0 ; mov rcx, rax ; mov edi, 1",
+  "text": "MawGram - неофициальный клиент Telegram "
+ },
+ {
+  "lit_rva": 132685848,
+  "lit_off": 132680216,
+  "chars": 15,
+  "delta": 0,
+  "site": 46812310,
+  "site_off": 46809238,
+  "bytes": "488d157b531e05",
+  "first": "lea rdx, [rip + 0x51e537b]",
+  "call": "0x14860b0",
+  "len_mov": [
+   46812304,
+   "r8d, 0xf",
+   "41b80f000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x51e537b] ; lea rcx, [rip + 0xdeb556c] ; call 0x14860b0 ; lea rcx, [rip + 0x4ee01f0] ; call 0x7765564",
+  "text": "MawGram.MawGram"
+ },
+ {
+  "lit_rva": 132686448,
+  "lit_off": 132680816,
+  "chars": 11,
+  "delta": 0,
+  "site": 46810993,
+  "site_off": 46807921,
+  "bytes": "488d15f85a1e05",
+  "first": "lea rdx, [rip + 0x51e5af8]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   46810987,
+   "r8d, 0xb",
+   "41b80b000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x51e5af8] ; lea rcx, [rsp + 0x78] ; call 0x7287bf0 ; nop  ; lea rcx, [rsp + 0x60]",
+  "text": "MawGram.lnk"
+ },
+ {
+  "lit_rva": 132686448,
+  "lit_off": 132680816,
+  "chars": 11,
+  "delta": 0,
+  "site": 46813500,
+  "site_off": 46810428,
+  "bytes": "488d152d511e05",
+  "first": "lea rdx, [rip + 0x51e512d]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   46813494,
+   "r8d, 0xb",
+   "41b80b000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x51e512d] ; lea rcx, [rsp + 0x40] ; call 0x7287bf0 ; nop  ; lea rdx, [rsp + 0x40]",
+  "text": "MawGram.lnk"
+ },
+ {
+  "lit_rva": 132686736,
+  "lit_off": 132681104,
+  "chars": 19,
+  "delta": 0,
+  "site": 46815211,
+  "site_off": 46812139,
+  "bytes": "488d159e4b1e05",
+  "first": "lea rdx, [rip + 0x51e4b9e]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   46815205,
+   "r8d, 0x13",
+   "41b813000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x51e4b9e] ; lea rcx, [rsp + 0x38] ; call 0x7287bf0 ; nop  ; mov rcx, qword ptr [rdi]",
+  "text": "MawGram/MawGram.lnk"
+ },
+ {
+  "lit_rva": 132686776,
+  "lit_off": 132681144,
+  "chars": 16,
+  "delta": 0,
+  "site": 46813376,
+  "site_off": 46810304,
+  "bytes": "488d15f1521e05",
+  "first": "lea rdx, [rip + 0x51e52f1]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   46813370,
+   "r8d, 0x10",
+   "41b810000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x51e52f1] ; lea rcx, [rsp + 0x40] ; call 0x7287bf0 ; nop  ; lea rdx, [rsp + 0x40]",
+  "text": "MawGramAlpha.lnk"
+ },
+ {
+  "lit_rva": 132782656,
+  "lit_off": 132777024,
+  "chars": 12,
+  "delta": 0,
+  "site": 47749515,
+  "site_off": 47746443,
+  "bytes": "488d15ae801105",
+  "first": "lea rdx, [rip + 0x51180ae]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   47749509,
+   "r8d, 0xc",
+   "41b80c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x51180ae] ; lea rcx, [rbp - 0x51] ; call 0x7287bf0 ; nop  ; mov edx, 0x11",
+  "text": "/MawGram.ico"
+ },
+ {
+  "lit_rva": 132783440,
+  "lit_off": 132777808,
+  "chars": 12,
+  "delta": 0,
+  "site": 47749987,
+  "site_off": 47746915,
+  "bytes": "488d15e6811105",
+  "first": "lea rdx, [rip + 0x51181e6]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   47749981,
+   "r8d, 0xc",
+   "41b80c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x51181e6] ; lea rcx, [rbp - 0x51] ; call 0x7287bf0 ; or esi, 8 ; mov rcx, qword ptr [r14]",
+  "text": "/MawGram.lnk"
+ },
+ {
+  "lit_rva": 132783472,
+  "lit_off": 132777840,
+  "chars": 20,
+  "delta": 0,
+  "site": 47750099,
+  "site_off": 47747027,
+  "bytes": "488d1596811105",
+  "first": "lea rdx, [rip + 0x5118196]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   47750093,
+   "r8d, 0x14",
+   "41b814000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x5118196] ; lea rcx, [rbp - 0x51] ; call 0x7287bf0 ; or esi, 2 ; mov rcx, qword ptr [r14]",
+  "text": "/MawGram/MawGram.lnk"
+ },
+ {
+  "lit_rva": 132783680,
+  "lit_off": 132778048,
+  "chars": 49,
+  "delta": 0,
+  "site": 47752691,
+  "site_off": 47749619,
+  "bytes": "4c8d0546781105",
+  "first": "lea r8, [rip + 0x5117846]",
+  "call": "qword ptr [rip + 0xddc6c37]",
+  "len_mov": null,
+  "std": false,
+  "seq": "lea r8, [rip + 0x5117846] ; lea rdx, [rip + 0x4f6eadf] ; xor ecx, ecx ; call qword ptr [rip + 0xddc6c37] ; mov rcx, qword ptr [rbp + 0xf]",
+  "text": "ms-settings:defaultapps?registeredAppUse"
+ },
+ {
+  "lit_rva": 132792816,
+  "lit_off": 132787184,
+  "chars": 14,
+  "delta": 0,
+  "site": 47928542,
+  "site_off": 47925470,
+  "bytes": "488d150bed0e05",
+  "first": "lea rdx, [rip + 0x50eed0b]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   47928536,
+   "r8d, 0xe",
+   "41b80e000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50eed0b] ; lea rcx, [rbp + 0x2f] ; call 0x7287bf0 ; mov dword ptr [rbp - 0x49], 6 ; mov qword ptr [rdi], r14",
+  "text": "MawGramPlugins"
+ },
+ {
+  "lit_rva": 132792816,
+  "lit_off": 132787184,
+  "chars": 14,
+  "delta": 0,
+  "site": 50576601,
+  "site_off": 50573529,
+  "bytes": "488d151085e604",
+  "first": "lea rdx, [rip + 0x4e68510]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   50576595,
+   "r8d, 0xe",
+   "41b80e000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e68510] ; lea rcx, [rbp + 0x78] ; call 0x7287bf0 ; nop  ; lea rdx, [rbp + 0x78]",
+  "text": "MawGramPlugins"
+ },
+ {
+  "lit_rva": 132797232,
+  "lit_off": 132791600,
+  "chars": 1837,
+  "delta": 0,
+  "site": 47965493,
+  "site_off": 47962421,
+  "bytes": "488d15f46d0e05",
+  "first": "lea rdx, [rip + 0x50e6df4]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   47965487,
+   "r8d, 0x72d",
+   "41b82d070000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50e6df4] ; lea rcx, [rsp + 0x60] ; call 0x7287bf0 ; nop  ; mov rdx, rbx",
+  "text": "You are an expert security arbiter for M"
+ },
+ {
+  "lit_rva": 132797232,
+  "lit_off": 132791600,
+  "chars": 1837,
+  "delta": 634,
+  "site": 105959573,
+  "site_off": 105956501,
+  "bytes": "fe0d0f859901",
+  "first": "dec byte ptr [rip + 0x199850f]",
+  "call": "0x18cb650",
+  "len_mov": null,
+  "std": false,
+  "seq": "dec byte ptr [rip + 0x199850f] ; add byte ptr [rax], al ; mov rcx, rbp ; call 0x18cb650 ; movsd xmm0, qword ptr [r14]",
+  "text": "You are an expert security arbiter for M"
+ },
+ {
+  "lit_rva": 132813352,
+  "lit_off": 132807720,
+  "chars": 10,
+  "delta": 0,
+  "site": 48068894,
+  "site_off": 48065822,
+  "bytes": "488d1503190d05",
+  "first": "lea rdx, [rip + 0x50d1903]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48068888,
+   "r8d, 0xa",
+   "41b80a000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50d1903] ; lea rcx, [rsp + 0x40] ; call 0x7287bf0 ; nop  ; mov rax, qword ptr [rsi]",
+  "text": "MawGram AI"
+ },
+ {
+  "lit_rva": 132813352,
+  "lit_off": 132807720,
+  "chars": 10,
+  "delta": 0,
+  "site": 48070189,
+  "site_off": 48067117,
+  "bytes": "488d15f4130d05",
+  "first": "lea rdx, [rip + 0x50d13f4]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48070183,
+   "r8d, 0xa",
+   "41b80a000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50d13f4] ; lea rcx, [rbp] ; call 0x7287bf0 ; nop  ; mov rax, qword ptr [r12]",
+  "text": "MawGram AI"
+ },
+ {
+  "lit_rva": 132813352,
+  "lit_off": 132807720,
+  "chars": 10,
+  "delta": 0,
+  "site": 48105195,
+  "site_off": 48102123,
+  "bytes": "488d15368b0c05",
+  "first": "lea rdx, [rip + 0x50c8b36]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48105189,
+   "r8d, 0xa",
+   "41b80a000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50c8b36] ; lea rcx, [rsp + 0x30] ; call 0x7287bf0 ; nop  ; lea rcx, [rbx + 0x138]",
+  "text": "MawGram AI"
+ },
+ {
+  "lit_rva": 132813408,
+  "lit_off": 132807776,
+  "chars": 72,
+  "delta": 0,
+  "site": 48069055,
+  "site_off": 48065983,
+  "bytes": "488d159a180d05",
+  "first": "lea rdx, [rip + 0x50d189a]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48069049,
+   "r8d, 0x48",
+   "41b848000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50d189a] ; lea rcx, [rsp + 0x40] ; call 0x7287bf0 ; nop  ; lea rcx, [rbp - 0x40]",
+  "text": "\nОтвечает на вопросы и умеет менять темы"
+ },
+ {
+  "lit_rva": 132814112,
+  "lit_off": 132808480,
+  "chars": 47,
+  "delta": 0,
+  "site": 48094903,
+  "site_off": 48091831,
+  "bytes": "488d1562b60c05",
+  "first": "lea rdx, [rip + 0x50cb662]",
+  "call": "0x60bcd0",
+  "len_mov": [
+   48094897,
+   "r8d, 0x2f",
+   "41b82f000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50cb662] ; lea rcx, [rbp + 8] ; call 0x60bcd0 ; nop  ; mov r8, rax",
+  "text": "Расскажи кратко, чем ты можешь помочь в "
+ },
+ {
+  "lit_rva": 132822736,
+  "lit_off": 132817104,
+  "chars": 54,
+  "delta": 0,
+  "site": 48210412,
+  "site_off": 48207340,
+  "bytes": "488d15dd140b05",
+  "first": "lea rdx, [rip + 0x50b14dd]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48210406,
+   "r8d, 0x36",
+   "41b836000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50b14dd] ; lea rcx, [rbp - 0x50] ; call 0x7287bf0 ; nop  ; mov dword ptr [rsp + 0x20], 0x183",
+  "text": "https://api.github.com/repos/metawka/Maw"
+ },
+ {
+  "lit_rva": 132822848,
+  "lit_off": 132817216,
+  "chars": 55,
+  "delta": 0,
+  "site": 48210567,
+  "site_off": 48207495,
+  "bytes": "488d15b2140b05",
+  "first": "lea rdx, [rip + 0x50b14b2]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48210561,
+   "r8d, 0x37",
+   "41b837000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50b14b2] ; lea rcx, [rbp - 0x68] ; call 0x7287bf0 ; nop  ; mov dword ptr [rsp + 0x20], 0x810",
+  "text": "https://raw.githubusercontent.com/metawk"
+ },
+ {
+  "lit_rva": 132823104,
+  "lit_off": 132817472,
+  "chars": 45,
+  "delta": 0,
+  "site": 48217047,
+  "site_off": 48213975,
+  "bytes": "488d1562fc0a05",
+  "first": "lea rdx, [rip + 0x50afc62]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48217041,
+   "r8d, 0x2d",
+   "41b82d000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50afc62] ; lea rcx, [rbp + 7] ; call 0x7287bf0 ; nop  ; xor r8d, r8d",
+  "text": "https://github.com/mawwki/MawGram/api/ba"
+ },
+ {
+  "lit_rva": 132829968,
+  "lit_off": 132824336,
+  "chars": 57,
+  "delta": 0,
+  "site": 48327610,
+  "site_off": 48324538,
+  "bytes": "488d154f670905",
+  "first": "lea rdx, [rip + 0x509674f]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48327604,
+   "r8d, 0x39",
+   "41b839000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x509674f] ; lea rcx, [rsp + 0x58] ; call 0x7287bf0 ; nop  ; lea r9, [rbp + 0x50]",
+  "text": "MawGram AI предлагает отправить сообщени"
+ },
+ {
+  "lit_rva": 132831696,
+  "lit_off": 132826064,
+  "chars": 68,
+  "delta": 0,
+  "site": 48309170,
+  "site_off": 48306098,
+  "bytes": "488d1517b60905",
+  "first": "lea rdx, [rip + 0x509b617]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48309164,
+   "r8d, 0x44",
+   "41b844000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x509b617] ; lea rcx, [rbp - 9] ; call 0x7287bf0 ; nop  ; lea rcx, [rbp + 0x27]",
+  "text": "\n\nTo change ANY MawGram setting, include"
+ },
+ {
+  "lit_rva": 132831840,
+  "lit_off": 132826208,
+  "chars": 2101,
+  "delta": 0,
+  "site": 48309205,
+  "site_off": 48306133,
+  "bytes": "488d1584b60905",
+  "first": "lea rdx, [rip + 0x509b684]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48309199,
+   "r8d, 0x835",
+   "41b835080000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x509b684] ; lea rcx, [rbp - 0x21] ; call 0x7287bf0 ; nop  ; mov rdx, rbx",
+  "text": "You are MawGram AI — the full-powered bu"
+ },
+ {
+  "lit_rva": 132836048,
+  "lit_off": 132830416,
+  "chars": 39,
+  "delta": 0,
+  "site": 48309491,
+  "site_off": 48306419,
+  "bytes": "488d15d6c50905",
+  "first": "lea rdx, [rip + 0x509c5d6]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48309485,
+   "r8d, 0x27",
+   "41b827000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x509c5d6] ; lea rcx, [rbp + 0xf] ; call 0x7287bf0 ; nop  ; mov rdx, rbx",
+  "text": "\n\n=== Live MawGram Session Context ===\n"
+ },
+ {
+  "lit_rva": 132836928,
+  "lit_off": 132831296,
+  "chars": 71,
+  "delta": 0,
+  "site": 48269496,
+  "site_off": 48266424,
+  "bytes": "488d1581650a05",
+  "first": "lea rdx, [rip + 0x50a6581]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48269490,
+   "r8d, 0x47",
+   "41b847000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50a6581] ; lea rcx, [rsp + 0x48] ; call 0x7287bf0 ; bts edi, 0xb ; movsxd r8, r15d",
+  "text": "\n\n✓ Применено настроек MawGram: %1 (отка"
+ },
+ {
+  "lit_rva": 132838032,
+  "lit_off": 132832400,
+  "chars": 248,
+  "delta": 0,
+  "site": 48300387,
+  "site_off": 48297315,
+  "bytes": "488d1526f10905",
+  "first": "lea rdx, [rip + 0x509f126]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48300381,
+   "r8d, 0xf8",
+   "41b8f8000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x509f126] ; lea rcx, [rbp + 8] ; call 0x7287bf0 ; nop  ; lea rcx, [rbp + 0xd8]",
+  "text": "\n\nSandboxed MawGram config file in curre"
+ },
+ {
+  "lit_rva": 132840032,
+  "lit_off": 132834400,
+  "chars": 77,
+  "delta": 0,
+  "site": 48254894,
+  "site_off": 48251822,
+  "bytes": "488d15abaa0a05",
+  "first": "lea rdx, [rip + 0x50aaaab]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48254888,
+   "r8d, 0x4d",
+   "41b84d000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50aaaab] ; lea rcx, [rbp - 0x61] ; call 0x7287bf0 ; nop  ; mov rdi, rbx",
+  "text": "✓ Применено настроек MawGram: %1 (можно "
+ },
+ {
+  "lit_rva": 132840192,
+  "lit_off": 132834560,
+  "chars": 31,
+  "delta": 0,
+  "site": 48255049,
+  "site_off": 48251977,
+  "bytes": "488d15b0aa0a05",
+  "first": "lea rdx, [rip + 0x50aaab0]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48255043,
+   "r8d, 0x1f",
+   "41b81f000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50aaab0] ; lea rcx, [rbp - 0x61] ; call 0x7287bf0 ; nop  ; mov word ptr [rsp + 0x28], 0x20",
+  "text": "ИИ применил %1 настроек MawGram"
+ },
+ {
+  "lit_rva": 132852320,
+  "lit_off": 132846688,
+  "chars": 8,
+  "delta": 0,
+  "site": 48537901,
+  "site_off": 48534829,
+  "bytes": "488d152c890605",
+  "first": "lea rdx, [rip + 0x506892c]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48537895,
+   "r8d, 8",
+   "41b808000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x506892c] ; lea rcx, [rsp + 0x68] ; call 0x7287bf0 ; nop  ; lea rax, [rbp + 0x40]",
+  "text": "@MawGram"
+ },
+ {
+  "lit_rva": 132852320,
+  "lit_off": 132846688,
+  "chars": 8,
+  "delta": 0,
+  "site": 50777307,
+  "site_off": 50774235,
+  "bytes": "488d157e5de404",
+  "first": "lea rdx, [rip + 0x4e45d7e]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   50777301,
+   "r8d, 8",
+   "41b808000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e45d7e] ; lea rcx, [rsp + 0x58] ; call 0x7287bf0 ; nop  ; movzx r8d, byte ptr [rsp + 0x30]",
+  "text": "@MawGram"
+ },
+ {
+  "lit_rva": 132857264,
+  "lit_off": 132851632,
+  "chars": 78,
+  "delta": 0,
+  "site": 48584983,
+  "site_off": 48581911,
+  "bytes": "488d1592e40505",
+  "first": "lea rdx, [rip + 0x505e492]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48584977,
+   "r8d, 0x4e",
+   "41b84e000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x505e492] ; lea rcx, [rbp - 0x68] ; call 0x7287bf0 ; nop  ; mov rsi, qword ptr [rsp + 0x58]",
+  "text": "Установщик не обновил MawGram до %1. Поп"
+ },
+ {
+  "lit_rva": 132867760,
+  "lit_off": 132862128,
+  "chars": 16,
+  "delta": 0,
+  "site": 48587262,
+  "site_off": 48584190,
+  "bytes": "488d15ab040605",
+  "first": "lea rdx, [rip + 0x50604ab]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48587256,
+   "r8d, 0x10",
+   "41b810000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50604ab] ; lea rcx, [rbp + 0xb0] ; call 0x7287bf0 ; nop  ; lea rcx, [rbp + 0xc8]",
+  "text": "/MawGram/update/"
+ },
+ {
+  "lit_rva": 132868176,
+  "lit_off": 132862544,
+  "chars": 34,
+  "delta": 0,
+  "site": 48577967,
+  "site_off": 48574895,
+  "bytes": "488d159a2a0605",
+  "first": "lea rdx, [rip + 0x5062a9a]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48577961,
+   "r8d, 0x22",
+   "41b822000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x5062a9a] ; lea rcx, [rsp + 0x60] ; call 0x7287bf0 ; nop  ; mov r8d, r14d",
+  "text": "https://github.com/mawwki/MawGram/"
+ },
+ {
+  "lit_rva": 132868336,
+  "lit_off": 132862704,
+  "chars": 52,
+  "delta": 0,
+  "site": 48578802,
+  "site_off": 48575730,
+  "bytes": "488d15f7270605",
+  "first": "lea rdx, [rip + 0x50627f7]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48578796,
+   "r8d, 0x34",
+   "41b834000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50627f7] ; lea rcx, [rsp + 0x60] ; call 0x7287bf0 ; nop  ; or edi, 0x20",
+  "text": "https://github.com/mawwki/MawGram/releas"
+ },
+ {
+  "lit_rva": 132868464,
+  "lit_off": 132862832,
+  "chars": 17,
+  "delta": 0,
+  "site": 48579460,
+  "site_off": 48576388,
+  "bytes": "488d15e5250605",
+  "first": "lea rdx, [rip + 0x50625e5]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48579454,
+   "r8d, 0x11",
+   "41b811000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x50625e5] ; lea rcx, [rbp - 0x78] ; call 0x7287bf0 ; nop  ; bts edi, 0xa",
+  "text": "MawGram-setup-x64"
+ },
+ {
+  "lit_rva": 132868672,
+  "lit_off": 132863040,
+  "chars": 64,
+  "delta": 0,
+  "site": 48582923,
+  "site_off": 48579851,
+  "bytes": "488d152e190605",
+  "first": "lea rdx, [rip + 0x506192e]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48582917,
+   "r8d, 0x40",
+   "41b840000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x506192e] ; lea rcx, [rbp - 0x38] ; call 0x7287bf0 ; lea rdx, [rbp - 0x38] ; mov ebx, 0xd",
+  "text": "https://api.github.com/repos/mawwki/MawG"
+ },
+ {
+  "lit_rva": 132868816,
+  "lit_off": 132863184,
+  "chars": 59,
+  "delta": 0,
+  "site": 48582956,
+  "site_off": 48579884,
+  "bytes": "488d159d190605",
+  "first": "lea rdx, [rip + 0x506199d]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48582950,
+   "r8d, 0x3b",
+   "41b83b000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x506199d] ; lea rcx, [rbp - 0x70] ; call 0x7287bf0 ; lea rdx, [rbp - 0x70] ; mov ebx, 0x16",
+  "text": "https://api.github.com/repos/mawwki/MawG"
+ },
+ {
+  "lit_rva": 132869104,
+  "lit_off": 132863472,
+  "chars": 31,
+  "delta": 0,
+  "site": 48599819,
+  "site_off": 48596747,
+  "bytes": "488d15ded80505",
+  "first": "lea rdx, [rip + 0x505d8de]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48599813,
+   "r8d, 0x1f",
+   "41b81f000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x505d8de] ; mov rcx, rbx ; call 0x7287bf0 ; mov rax, rbx ; add rsp, 0x30",
+  "text": "Закрытие MawGram для установки…"
+ },
+ {
+  "lit_rva": 132869216,
+  "lit_off": 132863584,
+  "chars": 42,
+  "delta": 0,
+  "site": 48596188,
+  "site_off": 48593116,
+  "bytes": "488d157de70505",
+  "first": "lea rdx, [rip + 0x505e77d]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48596182,
+   "r8d, 0x2a",
+   "41b82a000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x505e77d] ; lea rcx, [rsp + 0x20] ; call 0x7287bf0 ; nop  ; lea rdx, [rsp + 0x38]",
+  "text": "https://github.com/mawwki/MawGram/releas"
+ },
+ {
+  "lit_rva": 132869312,
+  "lit_off": 132863680,
+  "chars": 49,
+  "delta": 0,
+  "site": 48590665,
+  "site_off": 48587593,
+  "bytes": "488d1570fd0505",
+  "first": "lea rdx, [rip + 0x505fd70]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48590659,
+   "r8d, 0x31",
+   "41b831000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x505fd70] ; lea rcx, [rbp + 7] ; call 0x7287bf0 ; nop  ; mov ebx, 5",
+  "text": "https://github.com/mawwki/MawGram/releas"
+ },
+ {
+  "lit_rva": 132869312,
+  "lit_off": 132863680,
+  "chars": 49,
+  "delta": 0,
+  "site": 48596364,
+  "site_off": 48593292,
+  "bytes": "488d152de70505",
+  "first": "lea rdx, [rip + 0x505e72d]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48596358,
+   "r8d, 0x31",
+   "41b831000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x505e72d] ; lea rcx, [rbp + 0x17] ; call 0x7287bf0 ; nop  ; mov ebx, 5",
+  "text": "https://github.com/mawwki/MawGram/releas"
+ },
+ {
+  "lit_rva": 132886576,
+  "lit_off": 132880944,
+  "chars": 19,
+  "delta": 0,
+  "site": 48998436,
+  "site_off": 48995364,
+  "bytes": "488d1505080005",
+  "first": "lea rdx, [rip + 0x5000805]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48998430,
+   "r8d, 0x13",
+   "41b813000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x5000805] ; lea rcx, [rbp + 0x410] ; call 0x7287bf0 ; nop  ; lea rdx, [rbp + 0x410]",
+  "text": "Mozilla/5.0 MawGram"
+ },
+ {
+  "lit_rva": 132892664,
+  "lit_off": 132887032,
+  "chars": 20,
+  "delta": 0,
+  "site": 48857959,
+  "site_off": 48854887,
+  "bytes": "488d158a440205",
+  "first": "lea rdx, [rip + 0x502448a]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   48857953,
+   "r8d, 0x14",
+   "41b814000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x502448a] ; lea rcx, [rsp + 0x48] ; call 0x7287bf0 ; nop  ; mov rdx, qword ptr [rsp + 0x48]",
+  "text": "Студия обоев MawGram"
+ },
+ {
+  "lit_rva": 132906072,
+  "lit_off": 132900440,
+  "chars": 27,
+  "delta": 0,
+  "site": 49071004,
+  "site_off": 49067932,
+  "bytes": "488d15b538ff04",
+  "first": "lea rdx, [rip + 0x4ff38b5]",
+  "call": "0x60bcd0",
+  "len_mov": [
+   49070998,
+   "r8d, 0x1b",
+   "41b81b000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4ff38b5] ; lea rcx, [rbp - 0x40] ; call 0x60bcd0 ; nop  ; mov r9b, 1",
+  "text": "Анимации интерфейса MawGram"
+ },
+ {
+  "lit_rva": 132906072,
+  "lit_off": 132900440,
+  "chars": 27,
+  "delta": 0,
+  "site": 49418219,
+  "site_off": 49415147,
+  "bytes": "488d1566ecf904",
+  "first": "lea rdx, [rip + 0x4f9ec66]",
+  "call": "0x60bcd0",
+  "len_mov": [
+   49418213,
+   "r8d, 0x1b",
+   "41b81b000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f9ec66] ; lea rcx, [rbp + 0x1ea0] ; call 0x60bcd0 ; mov rbx, rax ; movsd xmm2, qword ptr [r15 + 8]",
+  "text": "Анимации интерфейса MawGram"
+ },
+ {
+  "lit_rva": 132925408,
+  "lit_off": 132919776,
+  "chars": 25,
+  "delta": 0,
+  "site": 49309754,
+  "site_off": 49306682,
+  "bytes": "488d159fdffb04",
+  "first": "lea rdx, [rip + 0x4fbdf9f]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49309748,
+   "r8d, 0x19",
+   "41b819000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fbdf9f] ; lea rcx, [rbp + 0x140] ; call 0x7287bf0 ; nop  ; lea rdx, [rbp + 0x140]",
+  "text": "Mozilla/5.0 MawGram/0.7.0"
+ },
+ {
+  "lit_rva": 132942104,
+  "lit_off": 132936472,
+  "chars": 30,
+  "delta": 0,
+  "site": 49321095,
+  "site_off": 49318023,
+  "bytes": "488d158af4fb04",
+  "first": "lea rdx, [rip + 0x4fbf48a]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49321089,
+   "r8d, 0x1e",
+   "41b81e000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fbf48a] ; lea rcx, [rsp + 0x60] ; call 0x7287bf0 ; nop  ; mov rdx, qword ptr [rsp + 0x60]",
+  "text": "Стандартные живые обои MawGram"
+ },
+ {
+  "lit_rva": 132946984,
+  "lit_off": 132941352,
+  "chars": 23,
+  "delta": 0,
+  "site": 49383844,
+  "site_off": 49380772,
+  "bytes": "488d157d12fb04",
+  "first": "lea rdx, [rip + 0x4fb127d]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49383838,
+   "r8d, 0x17",
+   "41b817000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fb127d] ; lea rcx, [rsp + 0x40] ; call 0x7287bf0 ; nop  ; mov rbx, qword ptr [rbx + 8]",
+  "text": "Импорт настроек MawGram"
+ },
+ {
+  "lit_rva": 132947328,
+  "lit_off": 132941696,
+  "chars": 126,
+  "delta": 0,
+  "site": 49394307,
+  "site_off": 49391235,
+  "bytes": "488d15f6eafa04",
+  "first": "lea rdx, [rip + 0x4faeaf6]",
+  "call": "0x60bcd0",
+  "len_mov": [
+   49394301,
+   "r8d, 0x7e",
+   "41b87e000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4faeaf6] ; lea rcx, [rbp + 0x2608] ; call 0x60bcd0 ; mov rbx, rax ; movsd xmm3, qword ptr [r15 + 0x10]",
+  "text": "Быстрая пошаговая настройка стиля, обоев"
+ },
+ {
+  "lit_rva": 132948592,
+  "lit_off": 132942960,
+  "chars": 38,
+  "delta": 0,
+  "site": 49410204,
+  "site_off": 49407132,
+  "bytes": "488d15cdb1fa04",
+  "first": "lea rdx, [rip + 0x4fab1cd]",
+  "call": "0x60bcd0",
+  "len_mov": [
+   49410198,
+   "r8d, 0x26",
+   "41b826000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fab1cd] ; lea rcx, [rbp + 0x1d20] ; call 0x60bcd0 ; nop  ; mov byte ptr [rsp + 0x30], 0",
+  "text": "Применить масштаб (перезапуск MawGram)"
+ },
+ {
+  "lit_rva": 132949040,
+  "lit_off": 132943408,
+  "chars": 16,
+  "delta": 0,
+  "site": 49415698,
+  "site_off": 49412626,
+  "bytes": "488d15179efa04",
+  "first": "lea rdx, [rip + 0x4fa9e17]",
+  "call": "0x60bcd0",
+  "len_mov": [
+   49415692,
+   "r8d, 0x10",
+   "41b810000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fa9e17] ; lea rcx, [rbp + 0x870] ; call 0x60bcd0 ; nop  ; lea rcx, [rbp + 0x870]",
+  "text": "Привет, MawGram!"
+ },
+ {
+  "lit_rva": 132949640,
+  "lit_off": 132944008,
+  "chars": 24,
+  "delta": 0,
+  "site": 49420607,
+  "site_off": 49417535,
+  "bytes": "488d15428dfa04",
+  "first": "lea rdx, [rip + 0x4fa8d42]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49420601,
+   "r8d, 0x18",
+   "41b818000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fa8d42] ; lea rcx, [rbp + 0x15b0] ; call 0x7287bf0 ; nop  ; movsd xmm2, qword ptr [r15 + 0x10]",
+  "text": "Анимация запуска MawGram"
+ },
+ {
+  "lit_rva": 132951104,
+  "lit_off": 132945472,
+  "chars": 8,
+  "delta": 0,
+  "site": 49431644,
+  "site_off": 49428572,
+  "bytes": "488d15dd67fa04",
+  "first": "lea rdx, [rip + 0x4fa67dd]",
+  "call": "0x60bcd0",
+  "len_mov": [
+   49431638,
+   "r8d, 8",
+   "41b808000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fa67dd] ; lea rcx, [rbp + 0x22f0] ; call 0x60bcd0 ; nop  ; mov r8, rbx",
+  "text": "MawGram "
+ },
+ {
+  "lit_rva": 132951104,
+  "lit_off": 132945472,
+  "chars": 8,
+  "delta": 0,
+  "site": 49869673,
+  "site_off": 49866601,
+  "bytes": "488d15d0b8f304",
+  "first": "lea rdx, [rip + 0x4f3b8d0]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49869667,
+   "r8d, 8",
+   "41b808000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f3b8d0] ; lea rcx, [rbp + 0x48] ; call 0x7287bf0 ; bts edi, 7 ; mov rdx, r15",
+  "text": "MawGram "
+ },
+ {
+  "lit_rva": 132951104,
+  "lit_off": 132945472,
+  "chars": 8,
+  "delta": 0,
+  "site": 49876394,
+  "site_off": 49873322,
+  "bytes": "488d158f9ef304",
+  "first": "lea rdx, [rip + 0x4f39e8f]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49876388,
+   "r8d, 8",
+   "41b808000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f39e8f] ; lea rcx, [rbp + 8] ; call 0x7287bf0 ; or r12d, 2 ; mov dword ptr [rsp + 0x20], r12d",
+  "text": "MawGram "
+ },
+ {
+  "lit_rva": 132952720,
+  "lit_off": 132947088,
+  "chars": 25,
+  "delta": 0,
+  "site": 49435345,
+  "site_off": 49432273,
+  "bytes": "488d15b85ffa04",
+  "first": "lea rdx, [rip + 0x4fa5fb8]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49435339,
+   "r8d, 0x19",
+   "41b819000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fa5fb8] ; lea rcx, [rbp + 0x1870] ; call 0x7287bf0 ; nop  ; mov byte ptr [rsp + 0x30], 0",
+  "text": "Готово — открыть MawGram!"
+ },
+ {
+  "lit_rva": 132957952,
+  "lit_off": 132952320,
+  "chars": 32,
+  "delta": 0,
+  "site": 49495357,
+  "site_off": 49492285,
+  "bytes": "488d15bc89f904",
+  "first": "lea rdx, [rip + 0x4f989bc]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49495351,
+   "r8d, 0x20",
+   "41b820000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f989bc] ; lea rcx, [rbp + 0x760] ; call 0x7287bf0 ; mov dword ptr [rsp + 0x30], 6 ; mov r8d, 0x20",
+  "text": "MawGram Glass + MD3E (Signature)"
+ },
+ {
+  "lit_rva": 132958032,
+  "lit_off": 132952400,
+  "chars": 32,
+  "delta": 0,
+  "site": 49495390,
+  "site_off": 49492318,
+  "bytes": "488d15eb89f904",
+  "first": "lea rdx, [rip + 0x4f989eb]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49495384,
+   "r8d, 0x20",
+   "41b820000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f989eb] ; lea rcx, [rbp + 0x748] ; call 0x7287bf0 ; mov dword ptr [rsp + 0x30], 0xe ; lea r8, [rbp + 0x760]",
+  "text": "MawGram Glass + MD3E (Фирменный)"
+ },
+ {
+  "lit_rva": 132958104,
+  "lit_off": 132952472,
+  "chars": 12,
+  "delta": 0,
+  "site": 49495450,
+  "site_off": 49492378,
+  "bytes": "488d15f789f904",
+  "first": "lea rdx, [rip + 0x4f989f7]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49495444,
+   "r8d, 0xc",
+   "41b80c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f989f7] ; lea rcx, [rbp + 0x14b0] ; call 0x7287bf0 ; mov dword ptr [rsp + 0x30], 0x1e ; mov r8d, 0x53",
+  "text": "MawGram Team"
+ },
+ {
+  "lit_rva": 132958104,
+  "lit_off": 132952472,
+  "chars": 12,
+  "delta": 0,
+  "site": 49497475,
+  "site_off": 49494403,
+  "bytes": "488d150e82f904",
+  "first": "lea rdx, [rip + 0x4f9820e]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49497469,
+   "r8d, 0xc",
+   "41b80c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f9820e] ; lea rcx, [rbp + 0x1550] ; call 0x7287bf0 ; mov dword ptr [rsp + 0x30], 0x1ffffffe ; mov r8d, 0x69",
+  "text": "MawGram Team"
+ },
+ {
+  "lit_rva": 132958104,
+  "lit_off": 132952472,
+  "chars": 12,
+  "delta": 0,
+  "site": 49499154,
+  "site_off": 49496082,
+  "bytes": "488d157f7bf904",
+  "first": "lea rdx, [rip + 0x4f97b7f]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49499148,
+   "r8d, 0xc",
+   "41b80c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f97b7f] ; lea rcx, [rbp + 0x15f0] ; call 0x7287bf0 ; nop  ; mov r8d, 0x5d",
+  "text": "MawGram Team"
+ },
+ {
+  "lit_rva": 132958104,
+  "lit_off": 132952472,
+  "chars": 12,
+  "delta": 0,
+  "site": 49501218,
+  "site_off": 49498146,
+  "bytes": "488d156f73f904",
+  "first": "lea rdx, [rip + 0x4f9736f]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49501212,
+   "r8d, 0xc",
+   "41b80c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f9736f] ; lea rcx, [rbp + 0x1690] ; call 0x7287bf0 ; nop  ; mov r8d, 0x5e",
+  "text": "MawGram Team"
+ },
+ {
+  "lit_rva": 132958104,
+  "lit_off": 132952472,
+  "chars": 12,
+  "delta": 0,
+  "site": 49502658,
+  "site_off": 49499586,
+  "bytes": "488d15cf6df904",
+  "first": "lea rdx, [rip + 0x4f96dcf]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49502652,
+   "r8d, 0xc",
+   "41b80c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f96dcf] ; lea rcx, [rbp + 0x1730] ; call 0x7287bf0 ; nop  ; mov r8d, 0x59",
+  "text": "MawGram Team"
+ },
+ {
+  "lit_rva": 132967616,
+  "lit_off": 132961984,
+  "chars": 2381,
+  "delta": 0,
+  "site": 49480316,
+  "site_off": 49477244,
+  "bytes": "488d153deaf904",
+  "first": "lea rdx, [rip + 0x4f9ea3d]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49480310,
+   "r8d, 0x94d",
+   "41b84d090000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f9ea3d] ; mov rbx, rcx ; call 0x7287bf0 ; mov rax, rbx ; add rsp, 0x30",
+  "text": "Allowed MawGram config keys (JSON object"
+ },
+ {
+  "lit_rva": 132972832,
+  "lit_off": 132967200,
+  "chars": 44,
+  "delta": 0,
+  "site": 49458697,
+  "site_off": 49455625,
+  "bytes": "488d151053fa04",
+  "first": "lea rdx, [rip + 0x4fa5310]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49458691,
+   "r8d, 0x2c",
+   "41b82c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fa5310] ; lea rcx, [rsp + 0x50] ; call 0x7287bf0 ; nop  ; mov r8d, 0x27",
+  "text": "No valid safe MawGram settings found in "
+ },
+ {
+  "lit_rva": 132972928,
+  "lit_off": 132967296,
+  "chars": 39,
+  "delta": 0,
+  "site": 49458721,
+  "site_off": 49455649,
+  "bytes": "488d155853fa04",
+  "first": "lea rdx, [rip + 0x4fa5358]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49458715,
+   "r8d, 0x27",
+   "41b827000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fa5358] ; lea rcx, [rsp + 0x38] ; call 0x7287bf0 ; nop  ; lea r8, [rsp + 0x50]",
+  "text": "В файле нет безопасных настроек MawGram"
+ },
+ {
+  "lit_rva": 132973008,
+  "lit_off": 132967376,
+  "chars": 53,
+  "delta": 0,
+  "site": 49521426,
+  "site_off": 49518354,
+  "bytes": "488d15b75ef904",
+  "first": "lea rdx, [rip + 0x4f95eb7]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49521420,
+   "r8d, 0x35",
+   "41b835000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f95eb7] ; lea rcx, [rsp + 0x70] ; call 0x7287bf0 ; nop  ; mov r8d, 0x23",
+  "text": "MawGram Presets (*.mawpreset *.json);;Al"
+ },
+ {
+  "lit_rva": 132973560,
+  "lit_off": 132967928,
+  "chars": 14,
+  "delta": 0,
+  "site": 49470814,
+  "site_off": 49467742,
+  "bytes": "488d159326fa04",
+  "first": "lea rdx, [rip + 0x4fa2693]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49470808,
+   "r8d, 0xe",
+   "41b80e000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fa2693] ; lea rcx, [rbp - 0x58] ; call 0x7287bf0 ; lea rax, [rbp - 0x58] ; mov ebx, 0x400009",
+  "text": "MawGram Preset"
+ },
+ {
+  "lit_rva": 132973680,
+  "lit_off": 132968048,
+  "chars": 28,
+  "delta": 0,
+  "site": 49472414,
+  "site_off": 49469342,
+  "bytes": "488d15cb20fa04",
+  "first": "lea rdx, [rip + 0x4fa20cb]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49472408,
+   "r8d, 0x1c",
+   "41b81c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fa20cb] ; lea rcx, [rsp + 0x78] ; call 0x7287bf0 ; nop  ; mov r8d, 0x14",
+  "text": "MawGram Preset (*.mawpreset)"
+ },
+ {
+  "lit_rva": 132974464,
+  "lit_off": 132968832,
+  "chars": 16,
+  "delta": 0,
+  "site": 49455802,
+  "site_off": 49452730,
+  "bytes": "488d15bf64fa04",
+  "first": "lea rdx, [rip + 0x4fa64bf]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49455796,
+   "r8d, 0x10",
+   "41b810000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fa64bf] ; lea rcx, [rsp + 0x78] ; call 0x7287bf0 ; nop  ; mov r8d, 0x11",
+  "text": "My MawGram Style"
+ },
+ {
+  "lit_rva": 132974504,
+  "lit_off": 132968872,
+  "chars": 17,
+  "delta": 0,
+  "site": 49455826,
+  "site_off": 49452754,
+  "bytes": "488d15cf64fa04",
+  "first": "lea rdx, [rip + 0x4fa64cf]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49455820,
+   "r8d, 0x11",
+   "41b811000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4fa64cf] ; lea rcx, [rbp - 0x70] ; call 0x7287bf0 ; nop  ; lea r8, [rsp + 0x78]",
+  "text": "Мой стиль MawGram"
+ },
+ {
+  "lit_rva": 132979968,
+  "lit_off": 132974336,
+  "chars": 115,
+  "delta": 0,
+  "site": 49575417,
+  "site_off": 49572345,
+  "bytes": "488d1500a7f804",
+  "first": "lea rdx, [rip + 0x4f8a700]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49575411,
+   "r8d, 0x73",
+   "41b873000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f8a700] ; lea rcx, [rbp + 0xc0] ; call 0x7287bf0 ; nop  ; movsd xmm0, qword ptr [rsp + 0x40]",
+  "text": "Баннер профиля пока не установлен.\nНажми"
+ },
+ {
+  "lit_rva": 132987840,
+  "lit_off": 132982208,
+  "chars": 16,
+  "delta": 0,
+  "site": 49730741,
+  "site_off": 49727669,
+  "bytes": "488d150467f604",
+  "first": "lea rdx, [rip + 0x4f66704]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49730735,
+   "r8d, 0x10",
+   "41b810000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f66704] ; lea rcx, [rsp + 0x70] ; call 0x7287bf0 ; nop  ; mov edx, 0x19c9",
+  "text": "MawGram_shot.png"
+ },
+ {
+  "lit_rva": 132993398,
+  "lit_off": 132987766,
+  "chars": 19,
+  "delta": 2,
+  "site": 49777074,
+  "site_off": 49774002,
+  "bytes": "488d15bfc7f504",
+  "first": "lea rdx, [rip + 0x4f5c7bf]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49777068,
+   "r8d, 0x12",
+   "41b812000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f5c7bf] ; lea rcx, [rbp - 0x70] ; call 0x7287bf0 ; nop  ; movups xmm1, xmmword ptr [rsp + 0x60]",
+  "text": "Ā/MawGram/View Once"
+ },
+ {
+  "lit_rva": 132993886,
+  "lit_off": 132988254,
+  "chars": 12,
+  "delta": 2,
+  "site": 5661562,
+  "site_off": 5658490,
+  "bytes": "488d15dfef9607",
+  "first": "lea rdx, [rip + 0x796efdf]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   5661556,
+   "r8d, 0xb",
+   "41b80b000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x796efdf] ; lea rcx, [rip + 0x10606990] ; call 0x7287bf0 ; lea rcx, [rip + 0x7621b7c] ; add rsp, 0x28",
+  "text": "ĀMawGram_bot"
+ },
+ {
+  "lit_rva": 132993886,
+  "lit_off": 132988254,
+  "chars": 12,
+  "delta": 2,
+  "site": 51221005,
+  "site_off": 51217933,
+  "bytes": "488d154cc1df04",
+  "first": "lea rdx, [rip + 0x4dfc14c]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   51220999,
+   "r8d, 0xb",
+   "41b80b000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4dfc14c] ; lea rcx, [rbp + 0x88] ; call 0x7287bf0 ; nop  ; lea rdx, [rbp + 0x88]",
+  "text": "ĀMawGram_bot"
+ },
+ {
+  "lit_rva": 132999200,
+  "lit_off": 132993568,
+  "chars": 64,
+  "delta": 0,
+  "site": 49873568,
+  "site_off": 49870496,
+  "bytes": "488d157965f404",
+  "first": "lea rdx, [rip + 0x4f46579]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49873562,
+   "r8d, 0x40",
+   "41b840000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f46579] ; lea rcx, [rbp + 0x1f] ; call 0x7287bf0 ; nop  ; mov word ptr [rsp + 0x28], 0x20",
+  "text": "https://api.github.com/repos/mawwki/MawG"
+ },
+ {
+  "lit_rva": 133000424,
+  "lit_off": 132994792,
+  "chars": 9,
+  "delta": 0,
+  "site": 49905082,
+  "site_off": 49902010,
+  "bytes": "488d1527eff304",
+  "first": "lea rdx, [rip + 0x4f3ef27]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   49905076,
+   "r8d, 9",
+   "41b809000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4f3ef27] ; lea rcx, [rbp - 9] ; call 0x7287bf0 ; mov dword ptr [rbp - 0x39], 2 ; lea rcx, [rbp + 0xf]",
+  "text": "/MawGram/"
+ },
+ {
+  "lit_rva": 133027296,
+  "lit_off": 133021664,
+  "chars": 53,
+  "delta": 0,
+  "site": 50444851,
+  "site_off": 50441779,
+  "bytes": "488d15a61bec04",
+  "first": "lea rdx, [rip + 0x4ec1ba6]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   50444845,
+   "r8d, 0x35",
+   "41b835000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4ec1ba6] ; lea rcx, [rsp + 0x70] ; call 0x7287bf0 ; nop  ; mov edx, 0x2f3b",
+  "text": "MawGram Plugin (*.plugin *.elyx *.eaf);;"
+ },
+ {
+  "lit_rva": 133027296,
+  "lit_off": 133021664,
+  "chars": 53,
+  "delta": 0,
+  "site": 50518676,
+  "site_off": 50515604,
+  "bytes": "488d1545fbea04",
+  "first": "lea rdx, [rip + 0x4eafb45]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   50518670,
+   "r8d, 0x35",
+   "41b835000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4eafb45] ; lea rcx, [rsp + 0x58] ; call 0x7287bf0 ; nop  ; mov edx, 0x2f3b",
+  "text": "MawGram Plugin (*.plugin *.elyx *.eaf);;"
+ },
+ {
+  "lit_rva": 133067216,
+  "lit_off": 133061584,
+  "chars": 33,
+  "delta": 0,
+  "site": 50777535,
+  "site_off": 50774463,
+  "bytes": "488d150aa4e704",
+  "first": "lea rdx, [rip + 0x4e7a40a]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   50777529,
+   "r8d, 0x21",
+   "41b821000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e7a40a] ; lea rcx, [rsp + 0x40] ; call 0x7287bf0 ; nop  ; mov r8d, 0x19",
+  "text": "https://github.com/mawwki/MawGram"
+ },
+ {
+  "lit_rva": 133067216,
+  "lit_off": 133061584,
+  "chars": 33,
+  "delta": 0,
+  "site": 62218812,
+  "site_off": 62215740,
+  "bytes": "488d158d0f3904",
+  "first": "lea rdx, [rip + 0x4390f8d]",
+  "call": "0x60bcd0",
+  "len_mov": [
+   62218806,
+   "r8d, 0x21",
+   "41b821000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4390f8d] ; lea rcx, [rsp + 0x70] ; call 0x60bcd0 ; mov rdi, rax ; lea rdx, [rbp - 0x60]",
+  "text": "https://github.com/mawwki/MawGram"
+ },
+ {
+  "lit_rva": 133067288,
+  "lit_off": 133061656,
+  "chars": 25,
+  "delta": 0,
+  "site": 50777559,
+  "site_off": 50774487,
+  "bytes": "488d153aa4e704",
+  "first": "lea rdx, [rip + 0x4e7a43a]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   50777553,
+   "r8d, 0x19",
+   "41b819000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e7a43a] ; lea rcx, [rsp + 0x58] ; call 0x7287bf0 ; nop  ; movzx r8d, byte ptr [rsp + 0x30]",
+  "text": "github.com/mawwki/MawGram"
+ },
+ {
+  "lit_rva": 133067392,
+  "lit_off": 133061760,
+  "chars": 20,
+  "delta": 0,
+  "site": 50777283,
+  "site_off": 50774211,
+  "bytes": "488d15b6a5e704",
+  "first": "lea rdx, [rip + 0x4e7a5b6]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   50777277,
+   "r8d, 0x14",
+   "41b814000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e7a5b6] ; lea rcx, [rsp + 0x40] ; call 0x7287bf0 ; nop  ; mov r8d, 8",
+  "text": "https://t.me/MawGram"
+ },
+ {
+  "lit_rva": 133067488,
+  "lit_off": 133061856,
+  "chars": 24,
+  "delta": 0,
+  "site": 50777409,
+  "site_off": 50774337,
+  "bytes": "488d1598a5e704",
+  "first": "lea rdx, [rip + 0x4e7a598]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   50777403,
+   "r8d, 0x18",
+   "41b818000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e7a598] ; lea rcx, [rsp + 0x40] ; call 0x7287bf0 ; nop  ; mov r8d, 0xc",
+  "text": "https://t.me/MawGramChat"
+ },
+ {
+  "lit_rva": 133067544,
+  "lit_off": 133061912,
+  "chars": 12,
+  "delta": 0,
+  "site": 50777433,
+  "site_off": 50774361,
+  "bytes": "488d15b8a5e704",
+  "first": "lea rdx, [rip + 0x4e7a5b8]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   50777427,
+   "r8d, 0xc",
+   "41b80c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e7a5b8] ; lea rcx, [rsp + 0x58] ; call 0x7287bf0 ; nop  ; movzx r8d, byte ptr [rsp + 0x30]",
+  "text": "@MawGramChat"
+ },
+ {
+  "lit_rva": 133079072,
+  "lit_off": 133073440,
+  "chars": 38,
+  "delta": 0,
+  "site": 51181849,
+  "site_off": 51178777,
+  "bytes": "488d1500a7e104",
+  "first": "lea rdx, [rip + 0x4e1a700]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   51181843,
+   "r8d, 0x26",
+   "41b826000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e1a700] ; lea rcx, [rsp + 0x60] ; call 0x7287bf0 ; nop  ; mov r8d, 0xc",
+  "text": "https://t.me/MawGram_bot?start=support"
+ },
+ {
+  "lit_rva": 133079072,
+  "lit_off": 133073440,
+  "chars": 38,
+  "delta": 0,
+  "site": 51182093,
+  "site_off": 51179021,
+  "bytes": "488d150ca6e104",
+  "first": "lea rdx, [rip + 0x4e1a60c]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   51182087,
+   "r8d, 0x26",
+   "41b826000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e1a60c] ; lea rcx, [rsp + 0x48] ; call 0x7287bf0 ; nop  ; mov r8d, 0xc",
+  "text": "https://t.me/MawGram_bot?start=support"
+ },
+ {
+  "lit_rva": 133079072,
+  "lit_off": 133073440,
+  "chars": 38,
+  "delta": 0,
+  "site": 51262482,
+  "site_off": 51259410,
+  "bytes": "488d15076ce004",
+  "first": "lea rdx, [rip + 0x4e06c07]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   51262476,
+   "r8d, 0x26",
+   "41b826000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e06c07] ; lea rcx, [rsp + 0x20] ; call 0x7287bf0 ; nop  ; lea rdx, [rsp + 0x38]",
+  "text": "https://t.me/MawGram_bot?start=support"
+ },
+ {
+  "lit_rva": 133079072,
+  "lit_off": 133073440,
+  "chars": 38,
+  "delta": 0,
+  "site": 51281905,
+  "site_off": 51278833,
+  "bytes": "488d152820e004",
+  "first": "lea rdx, [rip + 0x4e02028]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   51281899,
+   "r8d, 0x26",
+   "41b826000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e02028] ; lea rcx, [rsp + 0x20] ; call 0x7287bf0 ; nop  ; lea rdx, [rsp + 0x38]",
+  "text": "https://t.me/MawGram_bot?start=support"
+ },
+ {
+  "lit_rva": 133079152,
+  "lit_off": 133073520,
+  "chars": 12,
+  "delta": 0,
+  "site": 51181873,
+  "site_off": 51178801,
+  "bytes": "488d1538a7e104",
+  "first": "lea rdx, [rip + 0x4e1a738]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   51181867,
+   "r8d, 0xc",
+   "41b80c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e1a738] ; lea rcx, [rsp + 0x48] ; call 0x7287bf0 ; nop  ; lea r8, [rsp + 0x60]",
+  "text": "@MawGram_bot"
+ },
+ {
+  "lit_rva": 133079152,
+  "lit_off": 133073520,
+  "chars": 12,
+  "delta": 0,
+  "site": 51182117,
+  "site_off": 51179045,
+  "bytes": "488d1544a6e104",
+  "first": "lea rdx, [rip + 0x4e1a644]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   51182111,
+   "r8d, 0xc",
+   "41b80c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e1a644] ; lea rcx, [rsp + 0x60] ; call 0x7287bf0 ; nop  ; lea r8, [rsp + 0x48]",
+  "text": "@MawGram_bot"
+ },
+ {
+  "lit_rva": 133083568,
+  "lit_off": 133077936,
+  "chars": 122,
+  "delta": 0,
+  "site": 51217037,
+  "site_off": 51213965,
+  "bytes": "488d151c2fe104",
+  "first": "lea rdx, [rip + 0x4e12f1c]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   51217031,
+   "r8d, 0x7a",
+   "41b87a000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e12f1c] ; lea rcx, [rbp - 0x60] ; call 0x7287bf0 ; nop  ; mov rdx, qword ptr [rbp - 0x60]",
+  "text": "Откроет 3D-карусель первичной настройки "
+ },
+ {
+  "lit_rva": 133086128,
+  "lit_off": 133080496,
+  "chars": 39,
+  "delta": 0,
+  "site": 51037161,
+  "site_off": 51034089,
+  "bytes": "488d15c0f7e304",
+  "first": "lea rdx, [rip + 0x4e3f7c0]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   51037155,
+   "r8d, 0x27",
+   "41b827000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e3f7c0] ; lea rcx, [rbp - 0x80] ; call 0x7287bf0 ; nop  ; xorps xmm0, xmm0",
+  "text": "https://github.com/mawwki/MawGram/docs/"
+ },
+ {
+  "lit_rva": 133086408,
+  "lit_off": 133080776,
+  "chars": 28,
+  "delta": 0,
+  "site": 51115482,
+  "site_off": 51112410,
+  "bytes": "488d15e7c6e204",
+  "first": "lea rdx, [rip + 0x4e2c6e7]",
+  "call": "0x7287bf0",
+  "len_mov": [
+   51115471,
+   "r8d, 0x1c",
+   "41b81c000000"
+  ],
+  "std": true,
+  "seq": "lea rdx, [rip + 0x4e2c6e7] ; lea rcx, [rsp + 0x60] ; call 0x7287bf0 ; or ebx, 0x80000000 ; lea rcx, [rsp + 0x60]",
+  "text": "OpenCode CLI (Агент MawGram)"
+ },
+ {
+  "lit_rva": 133086472,
+  "lit_off": 133080840,
+  "chars": 28,
+  "delta": 0,
+  "site": 51115520,
+  "site_off": 51112448,
+  "bytes": "488d1501c7e204",
+  "first": "lea rdx, [rip + 0x4e2c701]",
+  "call": "0x7287bf0",
+  "len_mov": null,
+  "std": false,
+  "seq": "lea rdx, [rip + 0x4e2c701] ; lea rcx, [rbp - 0x68] ; call 0x7287bf0 ; lea rcx, [rbp - 0x68] ; or ebx, 8",
+  "text": "OpenCode CLI (MawGram Agent)"
+ },
+ {
+  "lit_rva": 153844496,
+  "lit_off": 153838864,
+  "chars": 40,
+  "delta": 53,
+  "site": 3213303,
+  "site_off": 3210231,
+  "bytes": "d12d4873fa08",
+  "first": "shr dword ptr [rip + 0x8fa7348], 1",
+  "call": null,
+  "len_mov": null,
+  "std": false,
+  "seq": "shr dword ptr [rip + 0x8fa7348], 1 ; vmovdqa64 xmm16, xmmword ptr [rip + 0xa1827f9] ; vaesenc zmm0, zmm0, zmm30 ; vaesenc zmm3, zmm3, zmm30 ; vaesenc xmm4, xmm4, xmm30",
+  "text": "{name} поддерживает MawGram материально."
+ },
+ {
+  "lit_rva": 153847616,
+  "lit_off": 153841984,
+  "chars": 162,
+  "delta": 156,
+  "site": 3216526,
+  "site_off": 3213454,
+  "bytes": "d12d4873fa08",
+  "first": "shr dword ptr [rip + 0x8fa7348], 1",
+  "call": null,
+  "len_mov": null,
+  "std": false,
+  "seq": "shr dword ptr [rip + 0x8fa7348], 1 ; vmovdqa64 xmm16, xmmword ptr [rip + 0xa181b62] ; vaesenc zmm0, zmm0, zmm30 ; vaesenc zmm3, zmm3, zmm30 ; vaesenc zmm4, zmm4, zmm30",
+  "text": "Бейдж MawGram отображается рядом с имене"
+ }
+]

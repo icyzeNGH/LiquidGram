@@ -1,0 +1,3501 @@
+{
+ "lits": [
+  {
+   "off": 130972448,
+   "rva": 130978080,
+   "end_off": 130972534,
+   "rva_end": 130978166,
+   "chars": 43,
+   "occ": 1,
+   "text": "https://github.com/metawka/MawGram/releases",
+   "new_chars": 46,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 21645538,
+     "target": 130978080,
+     "delta": 0,
+     "bytes": "488d1537488406"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 130972880,
+   "rva": 130978512,
+   "end_off": 130972894,
+   "rva_end": 130978526,
+   "chars": 7,
+   "occ": 1,
+   "text": "MawGram",
+   "new_chars": 10,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 21619394,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d1507b08406"
+    },
+    {
+     "site": 21619777,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d1588ae8406"
+    },
+    {
+     "site": 21620153,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d1510ad8406"
+    },
+    {
+     "site": 21620529,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d1598ab8406"
+    },
+    {
+     "site": 21923624,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d15a10b8006"
+    },
+    {
+     "site": 42742925,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d153c5e4205"
+    },
+    {
+     "site": 42743035,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d15ce5d4205"
+    },
+    {
+     "site": 46699816,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d15a1fd0505"
+    },
+    {
+     "site": 47844114,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d15b787f404"
+    },
+    {
+     "site": 48226323,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d15b6b2ee04"
+    },
+    {
+     "site": 48534060,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d159d00ea04"
+    },
+    {
+     "site": 48536041,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d15e0f8e904"
+    },
+    {
+     "site": 48579821,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d15dc4de904"
+    },
+    {
+     "site": 49208683,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d155eb5df04"
+    },
+    {
+     "site": 49527083,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d159ed9da04"
+    },
+    {
+     "site": 49834394,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d152f29d604"
+    },
+    {
+     "site": 61505602,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d1587122404"
+    },
+    {
+     "site": 62675215,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d15ba391204"
+    },
+    {
+     "site": 62792452,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d15c56f1004"
+    },
+    {
+     "site": 64154141,
+     "target": 130978512,
+     "delta": 0,
+     "bytes": "488d15aca8fb03"
+    }
+   ],
+   "refs_ptr": [
+    {
+     "slot": 153790696,
+     "target": 130978512,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153790696,
+   "is_extera_value": true
+  },
+  {
+   "off": 130972896,
+   "rva": 130978528,
+   "end_off": 130972920,
+   "rva_end": 130978552,
+   "chars": 12,
+   "occ": 1,
+   "text": "MawGram Link",
+   "new_chars": 15,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 21619731,
+     "target": 130978528,
+     "delta": 0,
+     "bytes": "488d15c6ae8406"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132006720,
+   "rva": 132012352,
+   "end_off": 132006750,
+   "rva_end": 132012382,
+   "chars": 15,
+   "occ": 1,
+   "text": "Команда MawGram",
+   "new_chars": 18,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 37812729,
+     "target": 132012352,
+     "delta": 0,
+     "bytes": "488d15405f9d05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132006808,
+   "rva": 132012440,
+   "end_off": 132006852,
+   "rva_end": 132012484,
+   "chars": 22,
+   "occ": 1,
+   "text": "MawGram Supporter Gift",
+   "new_chars": 25,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 37833668,
+     "target": 132012440,
+     "delta": 0,
+     "bytes": "488d15cd0d9d05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132006864,
+   "rva": 132012496,
+   "end_off": 132006946,
+   "rva_end": 132012578,
+   "chars": 41,
+   "occ": 1,
+   "text": "Котик Комару • подарок от команды MawGram",
+   "new_chars": 44,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 37834144,
+     "target": 132012496,
+     "delta": 0,
+     "bytes": "488d15290c9d05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132006952,
+   "rva": 132012584,
+   "end_off": 132006982,
+   "rva_end": 132012614,
+   "chars": 15,
+   "occ": 1,
+   "text": "Подарок MawGram",
+   "new_chars": 18,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 37810115,
+     "target": 132012584,
+     "delta": 0,
+     "bytes": "488d155e6a9d05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132007000,
+   "rva": 132012632,
+   "end_off": 132007058,
+   "rva_end": 132012690,
+   "chars": 29,
+   "occ": 1,
+   "text": "Спасибо за поддержку MawGram!",
+   "new_chars": 32,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 37816773,
+     "target": 132012632,
+     "delta": 0,
+     "bytes": "488d158c509d05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132007208,
+   "rva": 132012840,
+   "end_off": 132007242,
+   "rva_end": 132012874,
+   "chars": 17,
+   "occ": 1,
+   "text": "Модерация MawGram",
+   "new_chars": 20,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 37819312,
+     "target": 132012840,
+     "delta": 0,
+     "bytes": "488d1571479d05"
+    },
+    {
+     "site": 37822373,
+     "target": 132012840,
+     "delta": 0,
+     "bytes": "488d157c3b9d05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132007424,
+   "rva": 132013056,
+   "end_off": 132007476,
+   "rva_end": 132013108,
+   "chars": 26,
+   "occ": 1,
+   "text": "Забанить в клиенте MawGram",
+   "new_chars": 29,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 37819884,
+     "target": 132013056,
+     "delta": 0,
+     "bytes": "488d150d469d05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132007480,
+   "rva": 132013112,
+   "end_off": 132007534,
+   "rva_end": 132013166,
+   "chars": 27,
+   "occ": 1,
+   "text": "Разбанить в клиенте MawGram",
+   "new_chars": 30,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 37820003,
+     "target": 132013112,
+     "delta": 0,
+     "bytes": "488d15ce459d05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132007648,
+   "rva": 132013280,
+   "end_off": 132007762,
+   "rva_end": 132013394,
+   "chars": 57,
+   "occ": 1,
+   "text": "Это бан только в клиенте MawGram, не блокировка Telegram.",
+   "new_chars": 60,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 37820393,
+     "target": 132013280,
+     "delta": 0,
+     "bytes": "488d15f0449d05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132126720,
+   "rva": 132132352,
+   "end_off": 132126756,
+   "rva_end": 132132388,
+   "chars": 18,
+   "occ": 1,
+   "text": "Забанить в MawGram",
+   "new_chars": 21,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 39666186,
+     "target": 132132352,
+     "delta": 0,
+     "bytes": "488d15efeb8205"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132368256,
+   "rva": 132373888,
+   "end_off": 132368360,
+   "rva_end": 132373992,
+   "chars": 52,
+   "occ": 1,
+   "text": "MawGram - неофициальный клиент Telegram для Windows.",
+   "new_chars": 55,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 42742863,
+     "target": 132373888,
+     "delta": 0,
+     "bytes": "488d152aa95705"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132680216,
+   "rva": 132685848,
+   "end_off": 132680246,
+   "rva_end": 132685878,
+   "chars": 15,
+   "occ": 2,
+   "text": "MawGram.MawGram",
+   "new_chars": 21,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 46812310,
+     "target": 132685848,
+     "delta": 0,
+     "bytes": "488d157b531e05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132680816,
+   "rva": 132686448,
+   "end_off": 132680838,
+   "rva_end": 132686470,
+   "chars": 11,
+   "occ": 1,
+   "text": "MawGram.lnk",
+   "new_chars": 14,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 46810993,
+     "target": 132686448,
+     "delta": 0,
+     "bytes": "488d15f85a1e05"
+    },
+    {
+     "site": 46813500,
+     "target": 132686448,
+     "delta": 0,
+     "bytes": "488d152d511e05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132681104,
+   "rva": 132686736,
+   "end_off": 132681142,
+   "rva_end": 132686774,
+   "chars": 19,
+   "occ": 2,
+   "text": "MawGram/MawGram.lnk",
+   "new_chars": 25,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 46815211,
+     "target": 132686736,
+     "delta": 0,
+     "bytes": "488d159e4b1e05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132681144,
+   "rva": 132686776,
+   "end_off": 132681176,
+   "rva_end": 132686808,
+   "chars": 16,
+   "occ": 1,
+   "text": "MawGramAlpha.lnk",
+   "new_chars": 19,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 46813376,
+     "target": 132686776,
+     "delta": 0,
+     "bytes": "488d15f1521e05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132777024,
+   "rva": 132782656,
+   "end_off": 132777048,
+   "rva_end": 132782680,
+   "chars": 12,
+   "occ": 1,
+   "text": "/MawGram.ico",
+   "new_chars": 15,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 47749515,
+     "target": 132782656,
+     "delta": 0,
+     "bytes": "488d15ae801105"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132777808,
+   "rva": 132783440,
+   "end_off": 132777832,
+   "rva_end": 132783464,
+   "chars": 12,
+   "occ": 1,
+   "text": "/MawGram.lnk",
+   "new_chars": 15,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 47749987,
+     "target": 132783440,
+     "delta": 0,
+     "bytes": "488d15e6811105"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132777840,
+   "rva": 132783472,
+   "end_off": 132777880,
+   "rva_end": 132783512,
+   "chars": 20,
+   "occ": 2,
+   "text": "/MawGram/MawGram.lnk",
+   "new_chars": 26,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 47750099,
+     "target": 132783472,
+     "delta": 0,
+     "bytes": "488d1596811105"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132778048,
+   "rva": 132783680,
+   "end_off": 132778146,
+   "rva_end": 132783778,
+   "chars": 49,
+   "occ": 1,
+   "text": "ms-settings:defaultapps?registeredAppUser=MawGram",
+   "new_chars": 52,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 47752691,
+     "target": 132783680,
+     "delta": 0,
+     "bytes": "4c8d0546781105"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132787184,
+   "rva": 132792816,
+   "end_off": 132787212,
+   "rva_end": 132792844,
+   "chars": 14,
+   "occ": 1,
+   "text": "MawGramPlugins",
+   "new_chars": 17,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 47928542,
+     "target": 132792816,
+     "delta": 0,
+     "bytes": "488d150bed0e05"
+    },
+    {
+     "site": 50576601,
+     "target": 132792816,
+     "delta": 0,
+     "bytes": "488d151085e604"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132791600,
+   "rva": 132797232,
+   "end_off": 132795274,
+   "rva_end": 132800906,
+   "chars": 1837,
+   "occ": 2,
+   "text": "You are an expert security arbiter for MawGram plugins. MawGram is a Telegram Desktop client that runs Python plugins compatible with exteraGram. You receive static findings, network endpoints, vector",
+   "new_chars": 1843,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 47965493,
+     "target": 132797232,
+     "delta": 0,
+     "bytes": "488d15f46d0e05"
+    },
+    {
+     "site": 105959573,
+     "target": 132797866,
+     "delta": 634,
+     "bytes": "fe0d0f859901"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132807720,
+   "rva": 132813352,
+   "end_off": 132807740,
+   "rva_end": 132813372,
+   "chars": 10,
+   "occ": 1,
+   "text": "MawGram AI",
+   "new_chars": 13,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48068894,
+     "target": 132813352,
+     "delta": 0,
+     "bytes": "488d1503190d05"
+    },
+    {
+     "site": 48070189,
+     "target": 132813352,
+     "delta": 0,
+     "bytes": "488d15f4130d05"
+    },
+    {
+     "site": 48105195,
+     "target": 132813352,
+     "delta": 0,
+     "bytes": "488d15368b0c05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132807776,
+   "rva": 132813408,
+   "end_off": 132807920,
+   "rva_end": 132813552,
+   "chars": 72,
+   "occ": 1,
+   "text": "\nОтвечает на вопросы и умеет менять темы/настройки MawGram прямо из чата",
+   "new_chars": 75,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48069055,
+     "target": 132813408,
+     "delta": 0,
+     "bytes": "488d159a180d05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132808480,
+   "rva": 132814112,
+   "end_off": 132808574,
+   "rva_end": 132814206,
+   "chars": 47,
+   "occ": 1,
+   "text": "Расскажи кратко, чем ты можешь помочь в MawGram",
+   "new_chars": 50,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48094903,
+     "target": 132814112,
+     "delta": 0,
+     "bytes": "488d1562b60c05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132817104,
+   "rva": 132822736,
+   "end_off": 132817212,
+   "rva_end": 132822844,
+   "chars": 54,
+   "occ": 1,
+   "text": "https://api.github.com/repos/metawka/MawGram/contents/",
+   "new_chars": 57,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48210412,
+     "target": 132822736,
+     "delta": 0,
+     "bytes": "488d15dd140b05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132817216,
+   "rva": 132822848,
+   "end_off": 132817326,
+   "rva_end": 132822958,
+   "chars": 55,
+   "occ": 1,
+   "text": "https://raw.githubusercontent.com/metawka/MawGram/main/",
+   "new_chars": 58,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48210567,
+     "target": 132822848,
+     "delta": 0,
+     "bytes": "488d15b2140b05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132817472,
+   "rva": 132823104,
+   "end_off": 132817562,
+   "rva_end": 132823194,
+   "chars": 45,
+   "occ": 1,
+   "text": "https://github.com/mawwki/MawGram/api/badges/",
+   "new_chars": 48,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48217047,
+     "target": 132823104,
+     "delta": 0,
+     "bytes": "488d1562fc0a05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132824336,
+   "rva": 132829968,
+   "end_off": 132824450,
+   "rva_end": 132830082,
+   "chars": 57,
+   "occ": 1,
+   "text": "MawGram AI предлагает отправить сообщение в чат «%1»:\n\n%2",
+   "new_chars": 60,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48327610,
+     "target": 132829968,
+     "delta": 0,
+     "bytes": "488d154f670905"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132826064,
+   "rva": 132831696,
+   "end_off": 132826200,
+   "rva_end": 132831832,
+   "chars": 68,
+   "occ": 1,
+   "text": "\n\nTo change ANY MawGram setting, include a ```mawconfig JSON block:\n",
+   "new_chars": 71,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48309170,
+     "target": 132831696,
+     "delta": 0,
+     "bytes": "488d1517b60905"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132826208,
+   "rva": 132831840,
+   "end_off": 132830410,
+   "rva_end": 132836042,
+   "chars": 2101,
+   "occ": 3,
+   "text": "You are MawGram AI — the full-powered built-in agent inside MawGram (Telegram Desktop client). You CAN directly control ALL MawGram settings, themes, live video wallpapers, open chats, read chat messa",
+   "new_chars": 2110,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48309205,
+     "target": 132831840,
+     "delta": 0,
+     "bytes": "488d1584b60905"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132830416,
+   "rva": 132836048,
+   "end_off": 132830494,
+   "rva_end": 132836126,
+   "chars": 39,
+   "occ": 1,
+   "text": "\n\n=== Live MawGram Session Context ===\n",
+   "new_chars": 42,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48309491,
+     "target": 132836048,
+     "delta": 0,
+     "bytes": "488d15d6c50905"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132831296,
+   "rva": 132836928,
+   "end_off": 132831438,
+   "rva_end": 132837070,
+   "chars": 71,
+   "occ": 1,
+   "text": "\n\n✓ Применено настроек MawGram: %1 (откат доступен в Магазине настроек)",
+   "new_chars": 74,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48269496,
+     "target": 132836928,
+     "delta": 0,
+     "bytes": "488d1581650a05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132832400,
+   "rva": 132838032,
+   "end_off": 132832896,
+   "rva_end": 132838528,
+   "chars": 248,
+   "occ": 1,
+   "text": "\n\nSandboxed MawGram config file in current directory: mawgram_config.json. You may output ```mawconfig and/or ```mawaction blocks (preferred) or edit mawgram_config.json. Do not touch any files outsid",
+   "new_chars": 251,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48300387,
+     "target": 132838032,
+     "delta": 0,
+     "bytes": "488d1526f10905"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132834400,
+   "rva": 132840032,
+   "end_off": 132834554,
+   "rva_end": 132840186,
+   "chars": 77,
+   "occ": 1,
+   "text": "✓ Применено настроек MawGram: %1 (можно откатить командой «откати настройки»)",
+   "new_chars": 80,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48254894,
+     "target": 132840032,
+     "delta": 0,
+     "bytes": "488d15abaa0a05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132834560,
+   "rva": 132840192,
+   "end_off": 132834622,
+   "rva_end": 132840254,
+   "chars": 31,
+   "occ": 1,
+   "text": "ИИ применил %1 настроек MawGram",
+   "new_chars": 34,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48255049,
+     "target": 132840192,
+     "delta": 0,
+     "bytes": "488d15b0aa0a05"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132846688,
+   "rva": 132852320,
+   "end_off": 132846704,
+   "rva_end": 132852336,
+   "chars": 8,
+   "occ": 1,
+   "text": "@MawGram",
+   "new_chars": 11,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48537901,
+     "target": 132852320,
+     "delta": 0,
+     "bytes": "488d152c890605"
+    },
+    {
+     "site": 50777307,
+     "target": 132852320,
+     "delta": 0,
+     "bytes": "488d157e5de404"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132851632,
+   "rva": 132857264,
+   "end_off": 132851788,
+   "rva_end": 132857420,
+   "chars": 78,
+   "occ": 1,
+   "text": "Установщик не обновил MawGram до %1. Попробуйте установить обновление ещё раз.",
+   "new_chars": 81,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48584983,
+     "target": 132857264,
+     "delta": 0,
+     "bytes": "488d1592e40505"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132862128,
+   "rva": 132867760,
+   "end_off": 132862160,
+   "rva_end": 132867792,
+   "chars": 16,
+   "occ": 1,
+   "text": "/MawGram/update/",
+   "new_chars": 19,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48587262,
+     "target": 132867760,
+     "delta": 0,
+     "bytes": "488d15ab040605"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132862544,
+   "rva": 132868176,
+   "end_off": 132862612,
+   "rva_end": 132868244,
+   "chars": 34,
+   "occ": 1,
+   "text": "https://github.com/mawwki/MawGram/",
+   "new_chars": 37,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48577967,
+     "target": 132868176,
+     "delta": 0,
+     "bytes": "488d159a2a0605"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132862704,
+   "rva": 132868336,
+   "end_off": 132862808,
+   "rva_end": 132868440,
+   "chars": 52,
+   "occ": 1,
+   "text": "https://github.com/mawwki/MawGram/releases/download/",
+   "new_chars": 55,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48578802,
+     "target": 132868336,
+     "delta": 0,
+     "bytes": "488d15f7270605"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132862832,
+   "rva": 132868464,
+   "end_off": 132862866,
+   "rva_end": 132868498,
+   "chars": 17,
+   "occ": 1,
+   "text": "MawGram-setup-x64",
+   "new_chars": 20,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48579460,
+     "target": 132868464,
+     "delta": 0,
+     "bytes": "488d15e5250605"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132863040,
+   "rva": 132868672,
+   "end_off": 132863168,
+   "rva_end": 132868800,
+   "chars": 64,
+   "occ": 1,
+   "text": "https://api.github.com/repos/mawwki/MawGram/releases?per_page=10",
+   "new_chars": 67,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48582923,
+     "target": 132868672,
+     "delta": 0,
+     "bytes": "488d152e190605"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132863184,
+   "rva": 132868816,
+   "end_off": 132863302,
+   "rva_end": 132868934,
+   "chars": 59,
+   "occ": 1,
+   "text": "https://api.github.com/repos/mawwki/MawGram/releases/latest",
+   "new_chars": 62,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48582956,
+     "target": 132868816,
+     "delta": 0,
+     "bytes": "488d159d190605"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132863472,
+   "rva": 132869104,
+   "end_off": 132863534,
+   "rva_end": 132869166,
+   "chars": 31,
+   "occ": 1,
+   "text": "Закрытие MawGram для установки…",
+   "new_chars": 34,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48599819,
+     "target": 132869104,
+     "delta": 0,
+     "bytes": "488d15ded80505"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132863584,
+   "rva": 132869216,
+   "end_off": 132863668,
+   "rva_end": 132869300,
+   "chars": 42,
+   "occ": 1,
+   "text": "https://github.com/mawwki/MawGram/releases",
+   "new_chars": 45,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48596188,
+     "target": 132869216,
+     "delta": 0,
+     "bytes": "488d157de70505"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132863680,
+   "rva": 132869312,
+   "end_off": 132863778,
+   "rva_end": 132869410,
+   "chars": 49,
+   "occ": 1,
+   "text": "https://github.com/mawwki/MawGram/releases/latest",
+   "new_chars": 52,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48590665,
+     "target": 132869312,
+     "delta": 0,
+     "bytes": "488d1570fd0505"
+    },
+    {
+     "site": 48596364,
+     "target": 132869312,
+     "delta": 0,
+     "bytes": "488d152de70505"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132880944,
+   "rva": 132886576,
+   "end_off": 132880982,
+   "rva_end": 132886614,
+   "chars": 19,
+   "occ": 1,
+   "text": "Mozilla/5.0 MawGram",
+   "new_chars": 22,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48998436,
+     "target": 132886576,
+     "delta": 0,
+     "bytes": "488d1505080005"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132887032,
+   "rva": 132892664,
+   "end_off": 132887072,
+   "rva_end": 132892704,
+   "chars": 20,
+   "occ": 1,
+   "text": "Студия обоев MawGram",
+   "new_chars": 23,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 48857959,
+     "target": 132892664,
+     "delta": 0,
+     "bytes": "488d158a440205"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132900440,
+   "rva": 132906072,
+   "end_off": 132900494,
+   "rva_end": 132906126,
+   "chars": 27,
+   "occ": 1,
+   "text": "Анимации интерфейса MawGram",
+   "new_chars": 30,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49071004,
+     "target": 132906072,
+     "delta": 0,
+     "bytes": "488d15b538ff04"
+    },
+    {
+     "site": 49418219,
+     "target": 132906072,
+     "delta": 0,
+     "bytes": "488d1566ecf904"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132919776,
+   "rva": 132925408,
+   "end_off": 132919826,
+   "rva_end": 132925458,
+   "chars": 25,
+   "occ": 1,
+   "text": "Mozilla/5.0 MawGram/0.7.0",
+   "new_chars": 28,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49309754,
+     "target": 132925408,
+     "delta": 0,
+     "bytes": "488d159fdffb04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132936472,
+   "rva": 132942104,
+   "end_off": 132936532,
+   "rva_end": 132942164,
+   "chars": 30,
+   "occ": 1,
+   "text": "Стандартные живые обои MawGram",
+   "new_chars": 33,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49321095,
+     "target": 132942104,
+     "delta": 0,
+     "bytes": "488d158af4fb04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132941352,
+   "rva": 132946984,
+   "end_off": 132941398,
+   "rva_end": 132947030,
+   "chars": 23,
+   "occ": 1,
+   "text": "Импорт настроек MawGram",
+   "new_chars": 26,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49383844,
+     "target": 132946984,
+     "delta": 0,
+     "bytes": "488d157d12fb04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132941696,
+   "rva": 132947328,
+   "end_off": 132941948,
+   "rva_end": 132947580,
+   "chars": 126,
+   "occ": 1,
+   "text": "Быстрая пошаговая настройка стиля, обоев, акцента, иконки, анимаций и панелей MawGram. Перелистывайте шаги стрелками по бокам.",
+   "new_chars": 129,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49394307,
+     "target": 132947328,
+     "delta": 0,
+     "bytes": "488d15f6eafa04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132942960,
+   "rva": 132948592,
+   "end_off": 132943036,
+   "rva_end": 132948668,
+   "chars": 38,
+   "occ": 1,
+   "text": "Применить масштаб (перезапуск MawGram)",
+   "new_chars": 41,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49410204,
+     "target": 132948592,
+     "delta": 0,
+     "bytes": "488d15cdb1fa04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132943408,
+   "rva": 132949040,
+   "end_off": 132943440,
+   "rva_end": 132949072,
+   "chars": 16,
+   "occ": 1,
+   "text": "Привет, MawGram!",
+   "new_chars": 19,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49415698,
+     "target": 132949040,
+     "delta": 0,
+     "bytes": "488d15179efa04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132944008,
+   "rva": 132949640,
+   "end_off": 132944056,
+   "rva_end": 132949688,
+   "chars": 24,
+   "occ": 1,
+   "text": "Анимация запуска MawGram",
+   "new_chars": 27,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49420607,
+     "target": 132949640,
+     "delta": 0,
+     "bytes": "488d15428dfa04"
+    }
+   ],
+   "refs_ptr": [
+    {
+     "slot": 153789800,
+     "target": 132949640,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153789800,
+   "is_extera_value": true
+  },
+  {
+   "off": 132945472,
+   "rva": 132951104,
+   "end_off": 132945488,
+   "rva_end": 132951120,
+   "chars": 8,
+   "occ": 1,
+   "text": "MawGram ",
+   "new_chars": 11,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49431644,
+     "target": 132951104,
+     "delta": 0,
+     "bytes": "488d15dd67fa04"
+    },
+    {
+     "site": 49869673,
+     "target": 132951104,
+     "delta": 0,
+     "bytes": "488d15d0b8f304"
+    },
+    {
+     "site": 49876394,
+     "target": 132951104,
+     "delta": 0,
+     "bytes": "488d158f9ef304"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132947088,
+   "rva": 132952720,
+   "end_off": 132947138,
+   "rva_end": 132952770,
+   "chars": 25,
+   "occ": 1,
+   "text": "Готово — открыть MawGram!",
+   "new_chars": 28,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49435345,
+     "target": 132952720,
+     "delta": 0,
+     "bytes": "488d15b85ffa04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132952320,
+   "rva": 132957952,
+   "end_off": 132952384,
+   "rva_end": 132958016,
+   "chars": 32,
+   "occ": 1,
+   "text": "MawGram Glass + MD3E (Signature)",
+   "new_chars": 35,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49495357,
+     "target": 132957952,
+     "delta": 0,
+     "bytes": "488d15bc89f904"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132952400,
+   "rva": 132958032,
+   "end_off": 132952464,
+   "rva_end": 132958096,
+   "chars": 32,
+   "occ": 1,
+   "text": "MawGram Glass + MD3E (Фирменный)",
+   "new_chars": 35,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49495390,
+     "target": 132958032,
+     "delta": 0,
+     "bytes": "488d15eb89f904"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132952472,
+   "rva": 132958104,
+   "end_off": 132952496,
+   "rva_end": 132958128,
+   "chars": 12,
+   "occ": 1,
+   "text": "MawGram Team",
+   "new_chars": 15,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49495450,
+     "target": 132958104,
+     "delta": 0,
+     "bytes": "488d15f789f904"
+    },
+    {
+     "site": 49497475,
+     "target": 132958104,
+     "delta": 0,
+     "bytes": "488d150e82f904"
+    },
+    {
+     "site": 49499154,
+     "target": 132958104,
+     "delta": 0,
+     "bytes": "488d157f7bf904"
+    },
+    {
+     "site": 49501218,
+     "target": 132958104,
+     "delta": 0,
+     "bytes": "488d156f73f904"
+    },
+    {
+     "site": 49502658,
+     "target": 132958104,
+     "delta": 0,
+     "bytes": "488d15cf6df904"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132961984,
+   "rva": 132967616,
+   "end_off": 132966746,
+   "rva_end": 132972378,
+   "chars": 2381,
+   "occ": 1,
+   "text": "Allowed MawGram config keys (JSON object for ```mawconfig):\n- Style: maw_glass (bool), md3 (bool), maw_base_md3 (bool), maw_frameless (bool), maw_accent_color (\"#RRGGBB\")\n- Glass: maw_glass_blur (0..1",
+   "new_chars": 2384,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49480316,
+     "target": 132967616,
+     "delta": 0,
+     "bytes": "488d153deaf904"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132967200,
+   "rva": 132972832,
+   "end_off": 132967288,
+   "rva_end": 132972920,
+   "chars": 44,
+   "occ": 1,
+   "text": "No valid safe MawGram settings found in file",
+   "new_chars": 47,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49458697,
+     "target": 132972832,
+     "delta": 0,
+     "bytes": "488d151053fa04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132967296,
+   "rva": 132972928,
+   "end_off": 132967374,
+   "rva_end": 132973006,
+   "chars": 39,
+   "occ": 1,
+   "text": "В файле нет безопасных настроек MawGram",
+   "new_chars": 42,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49458721,
+     "target": 132972928,
+     "delta": 0,
+     "bytes": "488d155853fa04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132967376,
+   "rva": 132973008,
+   "end_off": 132967482,
+   "rva_end": 132973114,
+   "chars": 53,
+   "occ": 1,
+   "text": "MawGram Presets (*.mawpreset *.json);;All Files (*.*)",
+   "new_chars": 56,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49521426,
+     "target": 132973008,
+     "delta": 0,
+     "bytes": "488d15b75ef904"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132967928,
+   "rva": 132973560,
+   "end_off": 132967956,
+   "rva_end": 132973588,
+   "chars": 14,
+   "occ": 1,
+   "text": "MawGram Preset",
+   "new_chars": 17,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49470814,
+     "target": 132973560,
+     "delta": 0,
+     "bytes": "488d159326fa04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132968048,
+   "rva": 132973680,
+   "end_off": 132968104,
+   "rva_end": 132973736,
+   "chars": 28,
+   "occ": 1,
+   "text": "MawGram Preset (*.mawpreset)",
+   "new_chars": 31,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49472414,
+     "target": 132973680,
+     "delta": 0,
+     "bytes": "488d15cb20fa04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132968832,
+   "rva": 132974464,
+   "end_off": 132968864,
+   "rva_end": 132974496,
+   "chars": 16,
+   "occ": 1,
+   "text": "My MawGram Style",
+   "new_chars": 19,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49455802,
+     "target": 132974464,
+     "delta": 0,
+     "bytes": "488d15bf64fa04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132968872,
+   "rva": 132974504,
+   "end_off": 132968906,
+   "rva_end": 132974538,
+   "chars": 17,
+   "occ": 1,
+   "text": "Мой стиль MawGram",
+   "new_chars": 20,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49455826,
+     "target": 132974504,
+     "delta": 0,
+     "bytes": "488d15cf64fa04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132974336,
+   "rva": 132979968,
+   "end_off": 132974566,
+   "rva_end": 132980198,
+   "chars": 115,
+   "occ": 1,
+   "text": "Баннер профиля пока не установлен.\nНажмите кнопку ниже, чтобы выбрать фото — MawGram сам отправит его в @margy_app.",
+   "new_chars": 118,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49575417,
+     "target": 132979968,
+     "delta": 0,
+     "bytes": "488d1500a7f804"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132982208,
+   "rva": 132987840,
+   "end_off": 132982240,
+   "rva_end": 132987872,
+   "chars": 16,
+   "occ": 1,
+   "text": "MawGram_shot.png",
+   "new_chars": 19,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49730741,
+     "target": 132987840,
+     "delta": 0,
+     "bytes": "488d150467f604"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132987766,
+   "rva": 132993398,
+   "end_off": 132987804,
+   "rva_end": 132993436,
+   "chars": 19,
+   "occ": 1,
+   "text": "Ā/MawGram/View Once",
+   "new_chars": 22,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49777074,
+     "target": 132993400,
+     "delta": 2,
+     "bytes": "488d15bfc7f504"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132988254,
+   "rva": 132993886,
+   "end_off": 132988278,
+   "rva_end": 132993910,
+   "chars": 12,
+   "occ": 1,
+   "text": "ĀMawGram_bot",
+   "new_chars": 15,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 5661562,
+     "target": 132993888,
+     "delta": 2,
+     "bytes": "488d15dfef9607"
+    },
+    {
+     "site": 51221005,
+     "target": 132993888,
+     "delta": 2,
+     "bytes": "488d154cc1df04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132993568,
+   "rva": 132999200,
+   "end_off": 132993696,
+   "rva_end": 132999328,
+   "chars": 64,
+   "occ": 1,
+   "text": "https://api.github.com/repos/mawwki/MawGram/releases?per_page=%1",
+   "new_chars": 67,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49873568,
+     "target": 132999200,
+     "delta": 0,
+     "bytes": "488d157965f404"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 132994792,
+   "rva": 133000424,
+   "end_off": 132994810,
+   "rva_end": 133000442,
+   "chars": 9,
+   "occ": 1,
+   "text": "/MawGram/",
+   "new_chars": 12,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 49905082,
+     "target": 133000424,
+     "delta": 0,
+     "bytes": "488d1527eff304"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 133021664,
+   "rva": 133027296,
+   "end_off": 133021770,
+   "rva_end": 133027402,
+   "chars": 53,
+   "occ": 1,
+   "text": "MawGram Plugin (*.plugin *.elyx *.eaf);;Python (*.py)",
+   "new_chars": 56,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 50444851,
+     "target": 133027296,
+     "delta": 0,
+     "bytes": "488d15a61bec04"
+    },
+    {
+     "site": 50518676,
+     "target": 133027296,
+     "delta": 0,
+     "bytes": "488d1545fbea04"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 133061584,
+   "rva": 133067216,
+   "end_off": 133061650,
+   "rva_end": 133067282,
+   "chars": 33,
+   "occ": 1,
+   "text": "https://github.com/mawwki/MawGram",
+   "new_chars": 36,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 50777535,
+     "target": 133067216,
+     "delta": 0,
+     "bytes": "488d150aa4e704"
+    },
+    {
+     "site": 62218812,
+     "target": 133067216,
+     "delta": 0,
+     "bytes": "488d158d0f3904"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 133061656,
+   "rva": 133067288,
+   "end_off": 133061706,
+   "rva_end": 133067338,
+   "chars": 25,
+   "occ": 1,
+   "text": "github.com/mawwki/MawGram",
+   "new_chars": 28,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 50777559,
+     "target": 133067288,
+     "delta": 0,
+     "bytes": "488d153aa4e704"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 133061760,
+   "rva": 133067392,
+   "end_off": 133061800,
+   "rva_end": 133067432,
+   "chars": 20,
+   "occ": 1,
+   "text": "https://t.me/MawGram",
+   "new_chars": 23,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 50777283,
+     "target": 133067392,
+     "delta": 0,
+     "bytes": "488d15b6a5e704"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 133061856,
+   "rva": 133067488,
+   "end_off": 133061904,
+   "rva_end": 133067536,
+   "chars": 24,
+   "occ": 1,
+   "text": "https://t.me/MawGramChat",
+   "new_chars": 27,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 50777409,
+     "target": 133067488,
+     "delta": 0,
+     "bytes": "488d1598a5e704"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 133061912,
+   "rva": 133067544,
+   "end_off": 133061936,
+   "rva_end": 133067568,
+   "chars": 12,
+   "occ": 1,
+   "text": "@MawGramChat",
+   "new_chars": 15,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 50777433,
+     "target": 133067544,
+     "delta": 0,
+     "bytes": "488d15b8a5e704"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 133073440,
+   "rva": 133079072,
+   "end_off": 133073516,
+   "rva_end": 133079148,
+   "chars": 38,
+   "occ": 1,
+   "text": "https://t.me/MawGram_bot?start=support",
+   "new_chars": 41,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 51181849,
+     "target": 133079072,
+     "delta": 0,
+     "bytes": "488d1500a7e104"
+    },
+    {
+     "site": 51182093,
+     "target": 133079072,
+     "delta": 0,
+     "bytes": "488d150ca6e104"
+    },
+    {
+     "site": 51262482,
+     "target": 133079072,
+     "delta": 0,
+     "bytes": "488d15076ce004"
+    },
+    {
+     "site": 51281905,
+     "target": 133079072,
+     "delta": 0,
+     "bytes": "488d152820e004"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 133073520,
+   "rva": 133079152,
+   "end_off": 133073544,
+   "rva_end": 133079176,
+   "chars": 12,
+   "occ": 1,
+   "text": "@MawGram_bot",
+   "new_chars": 15,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 51181873,
+     "target": 133079152,
+     "delta": 0,
+     "bytes": "488d1538a7e104"
+    },
+    {
+     "site": 51182117,
+     "target": 133079152,
+     "delta": 0,
+     "bytes": "488d1544a6e104"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 133077936,
+   "rva": 133083568,
+   "end_off": 133078180,
+   "rva_end": 133083812,
+   "chars": 122,
+   "occ": 1,
+   "text": "Откроет 3D-карусель первичной настройки MawGram: стиль, 25 HD-обоев, акцент, масштаб, аватарки, иконку, анимации и панели.",
+   "new_chars": 125,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 51217037,
+     "target": 133083568,
+     "delta": 0,
+     "bytes": "488d151c2fe104"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 133080496,
+   "rva": 133086128,
+   "end_off": 133080574,
+   "rva_end": 133086206,
+   "chars": 39,
+   "occ": 1,
+   "text": "https://github.com/mawwki/MawGram/docs/",
+   "new_chars": 42,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 51037161,
+     "target": 133086128,
+     "delta": 0,
+     "bytes": "488d15c0f7e304"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 133080776,
+   "rva": 133086408,
+   "end_off": 133080832,
+   "rva_end": 133086464,
+   "chars": 28,
+   "occ": 1,
+   "text": "OpenCode CLI (Агент MawGram)",
+   "new_chars": 31,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 51115482,
+     "target": 133086408,
+     "delta": 0,
+     "bytes": "488d15e7c6e204"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 133080840,
+   "rva": 133086472,
+   "end_off": 133080896,
+   "rva_end": 133086528,
+   "chars": 28,
+   "occ": 1,
+   "text": "OpenCode CLI (MawGram Agent)",
+   "new_chars": 31,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 51115520,
+     "target": 133086472,
+     "delta": 0,
+     "bytes": "488d1501c7e204"
+    }
+   ],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 153805704,
+   "rva": 153811336,
+   "end_off": 153805754,
+   "rva_end": 153811386,
+   "chars": 25,
+   "occ": 1,
+   "text": "Включить анимации MawGram",
+   "new_chars": 28,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153789688,
+     "target": 153811336,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153789688,
+   "is_extera_value": true
+  },
+  {
+   "off": 153809368,
+   "rva": 153815000,
+   "end_off": 153809402,
+   "rva_end": 153815034,
+   "chars": 17,
+   "occ": 1,
+   "text": "Настройки MawGram",
+   "new_chars": 20,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153790472,
+     "target": 153815000,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153790472,
+   "is_extera_value": true
+  },
+  {
+   "off": 153809856,
+   "rva": 153815488,
+   "end_off": 153809914,
+   "rva_end": 153815546,
+   "chars": 29,
+   "occ": 1,
+   "text": "{name} - разработчик MawGram.",
+   "new_chars": 32,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153790664,
+     "target": 153815488,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153790664,
+   "is_extera_value": true
+  },
+  {
+   "off": 153809952,
+   "rva": 153815584,
+   "end_off": 153810024,
+   "rva_end": 153815656,
+   "chars": 36,
+   "occ": 1,
+   "text": "{name} - официальный ресурс MawGram.",
+   "new_chars": 39,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153790680,
+     "target": 153815584,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153790680,
+   "is_extera_value": true
+  },
+  {
+   "off": 153818400,
+   "rva": 153824032,
+   "end_off": 153818512,
+   "rva_end": 153824144,
+   "chars": 56,
+   "occ": 1,
+   "text": "Все настройки MawGram вернутся к значениям по умолчанию.",
+   "new_chars": 59,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153792648,
+     "target": 153824032,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153792648,
+   "is_extera_value": true
+  },
+  {
+   "off": 153818720,
+   "rva": 153824352,
+   "end_off": 153818788,
+   "rva_end": 153824420,
+   "chars": 34,
+   "occ": 1,
+   "text": "Файл не содержит настроек MawGram.",
+   "new_chars": 37,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153792696,
+     "target": 153824352,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153792696,
+   "is_extera_value": true
+  },
+  {
+   "off": 153819024,
+   "rva": 153824656,
+   "end_off": 153819248,
+   "rva_end": 153824880,
+   "chars": 112,
+   "occ": 1,
+   "text": "MawGram - неофициальный клиент для Windows на основе исходников Telegram Desktop. Проект развивается независимо.",
+   "new_chars": 115,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153792744,
+     "target": 153824656,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153792744,
+   "is_extera_value": true
+  },
+  {
+   "off": 153820176,
+   "rva": 153825808,
+   "end_off": 153820254,
+   "rva_end": 153825886,
+   "chars": 39,
+   "occ": 1,
+   "text": "{name} поддерживает разработку MawGram.",
+   "new_chars": 42,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153792920,
+     "target": 153825808,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153792920,
+   "is_extera_value": true
+  },
+  {
+   "off": 153820720,
+   "rva": 153826352,
+   "end_off": 153820788,
+   "rva_end": 153826420,
+   "chars": 34,
+   "occ": 1,
+   "text": "Файл не является плагином MawGram.",
+   "new_chars": 37,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153793016,
+     "target": 153826352,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153793016,
+   "is_extera_value": true
+  },
+  {
+   "off": 153824288,
+   "rva": 153829920,
+   "end_off": 153824406,
+   "rva_end": 153830038,
+   "chars": 59,
+   "occ": 1,
+   "text": "Воспроизведение ставится на паузу при сворачивании MawGram.",
+   "new_chars": 62,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153793768,
+     "target": 153829920,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153793768,
+   "is_extera_value": true
+  },
+  {
+   "off": 153831536,
+   "rva": 153837168,
+   "end_off": 153831722,
+   "rva_end": 153837354,
+   "chars": 93,
+   "occ": 1,
+   "text": "Плагины exteraGram работают на компьютере через движок MawGram, совместимый с exteraGram SDK.",
+   "new_chars": 96,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153795112,
+     "target": 153837168,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153795112,
+   "is_extera_value": true
+  },
+  {
+   "off": 153835512,
+   "rva": 153841144,
+   "end_off": 153835598,
+   "rva_end": 153841230,
+   "chars": 43,
+   "occ": 1,
+   "text": "湬彧硥整慲獟牴慥敭彲牰癥敩彷楢oО себе: Разработчик MawGram",
+   "new_chars": 46,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153795760,
+     "target": 153841144,
+     "delta": 0
+    },
+    {
+     "slot": 153795768,
+     "target": 153841176,
+     "delta": 32
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 153837152,
+   "rva": 153842784,
+   "end_off": 153837184,
+   "rva_end": 153842816,
+   "chars": 16,
+   "occ": 1,
+   "text": "Обновить MawGram",
+   "new_chars": 19,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153796088,
+     "target": 153842784,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153796088,
+   "is_extera_value": true
+  },
+  {
+   "off": 153838656,
+   "rva": 153844288,
+   "end_off": 153838734,
+   "rva_end": 153844366,
+   "chars": 39,
+   "occ": 1,
+   "text": "湬彧硥彤慢杤彥畢桧湵整r{name} - багхантер MawGram.",
+   "new_chars": 42,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153796352,
+     "target": 153844288,
+     "delta": 0
+    },
+    {
+     "slot": 153796360,
+     "target": 153844312,
+     "delta": 24
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 153838768,
+   "rva": 153844400,
+   "end_off": 153838832,
+   "rva_end": 153844464,
+   "chars": 32,
+   "occ": 1,
+   "text": "{name} помогает проекту MawGram.",
+   "new_chars": 35,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153796376,
+     "target": 153844400,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153796376,
+   "is_extera_value": true
+  },
+  {
+   "off": 153838864,
+   "rva": 153844496,
+   "end_off": 153838944,
+   "rva_end": 153844576,
+   "chars": 40,
+   "occ": 1,
+   "text": "{name} поддерживает MawGram материально.",
+   "new_chars": 43,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 3213303,
+     "target": 153844549,
+     "delta": 53,
+     "bytes": "d12d4873fa08"
+    }
+   ],
+   "refs_ptr": [
+    {
+     "slot": 153796392,
+     "target": 153844496,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153796392,
+   "is_extera_value": true
+  },
+  {
+   "off": 153841520,
+   "rva": 153847152,
+   "end_off": 153841602,
+   "rva_end": 153847234,
+   "chars": 41,
+   "occ": 1,
+   "text": "Пожертвования идут на разработку MawGram.",
+   "new_chars": 44,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153796872,
+     "target": 153847152,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153796872,
+   "is_extera_value": true
+  },
+  {
+   "off": 153841872,
+   "rva": 153847504,
+   "end_off": 153841898,
+   "rva_end": 153847530,
+   "chars": 13,
+   "occ": 1,
+   "text": "Бейдж MawGram",
+   "new_chars": 16,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153796952,
+     "target": 153847504,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153796952,
+   "is_extera_value": true
+  },
+  {
+   "off": 153841984,
+   "rva": 153847616,
+   "end_off": 153842308,
+   "rva_end": 153847940,
+   "chars": 162,
+   "occ": 2,
+   "text": "Бейдж MawGram отображается рядом с именем в чатах, списке чатов и профиле у всех пользователей MawGram. Для получения бейджа необходимо связаться с разработчиком.",
+   "new_chars": 168,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [
+    {
+     "site": 3216526,
+     "target": 153847772,
+     "delta": 156,
+     "bytes": "d12d4873fa08"
+    }
+   ],
+   "refs_ptr": [
+    {
+     "slot": 153796984,
+     "target": 153847616,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153796984,
+   "is_extera_value": true
+  },
+  {
+   "off": 153842400,
+   "rva": 153848032,
+   "end_off": 153842518,
+   "rva_end": 153848150,
+   "chars": 59,
+   "occ": 1,
+   "text": "Личный бейдж рядом с именем для всех пользователей MawGram.",
+   "new_chars": 62,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153797016,
+     "target": 153848032,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153797016,
+   "is_extera_value": true
+  },
+  {
+   "off": 153843200,
+   "rva": 153848832,
+   "end_off": 153843382,
+   "rva_end": 153849014,
+   "chars": 91,
+   "occ": 1,
+   "text": "Бейдж будет выдан в ближайшее время и появится рядом с именем у всех пользователей MawGram.",
+   "new_chars": 94,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153797144,
+     "target": 153848832,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153797144,
+   "is_extera_value": true
+  },
+  {
+   "off": 153846496,
+   "rva": 153852128,
+   "end_off": 153846550,
+   "rva_end": 153852182,
+   "chars": 27,
+   "occ": 1,
+   "text": "Добро пожаловать в MawGram!",
+   "new_chars": 30,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153797816,
+     "target": 153852128,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153797816,
+   "is_extera_value": true
+  },
+  {
+   "off": 153846928,
+   "rva": 153852560,
+   "end_off": 153847016,
+   "rva_end": 153852648,
+   "chars": 44,
+   "occ": 1,
+   "text": "Все параметры доступны в настройках MawGram.",
+   "new_chars": 47,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153797912,
+     "target": 153852560,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153797912,
+   "is_extera_value": true
+  },
+  {
+   "off": 153847712,
+   "rva": 153853344,
+   "end_off": 153847910,
+   "rva_end": 153853542,
+   "chars": 99,
+   "occ": 1,
+   "text": "Положение действует для уведомлений MawGram. Звук применяется ко всем чатам без собственного звука.",
+   "new_chars": 102,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153798104,
+     "target": 153853344,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153798104,
+   "is_extera_value": true
+  },
+  {
+   "off": 153851216,
+   "rva": 153856848,
+   "end_off": 153851626,
+   "rva_end": 153857258,
+   "chars": 205,
+   "occ": 1,
+   "text": "Код этого плагина зашифрован или запутан, поэтому проверить его содержимое невозможно. Такой плагин полностью опасен, установка заблокирована. Обратитесь к разработчику плагина или к разработчикам Maw",
+   "new_chars": 208,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153798840,
+     "target": 153856848,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153798840,
+   "is_extera_value": true
+  },
+  {
+   "off": 153856672,
+   "rva": 153862304,
+   "end_off": 153856764,
+   "rva_end": 153862396,
+   "chars": 46,
+   "occ": 1,
+   "text": "{name} - доверенный источник плагинов MawGram.",
+   "new_chars": 49,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153799656,
+     "target": 153862304,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153799656,
+   "is_extera_value": true
+  },
+  {
+   "off": 153856912,
+   "rva": 153862544,
+   "end_off": 153856958,
+   "rva_end": 153862590,
+   "chars": 23,
+   "occ": 1,
+   "text": "Движок плагинов MawGram",
+   "new_chars": 26,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153799704,
+     "target": 153862544,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153799704,
+   "is_extera_value": true
+  },
+  {
+   "off": 153865088,
+   "rva": 153870720,
+   "end_off": 153865360,
+   "rva_end": 153870992,
+   "chars": 136,
+   "occ": 1,
+   "text": "Для расшифровки без подписки выберите Gemini и укажите ключ с aistudio.google.com. Настройки доступны в разделе «Чаты» настроек MawGram.",
+   "new_chars": 139,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153800984,
+     "target": 153870720,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153800984,
+   "is_extera_value": true
+  },
+  {
+   "off": 153866416,
+   "rva": 153872048,
+   "end_off": 153866528,
+   "rva_end": 153872160,
+   "chars": 56,
+   "occ": 1,
+   "text": "Ссылки tg://, tonsite:// и ton:// открываются в MawGram.",
+   "new_chars": 59,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153801208,
+     "target": 153872048,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153801208,
+   "is_extera_value": true
+  },
+  {
+   "off": 153866576,
+   "rva": 153872208,
+   "end_off": 153866654,
+   "rva_end": 153872286,
+   "chars": 39,
+   "occ": 1,
+   "text": "MawGram назначен клиентом по умолчанию.",
+   "new_chars": 42,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153801224,
+     "target": 153872208,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153801224,
+   "is_extera_value": true
+  },
+  {
+   "off": 153880584,
+   "rva": 153886216,
+   "end_off": 153880622,
+   "rva_end": 153886254,
+   "chars": 19,
+   "occ": 1,
+   "text": "Разработчик MawGram",
+   "new_chars": 22,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153803832,
+     "target": 153886216,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153803832,
+   "is_extera_value": true
+  },
+  {
+   "off": 153880736,
+   "rva": 153886368,
+   "end_off": 153880788,
+   "rva_end": 153886420,
+   "chars": 26,
+   "occ": 1,
+   "text": "Официальный ресурс MawGram",
+   "new_chars": 29,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153803864,
+     "target": 153886368,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153803864,
+   "is_extera_value": true
+  },
+  {
+   "off": 153881792,
+   "rva": 153887424,
+   "end_off": 153882040,
+   "rva_end": 153887672,
+   "chars": 124,
+   "occ": 2,
+   "text": "Настройки MawGram и пресеты хранятся в облаке Telegram через @MawGram_bot и доступны на других устройствах с этим аккаунтом.",
+   "new_chars": 130,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153804136,
+     "target": 153887424,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153804136,
+   "is_extera_value": true
+  },
+  {
+   "off": 153882896,
+   "rva": 153888528,
+   "end_off": 153883070,
+   "rva_end": 153888702,
+   "chars": 87,
+   "occ": 1,
+   "text": "Пресет хранит текущие настройки MawGram под названием и синхронизируется вместе с ними.",
+   "new_chars": 90,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153804280,
+     "target": 153888528,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153804280,
+   "is_extera_value": true
+  },
+  {
+   "off": 153883312,
+   "rva": 153888944,
+   "end_off": 153883422,
+   "rva_end": 153889054,
+   "chars": 55,
+   "occ": 1,
+   "text": "Настройки MawGram будут заменены значениями из пресета.",
+   "new_chars": 58,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153804360,
+     "target": 153888944,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153804360,
+   "is_extera_value": true
+  },
+  {
+   "off": 153889800,
+   "rva": 153895432,
+   "end_off": 153889860,
+   "rva_end": 153895492,
+   "chars": 30,
+   "occ": 1,
+   "text": "Загрузки / MawGram / View Once",
+   "new_chars": 33,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153805768,
+     "target": 153895432,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153805768,
+   "is_extera_value": true
+  },
+  {
+   "off": 153892816,
+   "rva": 153898448,
+   "end_off": 153893126,
+   "rva_end": 153898758,
+   "chars": 155,
+   "occ": 1,
+   "text": "Не удалось загрузить движок Python (код {code}). Переустановите MawGram через установщик или установите Microsoft Visual C++ Redistributable 2015-2022 x64.",
+   "new_chars": 158,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153806360,
+     "target": 153898448,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153806360,
+   "is_extera_value": true
+  },
+  {
+   "off": 153894656,
+   "rva": 153900288,
+   "end_off": 153894708,
+   "rva_end": 153900340,
+   "chars": 26,
+   "occ": 1,
+   "text": "Оптимизировано для MawGram",
+   "new_chars": 29,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153806664,
+     "target": 153900288,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153806664,
+   "is_extera_value": true
+  },
+  {
+   "off": 153894976,
+   "rva": 153900608,
+   "end_off": 153895146,
+   "rva_end": 153900778,
+   "chars": 85,
+   "occ": 1,
+   "text": "Плагин изменяет элементы интерфейса Android. Следующие функции в MawGram не работают:",
+   "new_chars": 88,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153806728,
+     "target": 153900608,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153806728,
+   "is_extera_value": true
+  },
+  {
+   "off": 153898896,
+   "rva": 153904528,
+   "end_off": 153899256,
+   "rva_end": 153904888,
+   "chars": 180,
+   "occ": 1,
+   "text": "Плагины Android переписываются под MawGram моделью выбранного сервиса на ключе пользователя. Результат устанавливается отдельным плагином. Слабые и локальные модели переносят хуже.",
+   "new_chars": 183,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153807448,
+     "target": 153904528,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153807448,
+   "is_extera_value": true
+  },
+  {
+   "off": 153903296,
+   "rva": 153908928,
+   "end_off": 153903598,
+   "rva_end": 153909230,
+   "chars": 151,
+   "occ": 1,
+   "text": "Плагин работает от имени вашего аккаунта: читает чаты и отправляет сообщения. Вредоносный плагин может навредить через аккаунт даже при защите MawGram.",
+   "new_chars": 154,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153808152,
+     "target": 153908928,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153808152,
+   "is_extera_value": true
+  },
+  {
+   "off": 153903904,
+   "rva": 153909536,
+   "end_off": 153903932,
+   "rva_end": 153909564,
+   "chars": 14,
+   "occ": 1,
+   "text": "Защита MawGram",
+   "new_chars": 17,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153808184,
+     "target": 153909536,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153808184,
+   "is_extera_value": true
+  },
+  {
+   "off": 153911712,
+   "rva": 153917344,
+   "end_off": 153911944,
+   "rva_end": 153917576,
+   "chars": 116,
+   "occ": 1,
+   "text": "MawGram использует оформление Material Design 3. Интерфейс Telegram можно вернуть здесь или в настройках оформления.",
+   "new_chars": 119,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153809672,
+     "target": 153917344,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153809672,
+   "is_extera_value": true
+  },
+  {
+   "off": 153912464,
+   "rva": 153918096,
+   "end_off": 153912504,
+   "rva_end": 153918136,
+   "chars": 20,
+   "occ": 1,
+   "text": "MawGram Glass & MD3E",
+   "new_chars": 23,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [
+    {
+     "slot": 153809784,
+     "target": 153918096,
+     "delta": 0
+    }
+   ],
+   "refs_raw": [],
+   "table_slot": 153809784,
+   "is_extera_value": true
+  },
+  {
+   "off": 285853608,
+   "rva": 291536808,
+   "end_off": 285853622,
+   "rva_end": 291536822,
+   "chars": 7,
+   "occ": 1,
+   "text": "MawGram",
+   "new_chars": 10,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  },
+  {
+   "off": 285853788,
+   "rva": 291536988,
+   "end_off": 285853802,
+   "rva_end": 291537002,
+   "chars": 7,
+   "occ": 1,
+   "text": "MawGram",
+   "new_chars": 10,
+   "new_off": null,
+   "new_rva": null,
+   "refs_direct": [],
+   "refs_ptr": [],
+   "refs_raw": [],
+   "table_slot": null,
+   "is_extera_value": false
+  }
+ ],
+ "dd": {
+  "rva": 153164864,
+  "chars": 284647,
+  "occ": 69
+ },
+ "ex_table": {
+  "rva": 153789664,
+  "n": 1349
+ }
+}

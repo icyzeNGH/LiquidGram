@@ -1,0 +1,881 @@
+[
+ {
+  "off": 130265272,
+  "rva": 130270904,
+  "rva_end": 130270911,
+  "size": 7,
+  "text": "MawGram",
+  "direct": [
+   {
+    "disp_rva": 11846828,
+    "site_try": 11846825,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 21619423,
+    "site_try": 21619420,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 22230064,
+    "site_try": 22230061,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 22230520,
+    "site_try": 22230517,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 41785925,
+    "site_try": 41785922,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 45111375,
+    "site_try": 45111372,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 46703247,
+    "site_try": 46703244,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 46767430,
+    "site_try": 46767427,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 48210845,
+    "site_try": 48210842,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 48217123,
+    "site_try": 48217120,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 48235191,
+    "site_try": 48235188,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 48240541,
+    "site_try": 48240538,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 48241298,
+    "site_try": 48241295,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 48242091,
+    "site_try": 48242088,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 48583153,
+    "site_try": 48583150,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 48588354,
+    "site_try": 48588351,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 49873777,
+    "site_try": 49873774,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 50479984,
+    "site_try": 50479981,
+    "target": 130270908,
+    "delta": 4
+   },
+   {
+    "disp_rva": 50774412,
+    "site_try": 50774409,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 50988439,
+    "site_try": 50988436,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 53436394,
+    "site_try": 53436391,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 53515747,
+    "site_try": 53515744,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 61544914,
+    "site_try": 61544911,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 61639365,
+    "site_try": 61639362,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 64321254,
+    "site_try": 64321251,
+    "target": 130270904,
+    "delta": 0
+   },
+   {
+    "disp_rva": 64321554,
+    "site_try": 64321551,
+    "target": 130270904,
+    "delta": 0
+   }
+  ],
+  "ptr": [
+   {
+    "slot": 132332496,
+    "delta": 0
+   },
+   {
+    "slot": 130270872,
+    "delta": 0
+   },
+   {
+    "slot": 132532200,
+    "delta": 0
+   },
+   {
+    "slot": 132674776,
+    "delta": 0
+   },
+   {
+    "slot": 132678080,
+    "delta": 0
+   },
+   {
+    "slot": 133067080,
+    "delta": 0
+   },
+   {
+    "slot": 133070632,
+    "delta": 0
+   },
+   {
+    "slot": 130974144,
+    "delta": 0
+   },
+   {
+    "slot": 131043200,
+    "delta": 0
+   },
+   {
+    "slot": 133324728,
+    "delta": 0
+   },
+   {
+    "slot": 133835864,
+    "delta": 0
+   },
+   {
+    "slot": 133839040,
+    "delta": 0
+   },
+   {
+    "slot": 133890360,
+    "delta": 0
+   },
+   {
+    "slot": 134032344,
+    "delta": 0
+   }
+  ],
+  "raw": []
+ },
+ {
+  "off": 130265384,
+  "rva": 130271016,
+  "rva_end": 130271050,
+  "size": 34,
+  "text": "https://github.com/metawka/MawGram",
+  "direct": [
+   {
+    "disp_rva": 11853690,
+    "site_try": 11853687,
+    "target": 130271016,
+    "delta": 0
+   },
+   {
+    "disp_rva": 46728691,
+    "site_try": 46728688,
+    "target": 130271039,
+    "delta": 23
+   },
+   {
+    "disp_rva": 64536486,
+    "site_try": 64536483,
+    "target": 130271029,
+    "delta": 13
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 130265432,
+  "rva": 130271064,
+  "rva_end": 130271116,
+  "size": 52,
+  "text": "https://github.com/metawka/MawGram/blob/main/LICENSE",
+  "direct": [
+   {
+    "disp_rva": 11853888,
+    "site_try": 11853885,
+    "target": 130271064,
+    "delta": 0
+   },
+   {
+    "disp_rva": 64536550,
+    "site_try": 64536547,
+    "target": 130271093,
+    "delta": 29
+   },
+   {
+    "disp_rva": 123468431,
+    "site_try": 123468428,
+    "target": 130271099,
+    "delta": 35
+   },
+   {
+    "disp_rva": 129681569,
+    "site_try": 129681566,
+    "target": 130271077,
+    "delta": 13
+   },
+   {
+    "disp_rva": 129681584,
+    "site_try": 129681581,
+    "target": 130271092,
+    "delta": 28
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 130265496,
+  "rva": 130271128,
+  "rva_end": 130271152,
+  "size": 24,
+  "text": "https://t.me/MawGramChat",
+  "direct": [
+   {
+    "disp_rva": 11854334,
+    "site_try": 11854331,
+    "target": 130271128,
+    "delta": 0
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 130265528,
+  "rva": 130271160,
+  "rva_end": 130271172,
+  "size": 12,
+  "text": "@MawGramChat",
+  "direct": [
+   {
+    "disp_rva": 11854408,
+    "site_try": 11854405,
+    "target": 130271160,
+    "delta": 0
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 130265544,
+  "rva": 130271176,
+  "rva_end": 130271196,
+  "size": 20,
+  "text": "https://t.me/MawGram",
+  "direct": [
+   {
+    "disp_rva": 11854541,
+    "site_try": 11854538,
+    "target": 130271176,
+    "delta": 0
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 130265568,
+  "rva": 130271200,
+  "rva_end": 130271208,
+  "size": 8,
+  "text": "@MawGram",
+  "direct": [
+   {
+    "disp_rva": 11854615,
+    "site_try": 11854612,
+    "target": 130271200,
+    "delta": 0
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 130265584,
+  "rva": 130271216,
+  "rva_end": 130271249,
+  "size": 33,
+  "text": "https://github.com/mawwki/MawGram",
+  "direct": [
+   {
+    "disp_rva": 4408028,
+    "site_try": 4408025,
+    "target": 130271217,
+    "delta": 1
+   },
+   {
+    "disp_rva": 11854740,
+    "site_try": 11854737,
+    "target": 130271216,
+    "delta": 0
+   },
+   {
+    "disp_rva": 126068988,
+    "site_try": 126068985,
+    "target": 130271247,
+    "delta": 31
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 130265624,
+  "rva": 130271256,
+  "rva_end": 130271281,
+  "size": 25,
+  "text": "github.com/mawwki/MawGram",
+  "direct": [
+   {
+    "disp_rva": 11854824,
+    "site_try": 11854821,
+    "target": 130271256,
+    "delta": 0
+   },
+   {
+    "disp_rva": 129681728,
+    "site_try": 129681725,
+    "target": 130271266,
+    "delta": 10
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 132670112,
+  "rva": 132675744,
+  "rva_end": 132675756,
+  "size": 12,
+  "text": "\\MawGram.lnk",
+  "direct": [
+   {
+    "disp_rva": 46706759,
+    "site_try": 46706756,
+    "target": 132675744,
+    "delta": 0
+   },
+   {
+    "disp_rva": 46706969,
+    "site_try": 46706966,
+    "target": 132675744,
+    "delta": 0
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 132815984,
+  "rva": 132821616,
+  "rva_end": 132821731,
+  "size": 115,
+  "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 MawGram",
+  "direct": [
+   {
+    "disp_rva": 18795183,
+    "site_try": 18795180,
+    "target": 132821715,
+    "delta": 99
+   },
+   {
+    "disp_rva": 48172580,
+    "site_try": 48172577,
+    "target": 132821616,
+    "delta": 0
+   },
+   {
+    "disp_rva": 64618323,
+    "site_try": 64618320,
+    "target": 132821728,
+    "delta": 112
+   },
+   {
+    "disp_rva": 73361846,
+    "site_try": 73361843,
+    "target": 132821686,
+    "delta": 70
+   },
+   {
+    "disp_rva": 73851906,
+    "site_try": 73851903,
+    "target": 132821649,
+    "delta": 33
+   },
+   {
+    "disp_rva": 73902702,
+    "site_try": 73902699,
+    "target": 132821684,
+    "delta": 68
+   },
+   {
+    "disp_rva": 77648479,
+    "site_try": 77648476,
+    "target": 132821718,
+    "delta": 102
+   },
+   {
+    "disp_rva": 106049162,
+    "site_try": 106049159,
+    "target": 132821661,
+    "delta": 45
+   },
+   {
+    "disp_rva": 113413725,
+    "site_try": 113413722,
+    "target": 132821669,
+    "delta": 53
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 132818880,
+  "rva": 132824512,
+  "rva_end": 132824528,
+  "size": 16,
+  "text": "X-MawGram-Client",
+  "direct": [
+   {
+    "disp_rva": 48242294,
+    "site_try": 48242291,
+    "target": 132824512,
+    "delta": 0
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 132853763,
+  "rva": 132859395,
+  "rva_end": 132859474,
+  "size": 79,
+  "text": "    Write-FailedMarker 'MawGram did not close in time, files were not touched.'",
+  "direct": [
+   {
+    "disp_rva": 39714355,
+    "site_try": 39714352,
+    "target": 132859447,
+    "delta": 52
+   },
+   {
+    "disp_rva": 128617304,
+    "site_try": 128617301,
+    "target": 132859462,
+    "delta": 67
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 132857631,
+  "rva": 132863263,
+  "rva_end": 132863388,
+  "size": 125,
+  "text": "        elseif (-not $FoundExe -and ($item.Name -ieq 'MawGram.exe' -or $item.Name -ieq 'Telegram.exe')) { $FoundExe = $dest }",
+  "direct": [
+   {
+    "disp_rva": 15832112,
+    "site_try": 15832109,
+    "target": 132863356,
+    "delta": 93
+   },
+   {
+    "disp_rva": 16738330,
+    "site_try": 16738327,
+    "target": 132863313,
+    "delta": 50
+   },
+   {
+    "disp_rva": 58103000,
+    "site_try": 58102997,
+    "target": 132863329,
+    "delta": 66
+   },
+   {
+    "disp_rva": 95231191,
+    "site_try": 95231188,
+    "target": 132863324,
+    "delta": 61
+   },
+   {
+    "disp_rva": 99258600,
+    "site_try": 99258597,
+    "target": 132863341,
+    "delta": 78
+   },
+   {
+    "disp_rva": 100782664,
+    "site_try": 100782661,
+    "target": 132863380,
+    "delta": 117
+   },
+   {
+    "disp_rva": 101674351,
+    "site_try": 101674348,
+    "target": 132863374,
+    "delta": 111
+   },
+   {
+    "disp_rva": 116576690,
+    "site_try": 116576687,
+    "target": 132863297,
+    "delta": 34
+   },
+   {
+    "disp_rva": 128245815,
+    "site_try": 128245812,
+    "target": 132863268,
+    "delta": 5
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 132910256,
+  "rva": 132915888,
+  "rva_end": 132915899,
+  "size": 11,
+  "text": "MawGram/7.4",
+  "direct": [
+   {
+    "disp_rva": 49208036,
+    "site_try": 49208033,
+    "target": 132915888,
+    "delta": 0
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 132938386,
+  "rva": 132944018,
+  "rva_end": 132944026,
+  "size": 8,
+  "text": " MawGram",
+  "direct": [
+   {
+    "disp_rva": 76909315,
+    "site_try": 76909312,
+    "target": 132944020,
+    "delta": 2
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 132939141,
+  "rva": 132944773,
+  "rva_end": 132944782,
+  "size": 9,
+  "text": " MawGram ",
+  "direct": [
+   {
+    "disp_rva": 122973925,
+    "site_try": 122973922,
+    "target": 132944773,
+    "delta": 0
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 132951120,
+  "rva": 132956752,
+  "rva_end": 132956826,
+  "size": 74,
+  "text": "https://raw.githubusercontent.com/mawwki/MawGram/main/presets/catalog.json",
+  "direct": [
+   {
+    "disp_rva": 5659565,
+    "site_try": 5659562,
+    "target": 132956752,
+    "delta": 0
+   },
+   {
+    "disp_rva": 73496939,
+    "site_try": 73496936,
+    "target": 132956778,
+    "delta": 26
+   },
+   {
+    "disp_rva": 84688075,
+    "site_try": 84688072,
+    "target": 132956764,
+    "delta": 12
+   },
+   {
+    "disp_rva": 115064009,
+    "site_try": 115064006,
+    "target": 132956762,
+    "delta": 10
+   },
+   {
+    "disp_rva": 120215863,
+    "site_try": 120215860,
+    "target": 132956803,
+    "delta": 51
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 132970216,
+  "rva": 132975848,
+  "rva_end": 132975861,
+  "size": 13,
+  "text": "MawGram/0.7.0",
+  "direct": [
+   {
+    "disp_rva": 7881573,
+    "site_try": 7881570,
+    "target": 132975854,
+    "delta": 6
+   },
+   {
+    "disp_rva": 49469916,
+    "site_try": 49469913,
+    "target": 132975848,
+    "delta": 0
+   },
+   {
+    "disp_rva": 99405725,
+    "site_try": 99405722,
+    "target": 132975849,
+    "delta": 1
+   },
+   {
+    "disp_rva": 100960671,
+    "site_try": 100960668,
+    "target": 132975852,
+    "delta": 4
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 132973048,
+  "rva": 132978680,
+  "rva_end": 132978699,
+  "size": 19,
+  "text": "MawGram/MargyCompat",
+  "direct": [
+   {
+    "disp_rva": 49593016,
+    "site_try": 49593013,
+    "target": 132978680,
+    "delta": 0
+   },
+   {
+    "disp_rva": 49594853,
+    "site_try": 49594850,
+    "target": 132978680,
+    "delta": 0
+   },
+   {
+    "disp_rva": 49613268,
+    "site_try": 49613265,
+    "target": 132978680,
+    "delta": 0
+   },
+   {
+    "disp_rva": 49614181,
+    "site_try": 49614178,
+    "target": 132978680,
+    "delta": 0
+   },
+   {
+    "disp_rva": 94671991,
+    "site_try": 94671988,
+    "target": 132978692,
+    "delta": 12
+   },
+   {
+    "disp_rva": 99424256,
+    "site_try": 99424253,
+    "target": 132978692,
+    "delta": 12
+   },
+   {
+    "disp_rva": 100504761,
+    "site_try": 100504758,
+    "target": 132978693,
+    "delta": 13
+   },
+   {
+    "disp_rva": 119329339,
+    "site_try": 119329336,
+    "target": 132978694,
+    "delta": 14
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 132981120,
+  "rva": 132986752,
+  "rva_end": 132986780,
+  "size": 28,
+  "text": "MawGram %s (%d), image %08lx",
+  "direct": [
+   {
+    "disp_rva": 6417221,
+    "site_try": 6417218,
+    "target": 132986761,
+    "delta": 9
+   },
+   {
+    "disp_rva": 49694751,
+    "site_try": 49694748,
+    "target": 132986752,
+    "delta": 0
+   },
+   {
+    "disp_rva": 59015674,
+    "site_try": 59015671,
+    "target": 132986759,
+    "delta": 7
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 133002416,
+  "rva": 133008048,
+  "rva_end": 133008078,
+  "size": 30,
+  "text": "MawGram sandbox: invalid owner",
+  "direct": [
+   {
+    "disp_rva": 49954192,
+    "site_try": 49954189,
+    "target": 133008048,
+    "delta": 0
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 133002488,
+  "rva": 133008120,
+  "rva_end": 133008150,
+  "size": 30,
+  "text": "MawGram sandbox: not available",
+  "direct": [
+   {
+    "disp_rva": 50060667,
+    "site_try": 50060664,
+    "target": 133008120,
+    "delta": 0
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ },
+ {
+  "off": 201337734,
+  "rva": 201343366,
+  "rva_end": 201343377,
+  "size": 11,
+  "text": "MawGram.exe",
+  "direct": [
+   {
+    "disp_rva": 108198203,
+    "site_try": 108198200,
+    "target": 201343375,
+    "delta": 9
+   },
+   {
+    "disp_rva": 112023944,
+    "site_try": 112023941,
+    "target": 201343372,
+    "delta": 6
+   }
+  ],
+  "ptr": [],
+  "raw": []
+ }
+]
