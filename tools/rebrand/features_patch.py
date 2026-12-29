@@ -10,6 +10,10 @@ Patches applied:
        back to the clean glass panel. Label "Градиенты профилей" is renamed to
        "Фоны профилей".
   3. Composer cats default off: compiled default for cats_enabled -> false.
+  4. LiquidGlass 0.7.7 (feed only): glass background for FeedWidget::paintEvent
+     (PaintGlassPanel, blurred slice + tint like the chat list), glass top bar
+     plaque, tabs outer panel + active pill, plus composer pill and pinned bar.
+     Context menu / popup stay original (no glass patches there).
 
 Usage:
     python features_patch.py --in LiquidGram.exe --out LiquidGram.patched.exe
@@ -46,12 +50,33 @@ LABEL_LEN_SITES = (0x2F46F1E, 0x2F24B7B)  # Margy settings box, onboarding row
 NEW_SECTION_NAME = b".lgcode\x00"
 NEW_SECTION_RVA = 0x11856000
 NEW_SECTION_CHARS = 0x60000020          # CODE | EXECUTE | READ
-CONST_OFF = 0x180
+CONST_OFF = 0xA00
 # QColor stores alpha as 16-bit (0..65535).  The row fill amount xmm6 is
 # 0.055 + 0.035 * over (over in 0..1).  Map rest -> ~24% alpha, hover -> ~36%.
 ALPHA_SLOPE = 224691.0
 ALPHA_OFFSET = 3370.0
 ALPHA_MAX = 0xFFFF
+
+# --- LiquidGlass 0.7.7 engine entry points ---
+ENABLED_FN = 0x2E719F0
+PAINT_GLASS_PANEL = 0x2E73E00
+PAINT_GLASS_PILL = 0x2E747B0
+QP_FILL_PATH = 0x6E93530
+QP_CTOR = 0x6E878D0
+QP_DTOR = 0x6E87F10
+QP_DRAW_RR = 0x6E8F390
+QBRUSH_CTOR = 0x6EABD90   # QBrush(const QColor&, Qt::BrushStyle)
+QBRUSH_DTOR = 0x6EAD4F0
+
+# hook sites / resumes
+S_COMPOSER = (0x51B3644, 0x51B3649)
+S_PINNED1 = (0x4AF3429, 0x4AF3431)
+S_PINNED2 = (0x4AF34C9, 0x4AF34CE)
+S_FEED_PE = (0x2E31D33, 0x2E31D39)
+S_FEED_PE_END = 0x2E31E12
+S_TOPBAR = (0x2E289D2, 0x2E289D7)
+S_TABS_OUT = (0x2E275CB, 0x2E275D0)
+S_TABS_ACT = (0x2E2785C, 0x2E27861)
 
 LABEL_OLD = "\u0413\u0440\u0430\u0434\u0438\u0435\u043d\u0442\u044b \u043f\u0440\u043e\u0444\u0438\u043b\u0435\u0439"  # Градиенты профилей
 LABEL_NEW = "\u0424\u043e\u043d\u044b \u043f\u0440\u043e\u0444\u0438\u043b\u0435\u0439"  # Фоны профилей
@@ -188,16 +213,291 @@ def build_peer_pattern_stub(start: int) -> bytes:
     return bytes(b)
 
 
+# ---------------------------------------------------------------------------
+# LiquidGlass 0.7.7 stubs
+# ---------------------------------------------------------------------------
+NEG_ONE = struct.pack("<Q", 0xBFF0000000000000)
+ONE_F64 = struct.pack("<Q", 0x3FF0000000000000)
+
+
+def sub_rsp(n: int) -> bytes:
+    return (b"\x48\x83\xec" + bytes([n])) if n < 0x80 else (b"\x48\x81\xec" + struct.pack("<I", n))
+
+
+def add_rsp(n: int) -> bytes:
+    return (b"\x48\x83\xc4" + bytes([n])) if n < 0x80 else (b"\x48\x81\xc4" + struct.pack("<I", n))
+
+
+def mov_rsp_store(reg: int, disp: int) -> bytes:
+    # mov [rsp+disp], reg64 (reg: 0 rax,1 rcx,2 rdx,3 rbx,6 rsi,7 rdi,8 r8,9 r9)
+    if disp < 0x80:
+        if reg >= 8:
+            return bytes([0x4C, 0x89, 0x44 | ((reg - 8) << 3), 0x24, disp])
+        return bytes([0x48, 0x89, 0x44 | (reg << 3), 0x24, disp])
+    if reg >= 8:
+        return bytes([0x4C, 0x89, 0x84 | ((reg - 8) << 3), 0x24]) + struct.pack("<I", disp)
+    return bytes([0x48, 0x89, 0x84 | (reg << 3), 0x24]) + struct.pack("<I", disp)
+
+
+def mov_rsp_load(reg: int, disp: int) -> bytes:
+    # mov reg64, [rsp+disp]
+    if disp < 0x80:
+        if reg >= 8:
+            return bytes([0x4C, 0x8B, 0x44 | ((reg - 8) << 3), 0x24, disp])
+        return bytes([0x48, 0x8B, 0x44 | (reg << 3), 0x24, disp])
+    if reg >= 8:
+        return bytes([0x4C, 0x8B, 0x84 | ((reg - 8) << 3), 0x24]) + struct.pack("<I", disp)
+    return bytes([0x48, 0x8B, 0x84 | (reg << 3), 0x24]) + struct.pack("<I", disp)
+
+
+def lea_rsp(reg: int, disp: int) -> bytes:
+    # lea reg64, [rsp+disp] (reg: 1 rcx, 2 rdx, 8 r8, 9 r9)
+    if disp < 0x80:
+        if reg >= 8:
+            return bytes([0x4C, 0x8D, 0x44 | ((reg - 8) << 3), 0x24, disp])
+        return bytes([0x48, 0x8D, 0x44 | (reg << 3), 0x24, disp])
+    if reg >= 8:
+        return bytes([0x4C, 0x8D, 0x84 | ((reg - 8) << 3), 0x24]) + struct.pack("<I", disp)
+    return bytes([0x48, 0x8D, 0x84 | (reg << 3), 0x24]) + struct.pack("<I", disp)
+
+
+def movsd_store(xmm: int, disp: int) -> bytes:
+    if disp < 0x80:
+        return bytes([0xF2, 0x0F, 0x11, 0x44 | (xmm << 3), 0x24, disp])
+    return bytes([0xF2, 0x0F, 0x11, 0x84 | (xmm << 3), 0x24]) + struct.pack("<I", disp)
+
+
+def movsd_load(xmm: int, disp: int) -> bytes:
+    if disp < 0x80:
+        return bytes([0xF2, 0x0F, 0x10, 0x44 | (xmm << 3), 0x24, disp])
+    return bytes([0xF2, 0x0F, 0x10, 0x84 | (xmm << 3), 0x24]) + struct.pack("<I", disp)
+
+
+def mov_rsp_imm64(disp: int, imm: bytes) -> bytes:
+    return b"\x48\xB8" + imm + mov_rsp_store(0, disp)
+
+
+def mov_rsp_dword(disp: int, val: int) -> bytes:
+    return b"\xC7\x44\x24" + bytes([disp]) + struct.pack("<I", val)
+
+
+class Stub:
+    def __init__(self, start: int, frame: int):
+        self.start = start
+        self.frame = frame
+        self.b = bytearray(sub_rsp(frame))
+
+    def here(self) -> int:
+        return self.start + len(self.b)
+
+    def raw(self, d: bytes) -> "Stub":
+        self.b += d
+        return self
+
+    def call(self, target: int) -> "Stub":
+        at = self.here()
+        self.b += b"\xe8" + rel32(at, target)
+        return self
+
+    def jmp(self, target: int) -> "Stub":
+        at = self.here()
+        self.b += b"\xe9" + rel32(at, target)
+        return self
+
+    def jz_placeholder(self) -> int:
+        self.b += b"\x84\xc0\x0f\x84\x00\x00\x00\x00"  # test al,al; jz rel32
+        return len(self.b) - 4
+
+    def patch_jcc(self, pos: int, target_rva: int) -> None:
+        rel = target_rva - (self.start + pos + 4)
+        struct.pack_into("<i", self.b, pos, rel)
+
+    def finish(self, target: int, ret: bool = False) -> bytes:
+        self.b += add_rsp(self.frame)
+        if ret:
+            self.b += b"\xc3"
+        else:
+            self.jmp(target)
+        return bytes(self.b)
+
+
+def _enabled(s: Stub) -> int:
+    s.call(ENABLED_FN)
+    return s.jz_placeholder()
+
+
+def _panel_args(s: Stub, color_disp: int, border: int = 1, tint_opacity: bytes = NEG_ONE) -> None:
+    s.raw(mov_rsp_imm64(0x20, tint_opacity))
+    s.raw(lea_rsp(2, color_disp) + mov_rsp_store(2, 0x28))
+    s.raw(mov_rsp_dword(0x30, border))
+
+
+def _zero_color(s: Stub, disp: int) -> None:
+    z = b"\x0F\x57\xC0"  # xorps xmm0,xmm0
+    if disp < 0x80:
+        s.raw(z + b"\xF3\x0F\x7F\x44\x24" + bytes([disp]))
+    else:
+        s.raw(z + b"\xF3\x0F\x7F\x84\x24" + struct.pack("<I", disp))
+
+
+def build_composer_stub(start: int) -> bytes:
+    s = Stub(start, 0x78)  # call hook: stub_rsp = C - 0x80
+    s.raw(mov_rsp_store(1, 0x50) + mov_rsp_store(2, 0x58) + movsd_store(3, 0x60))
+    s.raw(b"\x4C\x89\xE8" + mov_rsp_store(0, 0x68))  # save widget r13
+    jz = _enabled(s)
+    s.raw(mov_rsp_load(0, 0x68) + b"\x49\x89\xC5")  # restore r13
+    _zero_color(s, 0x40)
+    _panel_args(s, 0x40)
+    s.raw(mov_rsp_load(1, 0x50))
+    s.raw(b"\x4C\x89\xEA")  # mov rdx, r13 (widget)
+    s.raw(mov_rsp_load(8, 0x58) + movsd_load(3, 0x60) + b"\x0F\x28\xD3")
+    s.call(PAINT_GLASS_PANEL)
+    s.raw(add_rsp(s.frame) + b"\xc3")
+    replay = s.here()
+    s.patch_jcc(jz, replay)
+    s.raw(mov_rsp_load(1, 0x50) + mov_rsp_load(2, 0x58) + movsd_load(2, 0x60) + movsd_load(3, 0x60))
+    s.raw(mov_rsp_dword(0x20, 0))
+    s.call(QP_DRAW_RR)
+    return s.finish(S_COMPOSER[1])
+
+
+def build_pinned_save_stub(start: int) -> bytes:
+    # hook is a jmp at 0x4af3429; [rsp+0x28] is a free stack-arg slot in the lambda frame
+    return (b"\x48\x89\x74\x24\x28"          # mov [rsp+0x28], rsi (widget)
+            b"\x48\x8D\xB4\x24\x90\x00\x00\x00"  # lea rsi, [rsp+0x90]
+            + b"\xE9" + rel32(start + 5 + 8, S_PINNED1[1]))
+
+
+def build_pinned_draw_stub(start: int) -> bytes:
+    s = Stub(start, 0x78)  # call hook: stub_rsp = C - 0x80
+    s.raw(mov_rsp_store(1, 0x40) + mov_rsp_store(2, 0x48) + mov_rsp_store(8, 0x50))
+    jz = _enabled(s)
+    _zero_color(s, 0x60)
+    s.raw(mov_rsp_imm64(0x20, NEG_ONE) + lea_rsp(2, 0x60) + mov_rsp_store(2, 0x28) + mov_rsp_dword(0x30, 1))
+    s.raw(mov_rsp_load(1, 0x40) + mov_rsp_load(2, 0xA8) + mov_rsp_load(8, 0x48))
+    s.raw(b"\x0F\x28\xD6\x0F\x28\xDE")  # xmm2 = xmm6, xmm3 = xmm6
+    s.call(PAINT_GLASS_PANEL)
+    s.raw(add_rsp(s.frame) + b"\xc3")
+    replay = s.here()
+    s.patch_jcc(jz, replay)
+    s.raw(mov_rsp_load(1, 0x40) + mov_rsp_load(2, 0x48))
+    s.raw(b"\x0F\x28\xD6\x0F\x28\xDE")
+    s.raw(mov_rsp_dword(0x20, 0))
+    s.call(QP_DRAW_RR)
+    return s.finish(S_PINNED2[1])
+
+
+def build_feed_pe_stub(start: int) -> bytes:
+    s = Stub(start, 0x90)  # jmp hook: stub_rsp = C - 0x90; caller rsp = stub+0x90
+    jz = _enabled(s)
+    # QPainter at caller [rsp+0x70] = stub+0x100 (same widget arg as original code)
+    s.raw(b"\x48\x8D\x56\x10"            # lea rdx, [rsi+0x10]
+          b"\x33\xC9"                     # xor ecx, ecx
+          b"\x48\x85\xF6"                 # test rsi, rsi
+          b"\x48\x0F\x44\xD1"             # cmove rdx, rcx
+          + lea_rsp(1, 0x100))
+    s.call(QP_CTOR)
+    # QRectF at [rsp+0x40..0x5f] from QPaintEvent rect at [rbp+0x10] (x1,y1,x2,y2)
+    s.raw(b"\xF2\x0F\x2A\x45\x10" + movsd_store(0, 0x40))  # x = x1
+    s.raw(b"\xF2\x0F\x2A\x45\x14" + movsd_store(0, 0x48))  # y = y1
+    s.raw(b"\x8B\x45\x18\x2B\x45\x10\xFF\xC0\xF2\x0F\x2A\xC0" + movsd_store(0, 0x50))  # w = x2-x1+1
+    s.raw(b"\x8B\x45\x1C\x2B\x45\x14\xFF\xC0\xF2\x0F\x2A\xC0" + movsd_store(0, 0x58))  # h = y2-y1+1
+    _zero_color(s, 0x60)
+    # PaintGlassPanel(p, widget=rsi, rect=&[rsp+0x40], radius=0, tint=-1, invalid color, no border)
+    s.raw(mov_rsp_imm64(0x20, NEG_ONE) + lea_rsp(2, 0x60) + mov_rsp_store(2, 0x28) + mov_rsp_dword(0x30, 0))
+    s.raw(lea_rsp(1, 0x100) + b"\x48\x89\xF2" + lea_rsp(8, 0x40) + b"\x0F\x57\xDB")
+    s.call(PAINT_GLASS_PANEL)
+    s.raw(lea_rsp(1, 0x100))
+    s.call(QP_DTOR)
+    s.raw(add_rsp(s.frame))
+    s.jmp(S_FEED_PE_END)
+    replay = s.here()
+    s.patch_jcc(jz, replay)
+    s.raw(b"\x48\x8D\x56\x10\x33\xC9")
+    return s.finish(S_FEED_PE[1])
+
+
+def build_topbar_stub(start: int) -> bytes:
+    s = Stub(start, 0x78)  # call hook: stub_rsp = C - 0x80
+    s.raw(mov_rsp_store(1, 0x40) + mov_rsp_store(2, 0x48) + mov_rsp_store(8, 0x50))
+    jz = _enabled(s)
+    s.raw(mov_rsp_load(8, 0x50) + b"\x41\x0F\x10\x00" + b"\x0F\x11\x44\x24\x60")
+    s.raw(b"\x66\xC7\x44\x24\x64" + struct.pack("<H", 180 * 0x101))
+    # fillPath takes a QBrush: build one at [rsp+0x70] from the tinted color
+    s.raw(b"\x41\xB8\x01\x00\x00\x00" + lea_rsp(2, 0x60) + lea_rsp(1, 0x70))
+    s.call(QBRUSH_CTOR)
+    s.raw(mov_rsp_load(1, 0x40) + mov_rsp_load(2, 0x48) + lea_rsp(8, 0x70))
+    s.call(QP_FILL_PATH)
+    s.raw(lea_rsp(1, 0x70))
+    s.call(QBRUSH_DTOR)
+    s.raw(add_rsp(s.frame) + b"\xc3")
+    replay = s.here()
+    s.patch_jcc(jz, replay)
+    s.raw(mov_rsp_load(1, 0x40) + mov_rsp_load(2, 0x48) + mov_rsp_load(8, 0x50))
+    s.call(QP_FILL_PATH)
+    return s.finish(S_TOPBAR[1])
+
+
+def build_tabs_outer_stub(start: int) -> bytes:
+    s = Stub(start, 0x78)
+    s.raw(mov_rsp_store(1, 0x50) + mov_rsp_store(2, 0x58) + movsd_store(2, 0x60) + movsd_store(3, 0x68))
+    s.raw(b"\x4C\x89\xF8" + mov_rsp_store(0, 0x70))  # save capture ptr r15
+    jz = _enabled(s)
+    s.raw(mov_rsp_load(0, 0x70) + b"\x49\x89\xC7")  # restore r15
+    _zero_color(s, 0x40)
+    _panel_args(s, 0x40)
+    s.raw(mov_rsp_load(1, 0x50))
+    s.raw(b"\x4C\x89\xFA"                # mov rdx, r15 (capture)
+          b"\x48\x8B\x12"                # mov rdx, [rdx] (FeedWidget*)
+          b"\x48\x8B\x92\xF8\x00\x00\x00")  # mov rdx, [rdx+0xf8] (_tabs)
+    s.raw(mov_rsp_load(8, 0x58) + movsd_load(3, 0x68) + b"\x0F\x28\xD3")
+    s.call(PAINT_GLASS_PANEL)
+    s.raw(mov_rsp_load(0, 0x70) + b"\x49\x89\xC7")  # restore r15
+    s.raw(add_rsp(s.frame) + b"\xc3")
+    replay = s.here()
+    s.patch_jcc(jz, replay)
+    s.raw(mov_rsp_load(1, 0x50) + mov_rsp_load(2, 0x58) + movsd_load(2, 0x60) + movsd_load(3, 0x68))
+    s.raw(mov_rsp_dword(0x20, 0))
+    s.call(QP_DRAW_RR)
+    s.raw(mov_rsp_load(0, 0x70) + b"\x49\x89\xC7")
+    return s.finish(S_TABS_OUT[1])
+
+
+def build_tabs_active_stub(start: int) -> bytes:
+    s = Stub(start, 0x78)
+    s.raw(mov_rsp_store(1, 0x50) + mov_rsp_store(2, 0x58) + movsd_store(2, 0x60) + movsd_store(3, 0x68))
+    jz = _enabled(s)
+    _zero_color(s, 0x40)
+    s.raw(mov_rsp_imm64(0x20, ONE_F64) + mov_rsp_dword(0x28, 1) + mov_rsp_dword(0x30, 1))
+    s.raw(mov_rsp_load(1, 0x50) + mov_rsp_load(2, 0x58) + movsd_load(2, 0x60) + lea_rsp(9, 0x40))
+    s.call(PAINT_GLASS_PILL)
+    s.raw(add_rsp(s.frame) + b"\xc3")
+    replay = s.here()
+    s.patch_jcc(jz, replay)
+    s.raw(mov_rsp_load(1, 0x50) + mov_rsp_load(2, 0x58) + movsd_load(2, 0x60) + movsd_load(3, 0x68))
+    s.raw(mov_rsp_dword(0x20, 0))
+    s.call(QP_DRAW_RR)
+    return s.finish(S_TABS_ACT[1])
+
+
 def build_code_blob() -> tuple[bytes, dict[str, int]]:
     blob = bytearray()
     offsets: dict[str, int] = {}
-    for name, builder in (
+    builders = [
         ("grouped", build_grouped_stub),
         ("eff_color", build_eff_color_stub),
         ("eff_collectible", build_eff_collectible_stub),
         ("peer_pattern", build_peer_pattern_stub),
-    ):
-        while len(blob) % 8:
+        ("composer", build_composer_stub),
+        ("pinned_save", build_pinned_save_stub),
+        ("pinned_draw", build_pinned_draw_stub),
+        ("feed_pe", build_feed_pe_stub),
+        ("topbar", build_topbar_stub),
+        ("tabs_outer", build_tabs_outer_stub),
+        ("tabs_active", build_tabs_active_stub),
+    ]
+    for name, builder in builders:
+        while len(blob) % 16:
             blob.append(0xCC)
         start = NEW_SECTION_RVA + len(blob)
         chunk = builder(start)
@@ -285,6 +585,33 @@ def main() -> int:
 
     # --- 2b. Profile backgrounds default off (margy_profile_gradients true -> false) ---
     patch(DEFAULTS_MARGY_GRADIENTS_IMM, b"\x01", b"\x00", "margy_profile_gradients default")
+
+    # --- 4. LiquidGlass 0.7.7: composer, pinned bar, feed ---
+    def jmp_patch(site: tuple[int, int], key: str, old: bytes, what: str) -> None:
+        rva, resume = site
+        n = len(old)
+        assert n >= 5, what
+        new = b"\xe9" + rel32(rva, stubs[key]) + b"\x90" * (n - 5)
+        patch(rva, old, new, what)
+
+    # composer pill background
+    rva, resume = S_COMPOSER
+    patch(rva, b"\xe8" + rel32(rva, QP_DRAW_RR), b"\xe8" + rel32(rva, stubs["composer"]), "composer paintBackground")
+    # pinned bar plaque
+    rva, resume = S_PINNED1
+    patch(rva, b"\x48\x8d\xb4\x24\x90\x00\x00\x00", b"\xe9" + rel32(rva, stubs["pinned_save"]) + b"\x90" * 3, "pinned save widget")
+    rva, resume = S_PINNED2
+    patch(rva, b"\xe8" + rel32(rva, QP_DRAW_RR), b"\xe8" + rel32(rva, stubs["pinned_draw"]), "pinned plaque draw")
+    # feed paintEvent background
+    jmp_patch(S_FEED_PE, "feed_pe", b"\x48\x8d\x56\x10\x33\xc9", "feed paintEvent bg")
+    # feed top bar plaque
+    rva, resume = S_TOPBAR
+    patch(rva, b"\xe8" + rel32(rva, QP_FILL_PATH), b"\xe8" + rel32(rva, stubs["topbar"]), "feed topbar plaque")
+    # feed tabs segment + active pill
+    rva, resume = S_TABS_OUT
+    patch(rva, b"\xe8" + rel32(rva, QP_DRAW_RR), b"\xe8" + rel32(rva, stubs["tabs_outer"]), "feed tabs outer")
+    rva, resume = S_TABS_ACT
+    patch(rva, b"\xe8" + rel32(rva, QP_DRAW_RR), b"\xe8" + rel32(rva, stubs["tabs_active"]), "feed tabs active")
 
     # --- Append new executable section ---
     raw_off = align_up(len(data), pe.OPTIONAL_HEADER.FileAlignment)
