@@ -48,6 +48,8 @@ DEFAULTS_MARGY_GRADIENTS_IMM = 0x421860F  # bool true immediate in Defaults() fo
 TRAY_CREATE_GUARD = 0x3D58C1D      # je 0x3d58c27 in Core::Tray::create (workMode == WindowOnly)
 HIDE_NO_QUIT_GUARD = 0x3AA3616     # jne 0x3aa384a in Window::MainWindow::hideNoQuit
 HIDE_NO_QUIT_SKIP = 0x3AA384A
+# --- 0.8.3: window always stays on the taskbar (TrayOnly no longer hides it) ---
+WORKMODE_TRAYONLY_GUARD = 0x2C7A570  # je 0x2c7a5c8 in MainWindow::workmodeUpdated (TrayOnly)
 
 LABEL_GRADIENTS_RVA = 0x7ECB020
 LABEL_LEN_SITES = (0x2F46F1E, 0x2F24B7B)  # Margy settings box, onboarding row
@@ -1297,6 +1299,14 @@ def main() -> int:
         b"\x0f\x85\x2e\x02\x00\x00",
         b"\x90" * 6,
         "close always to tray",
+    )
+    # MainWindow::workmodeUpdated: TrayOnly (1) falls through to WindowAndTray path
+    # (clears GWLP_HWNDPARENT) -> window stays visible on the taskbar.
+    patch(
+        WORKMODE_TRAYONLY_GUARD,
+        b"\x74\x56",
+        b"\x90\x90",
+        "taskbar always visible",
     )
 
     # --- Append new executable section ---

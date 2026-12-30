@@ -71,7 +71,7 @@
 <rect x="322" y="290" width="156" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.20"/>
 <text x="400" y="317" fill="#EAF0FF" text-anchor="middle">Windows x64</text>
 <rect x="490" y="290" width="104" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.20"/>
-<text x="542" y="317" fill="#EAF0FF" text-anchor="middle">v0.8.2</text>
+<text x="542" y="317" fill="#EAF0FF" text-anchor="middle">v0.8.3</text>
 <rect x="606" y="290" width="118" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.20"/>
 <text x="665" y="317" fill="#EAF0FF" text-anchor="middle">GPL-3.0</text>
 <rect x="736" y="290" width="222" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.20"/>

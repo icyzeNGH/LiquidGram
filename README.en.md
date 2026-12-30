@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/readme/hero-en.svg?v=2" width="100%" alt="LiquidGram — Telegram client based on MawGram">
+<img src="docs/readme/hero-en.svg?v=3" width="100%" alt="LiquidGram — Telegram client based on MawGram">
 
 [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-4b515c?style=for-the-badge)](README.md)
 [![English](https://img.shields.io/badge/English-6D5DF6?style=for-the-badge)](README.en.md)
@@ -79,7 +79,7 @@ Chat accent follows the selected theme. Style switcher — in *Settings → Appe
 - **Composer cats** are off by default (`cats_enabled: false`).
 - **Close to tray** — the close button always hides the window to the tray and does not quit the app (the tray icon is always created), even if an old profile had a no-tray mode selected.
 - **Own auto-updater** — update checks and downloads come from [`icyzeNGH/LiquidGram`](https://github.com/icyzeNGH/LiquidGram) releases with SHA-256 verification and rollback on failure.
-- **Rebranding** — LiquidGram name, new glass "L" icon, version `0.8.2` in resources and updater, default violet accent (`#9B72F2`).
+- **Rebranding** — LiquidGram name, new glass "L" icon, version `0.8.3` in resources and updater, default violet accent (`#9B72F2`).
 
 <div align="center">
 <img src="docs/readme/hdr-download-en.svg" width="100%" alt="Install & download">
@@ -91,8 +91,8 @@ Ready files are in [Releases](https://github.com/icyzeNGH/LiquidGram/releases/la
 
 | File | Description |
 |---|---|
-| `LiquidGram-0.8.2-setup-x64.exe` | Installer (Inno Setup): installs to `%LOCALAPPDATA%\Programs\LiquidGram`, creates shortcuts, no admin rights required. |
-| `LiquidGram-0.8.2-portable-x64.zip` | Portable version. Unpack and run `LiquidGram.exe`. |
+| `LiquidGram-0.8.3-setup-x64.exe` | Installer (Inno Setup): installs to `%LOCALAPPDATA%\Programs\LiquidGram`, creates shortcuts, no admin rights required. |
+| `LiquidGram-0.8.3-portable-x64.zip` | Portable version. Unpack and run `LiquidGram.exe`. |
 
 > **Neither archive includes `tdata`** — account data is not part of the build. On first launch, sign in to your account; the profile will be created next to `LiquidGram.exe` in the `tdata` folder.
 
@@ -101,7 +101,7 @@ Ready files are in [Releases](https://github.com/icyzeNGH/LiquidGram/releases/la
 <details>
 <summary><b>Installation and first launch</b></summary>
 
-1. Download `LiquidGram-0.8.2-setup-x64.exe` (installer) or `LiquidGram-0.8.2-portable-x64.zip` (portable version).
+1. Download `LiquidGram-0.8.3-setup-x64.exe` (installer) or `LiquidGram-0.8.3-portable-x64.zip` (portable version).
 2. For the portable version, unpack the archive to any folder and run `LiquidGram.exe`.
 3. On first launch, sign in to your Telegram account. The `tdata` folder will be created next to `LiquidGram.exe`.
 4. In *Settings → Appearance*, choose the style: **LIQUID GLASS** or **OFF** (MD3E default).
@@ -113,7 +113,7 @@ Ready files are in [Releases](https://github.com/icyzeNGH/LiquidGram/releases/la
 <details>
 <summary><b>Auto-update</b></summary>
 
-The built-in updater (*Settings → Updates*) checks `https://api.github.com/repos/icyzeNGH/LiquidGram/releases/latest` (or the releases list if beta versions are enabled), compares the tag with version `0.8.2` and downloads the matching release asset:
+The built-in updater (*Settings → Updates*) checks `https://api.github.com/repos/icyzeNGH/LiquidGram/releases/latest` (or the releases list if beta versions are enabled), compares the tag with version `0.8.3` and downloads the matching release asset:
 
 - for the installed version (`unins000.exe` is present) — `LiquidGram-<ver>-setup-x64.exe`;
 - for the portable version — `LiquidGram-<ver>-portable-x64.zip` (unpacked and applied by a PowerShell script after the app exits, with SHA-256 verification, backup and rollback on launch failure).
@@ -177,10 +177,10 @@ Before installing an update, the client verifies the SHA-256 checksum. Client fi
 Requirements: Windows x64, Python 3.10+ (`pip install -r requirements.txt`), [Inno Setup 6](https://jrsoftware.org/isinfo.php) (for the installer).
 
 ```powershell
-# LiquidGram 0.8.2 from cached/specified MawGram 0.7.0
+# LiquidGram 0.8.3 from cached/specified MawGram 0.7.0
 python build/build.py --mawgram-zip C:\path\to\MawGram-portable-x64.zip
 # or download upstream automatically (--mawgram-version defaults to 0.7.0):
-python build/build.py --version 0.8.2 --mawgram-version 0.7.0
+python build/build.py --version 0.8.3 --mawgram-version 0.7.0
 # portable only, no installer:
 python build/build.py --skip-setup --mawgram-zip C:\path\to\MawGram-portable-x64.zip
 ```
@@ -194,20 +194,20 @@ python build/build.py --skip-setup --mawgram-zip C:\path\to\MawGram-portable-x64
 
 ### Updating LiquidGram version (without updating upstream)
 
-LiquidGram version is set by `--version` (default `0.8.2`) and passed to `patch.py`; no need to edit constants in patchers:
+LiquidGram version is set by `--version` (default `0.8.3`) and passed to `patch.py`; no need to edit constants in patchers:
 
 - `kExteraBase` in the updater (`0.7.0` → `X.Y.Z`, only 5-character versions like `0.7.6`) — overwritten in place;
 - strings `LiquidGram/0.7.0` and `Mozilla/5.0 LiquidGram/0.7.0` → `LiquidGram/<ver>`;
 - exe version resource: `FileVersion`/`ProductVersion` = `<ver>.0`, `VS_FIXEDFILEINFO` = `<ver>.0`;
 - asset names: `LiquidGram-<ver>-setup-x64.exe`, `LiquidGram-<ver>-portable-x64.zip`.
 
-Release example for 0.8.2:
+Release example for 0.8.3:
 
 ```powershell
-python build/build.py --version 0.8.2 --mawgram-version 0.7.0
+python build/build.py --version 0.8.3 --mawgram-version 0.7.0
 ```
 
-Then update `README.md`, `README.en.md`, `build/liquidgram.iss` (defaults) and publish release `v0.8.2` with files from `dist/` and `SHA256SUMS-0.8.2.txt`.
+Then update `README.md`, `README.en.md`, `build/liquidgram.iss` (defaults) and publish release `v0.8.3` with files from `dist/` and `SHA256SUMS-0.8.3.txt`.
 
 ### Updating MawGram/Telegram upstream version
 
@@ -221,7 +221,7 @@ Patchers verify the original bytes/strings before replacing and will fail with a
 
 ### Telegram API keys
 
-The fork uses the built-in keys (`api_id`/`api_hash`) from upstream; your own keys from `my.telegram.org` can be added to the sources (`Maw::EffectiveApiId`/`EffectiveApiHash` in `extera/maw_api_credentials.h`), but for the binary build that would require rebuilding or patching the strings separately. Version 0.8.2 keeps the built-in keys.
+The fork uses the built-in keys (`api_id`/`api_hash`) from upstream; your own keys from `my.telegram.org` can be added to the sources (`Maw::EffectiveApiId`/`EffectiveApiHash` in `extera/maw_api_credentials.h`), but for the binary build that would require rebuilding or patching the strings separately. Version 0.8.3 keeps the built-in keys.
 
 ### Structure
 
