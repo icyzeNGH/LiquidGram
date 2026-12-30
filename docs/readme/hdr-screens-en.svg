@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="120" viewBox="0 0 1280 120" role="img" aria-label="Screenshots &amp; themes">
+<style>
+@keyframes drift1 { 0% { transform: translate(0px, 0px); } 100% { transform: translate(46px, -26px); } }
+@keyframes drift2 { 0% { transform: translate(0px, 0px); } 100% { transform: translate(-52px, 20px); } }
+@keyframes drift3 { 0% { transform: translate(0px, 0px); } 100% { transform: translate(24px, 30px); } }
+@keyframes floaty { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+@keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-9px); } }
+@keyframes bob2 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(8px); } }
+@keyframes sweep { 0% { transform: translateX(30px); opacity: 0; } 15% { opacity: 0.55; } 55% { opacity: 0.55; } 85% { opacity: 0; } 100% { transform: translateX(310px); opacity: 0; } }
+@keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+@keyframes glowpulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.55; } }
+.blob { transform-box: fill-box; transform-origin: center; }
+.b1 { animation: drift1 14s ease-in-out infinite alternate; }
+.b2 { animation: drift2 17s ease-in-out infinite alternate; }
+.b3 { animation: drift3 12s ease-in-out infinite alternate; }
+.floaty { animation: floaty 6.5s ease-in-out infinite; }
+.bob { animation: bob 8s ease-in-out infinite; }
+.bob2 { animation: bob2 9s ease-in-out infinite; }
+.shine { animation: sweep 4.8s ease-in-out infinite; }
+.pulse { animation: pulse 3.6s ease-in-out infinite; }
+.glowpulse { animation: glowpulse 5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11162E"/><stop offset="1" stop-color="#1C1240"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#F073B5" stop-opacity="0.55"/><stop offset="1" stop-color="#F073B5" stop-opacity="0"/></radialGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F073B5"/><stop offset="1" stop-color="#AF97F9"/></linearGradient>
+<clipPath id="c"><rect x="0" y="0" width="1280" height="120" rx="32"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1280" height="120" fill="url(#bg)"/>
+<g class="blob b1"><circle cx="150" cy="60" r="310" fill="url(#gl)"/></g>
+<g class="blob b2" opacity="0.6"><circle cx="1150" cy="90" r="220" fill="url(#gl)"/></g>
+<g opacity="0.35">
+<rect x="1020" y="26" width="150" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.2"/>
+<rect x="1020" y="54" width="200" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.12"/>
+<rect x="1020" y="78" width="120" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.12"/>
+</g>
+<rect class="pulse" x="46" y="30" width="10" height="60" rx="5" fill="url(#ac)"/>
+<text x="74" y="66" fill="#FFFFFF" font-size="42" font-weight="700" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">Screenshots &amp; themes</text>
+<text x="74" y="96" fill="#C7D2EE" font-size="20" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">12 themes · click to enlarge</text>
+</g>
+<rect x="1.5" y="1.5" width="1277" height="117" rx="31" fill="none" stroke="#FFFFFF" stroke-opacity="0.13"/>
+</svg>

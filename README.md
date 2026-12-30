@@ -2,6 +2,9 @@
 
 <img src="docs/readme/hero-ru.svg?v=3" width="100%" alt="LiquidGram — Telegram-клиент на базе MawGram">
 
+[![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-6D5DF6?style=for-the-badge)](README.md)
+[![English](https://img.shields.io/badge/English-4b515c?style=for-the-badge)](README.en.md)
+
 [![Версия](https://img.shields.io/github/v/release/icyzeNGH/LiquidGram?include_prereleases&style=for-the-badge&label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&labelColor=282b30&color=4b515c)](https://github.com/icyzeNGH/LiquidGram/releases/latest)
 [![Загрузки](https://img.shields.io/github/downloads/icyzeNGH/LiquidGram/total?style=for-the-badge&label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8&labelColor=282b30&color=4b515c)](https://github.com/icyzeNGH/LiquidGram/releases)
 [![Звёзды](https://img.shields.io/github/stars/icyzeNGH/LiquidGram?style=for-the-badge&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B&labelColor=282b30&color=4b515c)](https://github.com/icyzeNGH/LiquidGram/stargazers)
@@ -16,7 +19,7 @@
 
 ## Что такое LiquidGram?
 
-LiquidGram — неофициальная Windows-сборка на базе [MawGram](https://github.com/mawwki/MawGram) 0.7.0 (Telegram Desktop + ExteraGram), собранная **бинарным патчингом** готового портативного клиента — без пересборки из исходников. Внутри: обновлённое оформление, собственная иконка и автообновление с релизов этого репозитория.
+LiquidGram — неофициальная Windows-сборка на базе [MawGram](https://github.com/mawwki/MawGram) 0.7.0 (Telegram Desktop + ExteraGram), собранная **бинарным патчингом** готового портативного клиента — без пересборки из исходников. Внутри: новое оформление, обновлённый LiquidGlass-эффект, который затрагивает в разы больший объём интерфейса, более удобный выбор тем, а также фиксы багов и проблем с производительностью MawGram! Имеет более широкий функционал и в дальнейшем будет развиваться лишь самостоятельно, как отдельный форк.
 
 <div align="center">
 <img src="docs/readme/hdr-screens-ru.svg" width="100%" alt="Скриншоты и темы">
