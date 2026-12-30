@@ -1,4 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="LiquidGram">
+<style>
+@keyframes drift1 { 0% { transform: translate(0px, 0px); } 100% { transform: translate(46px, -26px); } }
+@keyframes drift2 { 0% { transform: translate(0px, 0px); } 100% { transform: translate(-52px, 20px); } }
+@keyframes drift3 { 0% { transform: translate(0px, 0px); } 100% { transform: translate(24px, 30px); } }
+@keyframes floaty { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+@keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-9px); } }
+@keyframes bob2 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(8px); } }
+@keyframes sweep { 0% { transform: translateX(30px); opacity: 0; } 15% { opacity: 0.55; } 55% { opacity: 0.55; } 85% { opacity: 0; } 100% { transform: translateX(310px); opacity: 0; } }
+@keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+@keyframes glowpulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.55; } }
+.blob { transform-box: fill-box; transform-origin: center; }
+.b1 { animation: drift1 14s ease-in-out infinite alternate; }
+.b2 { animation: drift2 17s ease-in-out infinite alternate; }
+.b3 { animation: drift3 12s ease-in-out infinite alternate; }
+.floaty { animation: floaty 6.5s ease-in-out infinite; }
+.bob { animation: bob 8s ease-in-out infinite; }
+.bob2 { animation: bob2 9s ease-in-out infinite; }
+.shine { animation: sweep 4.8s ease-in-out infinite; }
+.pulse { animation: pulse 3.6s ease-in-out infinite; }
+.glowpulse { animation: glowpulse 5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="#070B18"/><stop offset="0.55" stop-color="#100E28"/><stop offset="1" stop-color="#231046"/>
@@ -12,30 +34,40 @@
 <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
 </linearGradient>
+<linearGradient id="shineg" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.75"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="tgrad" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#D8CCFF"/><stop offset="1" stop-color="#FFFFFF"/>
+</linearGradient>
 <clipPath id="clip"><rect x="0" y="0" width="1280" height="420" rx="44"/></clipPath>
+<clipPath id="iclip"><rect x="82" y="118" width="184" height="184" rx="46"/></clipPath>
 </defs>
 <g clip-path="url(#clip)">
 <rect width="1280" height="420" fill="url(#bg)"/>
-<circle cx="160" cy="40" r="360" fill="url(#g1)"/>
-<circle cx="1110" cy="380" r="420" fill="url(#g2)"/>
-<circle cx="930" cy="10" r="280" fill="url(#g3)"/>
-<g opacity="0.5">
+<g class="blob b1"><circle cx="160" cy="40" r="360" fill="url(#g1)"/></g>
+<g class="blob b2"><circle cx="1110" cy="380" r="420" fill="url(#g2)"/></g>
+<g class="blob b3"><circle cx="930" cy="10" r="280" fill="url(#g3)"/></g>
+<g class="bob" opacity="0.5">
 <rect x="1010" y="90" width="210" height="120" rx="26" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.18"/>
 <rect x="1030" y="112" width="90" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.35"/>
 <rect x="1030" y="138" width="160" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.16"/>
 <rect x="1030" y="158" width="130" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.12"/>
+</g>
+<g class="bob2" opacity="0.5">
 <rect x="1070" y="252" width="170" height="96" rx="26" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.16"/>
 <rect x="1092" y="274" width="64" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.30"/>
 <rect x="1092" y="298" width="120" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.14"/>
 </g>
-<g>
+<g class="floaty">
 <rect x="82" y="118" width="184" height="184" rx="46" fill="url(#icon)"/>
 <rect x="82" y="118" width="184" height="184" rx="46" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2"/>
 <path d="M94 150 C94 132 108 122 128 122 L220 122 C236 122 246 130 250 142 C190 150 140 176 110 222 C98 204 92 178 94 150 Z" fill="url(#gloss)"/>
-<path d="M146 168 L146 250 L214 250" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M146 168 L146 250 L214 250" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M146 168 L146 250 L214 250" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#iclip)"><g class="shine"><rect x="0" y="100" width="44" height="220" fill="url(#shineg)"/></g></g>
 </g>
-<text x="318" y="212" fill="#FFFFFF" font-size="86" font-weight="700" letter-spacing="-2" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">LiquidGram</text>
+<text x="318" y="212" fill="url(#tgrad)" font-size="86" font-weight="700" letter-spacing="-2" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">LiquidGram</text>
 <text x="322" y="260" fill="#C9D4F5" font-size="26" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">Telegram-клиент на базе MawGram · LiquidGlass · MD3E по умолчанию</text>
 <g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600">
 <rect x="322" y="290" width="156" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.20"/>
