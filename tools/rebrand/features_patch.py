@@ -53,6 +53,10 @@ HIDE_NO_QUIT_SKIP = 0x3AA384A
 WORKMODE_TRAYONLY_GUARD = 0x2C7A570  # je 0x2c7a5c8 in MainWindow::workmodeUpdated (TrayOnly)
 # --- 0.9.1: updater always uses portable zip flow (never Inno setup reinstall) ---
 UPDATER_FORCE_PORTABLE_JMP = 0x2E54684  # je 0x2e546e4 (isInstalledSetup false) -> jmp always
+# --- 0.9.2: append Telegram base version to fork version text ---
+VERSION_TEXT_LEA = 0x2E594C1  # lea rbp, [rip+disp] in VersionText(): kExteraBase pointer
+VERSION_TEXT_LEA_OLD = bytes.fromhex("488d2df0a70505")
+TG_BASE_SUFFIX = " (TG 7.4.4)"
 
 LABEL_GRADIENTS_RVA = 0x7ECB020
 LABEL_LEN_SITES = (0x2F46F1E, 0x2F24B7B)  # Margy settings box, onboarding row
@@ -1019,7 +1023,7 @@ def build_style_click_stub(start: int) -> bytes:
     return bytes(b)
 
 
-def build_code_blob() -> tuple[bytes, dict[str, int]]:
+def build_code_blob(version_text: str) -> tuple[bytes, dict[str, int]]:
     blob = bytearray()
     offsets: dict[str, int] = {}
     builders = [
@@ -1058,6 +1062,12 @@ def build_code_blob() -> tuple[bytes, dict[str, int]]:
     while len(blob) < THEME_DATA_OFF:
         blob.append(0)
     blob += THEME_DATA_BYTES
+    # 0.9.2: full displayed version string for VersionText() ("0.9.2 (TG 7.4.4)")
+    while len(blob) % 8:
+        blob.append(0)
+    version_text_rva = NEW_SECTION_RVA + len(blob)
+    blob += version_text.encode("ascii") + b"\x00"
+    offsets["version_full_text"] = version_text_rva
     return bytes(blob), offsets
 
 
@@ -1101,7 +1111,13 @@ def main() -> int:
         print(f"relocating .lgcode RVA {NEW_SECTION_RVA:#x} -> {last_vend:#x} (fits after .lgdata)")
         NEW_SECTION_RVA = last_vend
 
-    blob, stubs = build_code_blob()
+    # kExteraBase is already patched to our X.Y.Z by patch.py; keep it numeric
+    # for update comparisons, and give VersionText() its own display literal.
+    base_ver = bytes(data[off(0x7EB3CB8):off(0x7EB3CB8) + 5]).decode("ascii")
+    if len(base_ver) != 5 or base_ver[1] != "." or base_ver[3] != ".":
+        raise SystemExit(f"unexpected kExteraBase {base_ver!r}")
+    version_text = base_ver + TG_BASE_SUFFIX
+    blob, stubs = build_code_blob(version_text)
     print("stubs:", {k: hex(v) for k, v in stubs.items()})
 
     # --- 1. Translucent grouped rows: call stub instead of GroupedMix ---
@@ -1321,6 +1337,15 @@ def main() -> int:
         b"\x74\x5e",
         b"\xeb\x5e",
         "updater portable flow",
+    )
+    # 0.9.2: VersionText() reads/returns "X.Y.Z (TG 7.4.4)" from our own literal
+    # (kExteraBase stays purely numeric for update comparisons).
+    ver_rva = stubs["version_full_text"]
+    patch(
+        VERSION_TEXT_LEA,
+        VERSION_TEXT_LEA_OLD,
+        b"\x48\x8d\x2d" + rel32(VERSION_TEXT_LEA + 2, ver_rva),
+        "version text tg suffix",
     )
 
     # --- Append new executable section ---

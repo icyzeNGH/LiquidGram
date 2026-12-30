@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/readme/hero-ru.svg?v=7" width="100%" alt="LiquidGram — Telegram-клиент на базе MawGram">
+<img src="docs/readme/hero-ru.svg?v=8" width="100%" alt="LiquidGram — Telegram-клиент на базе MawGram">
 
 [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-6D5DF6?style=for-the-badge)](README.md)
 [![English](https://img.shields.io/badge/English-4b515c?style=for-the-badge)](README.en.md)
@@ -80,7 +80,7 @@ LiquidGram — неофициальная Windows-сборка на базе [Ma
 - **Закрытие в трей** — крестик всегда прячет окно в трей и не завершает приложение (иконка в трее создаётся всегда), даже если в старом профиле был выбран режим без трея.
 - **Собственный автоапдейтер** — проверка и загрузка обновлений идут с релизов [`icyzeNGH/LiquidGram`](https://github.com/icyzeNGH/LiquidGram) с проверкой SHA-256 и откатом при ошибке.
 - **Разгрузка ОЗУ** — встроенный RAM-лимитер включён по умолчанию: мягкая очистка кэшей при превышении порога, без влияния на работу.
-- **Ребрендинг** — название LiquidGram, новая иконка со стеклянной буквой «L», версия `0.9.1` в ресурсах и апдейтере, фиолетовый акцент по умолчанию (`#9B72F2`).
+- **Ребрендинг** — название LiquidGram, новая иконка со стеклянной буквой «L», версия `0.9.2` в ресурсах и апдейтере, фиолетовый акцент по умолчанию (`#9B72F2`).
 
 <div align="center">
 <img src="docs/readme/hdr-download-ru.svg" width="100%" alt="Установка и загрузка">
@@ -92,8 +92,8 @@ LiquidGram — неофициальная Windows-сборка на базе [Ma
 
 | Файл | Описание |
 |---|---|
-| `LiquidGram-0.9.1-setup-x64.exe` | Установщик (Inno Setup): ставит в `%LOCALAPPDATA%\Programs\LiquidGram`, создаёт ярлыки, без прав администратора. |
-| `LiquidGram-0.9.1-portable-x64.zip` | Портативная версия. Распаковать и запустить `LiquidGram.exe`. |
+| `LiquidGram-0.9.2-setup-x64.exe` | Установщик (Inno Setup): ставит в `%LOCALAPPDATA%\Programs\LiquidGram`, создаёт ярлыки, без прав администратора. |
+| `LiquidGram-0.9.2-portable-x64.zip` | Портативная версия. Распаковать и запустить `LiquidGram.exe`. |
 
 > **В обоих архивах нет `tdata`** — данные аккаунта не входят в сборку. При первом запуске войдите в свой аккаунт; профиль создастся рядом с `LiquidGram.exe` в папке `tdata`.
 
@@ -102,7 +102,7 @@ LiquidGram — неофициальная Windows-сборка на базе [Ma
 <details>
 <summary><b>Установка и первый запуск</b></summary>
 
-1. Скачайте `LiquidGram-0.9.1-setup-x64.exe` (установщик) или `LiquidGram-0.9.1-portable-x64.zip` (портативная версия).
+1. Скачайте `LiquidGram-0.9.2-setup-x64.exe` (установщик) или `LiquidGram-0.9.2-portable-x64.zip` (портативная версия).
 2. Для портативной версии — распакуйте архив в любую папку и запустите `LiquidGram.exe`.
 3. При первом запуске войдите в аккаунт Telegram. Папка `tdata` создастся рядом с `LiquidGram.exe`.
 4. В *Настройки → Оформление* выберите стиль: **LIQUID GLASS** или **ВЫКЛ** (MD3E по умолчанию).
@@ -114,7 +114,7 @@ LiquidGram — неофициальная Windows-сборка на базе [Ma
 <details>
 <summary><b>Автообновление</b></summary>
 
-Встроенный апдейтер (`Настройки → Обновления`) проверяет `https://api.github.com/repos/icyzeNGH/LiquidGram/releases/latest` (или список релизов, если включены бета-версии), сверяет тег с версией `0.9.1` и скачивает подходящий ассет релиза:
+Встроенный апдейтер (`Настройки → Обновления`) проверяет `https://api.github.com/repos/icyzeNGH/LiquidGram/releases/latest` (или список релизов, если включены бета-версии), сверяет тег с версией `0.9.2` и скачивает подходящий ассет релиза:
 
 - для установленной версии (рядом есть `unins000.exe`) — `LiquidGram-<ver>-setup-x64.exe`;
 - для портативной — `LiquidGram-<ver>-portable-x64.zip` (распаковывается и применяется скриптом PowerShell после выхода приложения, с проверкой SHA-256, бэкапом и откатом при ошибке запуска).
@@ -178,10 +178,10 @@ LiquidGram — неофициальная Windows-сборка на базе [Ma
 Требования: Windows x64, Python 3.10+ (`pip install -r requirements.txt`), [Inno Setup 6](https://jrsoftware.org/isinfo.php) (для установщика).
 
 ```powershell
-# LiquidGram 0.9.1 из кэшированного/указанного MawGram 0.7.0
+# LiquidGram 0.9.2 из кэшированного/указанного MawGram 0.7.0
 python build/build.py --mawgram-zip C:\path\to\MawGram-portable-x64.zip
 # или скачать апстрим автоматически (--mawgram-version по умолчанию 0.7.0):
-python build/build.py --version 0.9.1 --mawgram-version 0.7.0
+python build/build.py --version 0.9.2 --mawgram-version 0.7.0
 # только портативка, без установщика:
 python build/build.py --skip-setup --mawgram-zip C:\path\to\MawGram-portable-x64.zip
 ```
@@ -195,20 +195,20 @@ python build/build.py --skip-setup --mawgram-zip C:\path\to\MawGram-portable-x64
 
 ### Обновление версии LiquidGram (без обновления апстрима)
 
-Версия LiquidGram задаётся параметром `--version` (по умолчанию `0.9.1`) и прокидывается в `patch.py`; менять константы в патчерах не нужно:
+Версия LiquidGram задаётся параметром `--version` (по умолчанию `0.9.2`) и прокидывается в `patch.py`; менять константы в патчерах не нужно:
 
 - `kExteraBase` в апдейтере (`0.7.0` → `X.Y.Z`, только версии из 5 символов вида `0.7.6`) — перезаписывается на месте;
 - строки `LiquidGram/0.7.0` и `Mozilla/5.0 LiquidGram/0.7.0` → `LiquidGram/<ver>`;
 - ресурс версии exe: `FileVersion`/`ProductVersion` = `<ver>.0`, `VS_FIXEDFILEINFO` = `<ver>.0`;
 - имена ассетов: `LiquidGram-<ver>-setup-x64.exe`, `LiquidGram-<ver>-portable-x64.zip`.
 
-Пример выпуска 0.9.1:
+Пример выпуска 0.9.2:
 
 ```powershell
-python build/build.py --version 0.9.1 --mawgram-version 0.7.0
+python build/build.py --version 0.9.2 --mawgram-version 0.7.0
 ```
 
-Затем обновите `README.md`, `build/liquidgram.iss` (дефолты) и опубликуйте релиз `v0.9.1` с собранными файлами из `dist/` и `SHA256SUMS-0.9.1.txt`.
+Затем обновите `README.md`, `build/liquidgram.iss` (дефолты) и опубликуйте релиз `v0.9.2` с собранными файлами из `dist/` и `SHA256SUMS-0.9.2.txt`.
 
 ### Обновление версии апстрима MawGram/Telegram
 
@@ -222,7 +222,7 @@ python build/build.py --version 0.9.1 --mawgram-version 0.7.0
 
 ### API-ключи Telegram
 
-Форк использует встроенные ключи (`api_id`/`api_hash`) из апстрима; собственные ключи с `my.telegram.org` можно добавить в исходники (`Maw::EffectiveApiId`/`EffectiveApiHash` в `extera/maw_api_credentials.h`), но для бинарной сборки это потребовало бы пересборки или отдельного патча строк. На 0.9.1 оставлены встроенные ключи.
+Форк использует встроенные ключи (`api_id`/`api_hash`) из апстрима; собственные ключи с `my.telegram.org` можно добавить в исходники (`Maw::EffectiveApiId`/`EffectiveApiHash` в `extera/maw_api_credentials.h`), но для бинарной сборки это потребовало бы пересборки или отдельного патча строк. На 0.9.2 оставлены встроенные ключи.
 
 ### Структура
 
