@@ -12,7 +12,7 @@
 
 </div>
 
----
+<p align="center"><img src="docs/readme/wave.svg" width="100%" alt=""></p>
 
 ## Что такое LiquidGram?
 
