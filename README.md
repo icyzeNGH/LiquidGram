@@ -1,19 +1,43 @@
+<div align="center">
+
+<img src="assets/icon/liquidgram_256.png" width="140" alt="LiquidGram">
+
 # LiquidGram
 
-Неофициальная сборка Windows-клиента **LiquidGram 0.8.1** на базе [MawGram 0.7.0](https://github.com/mawwki/MawGram) (Telegram Desktop + ExteraGram). Собирается бинарным патчингом готового портативного MawGram — без пересборки из исходников.
+**Независимая сборка Telegram-клиента на базе MawGram (Telegram Desktop + ExteraGram)**  
+Windows x64 · LiquidGlass · MD3E по умолчанию
 
-## Что внутри
+[![Версия](https://img.shields.io/github/v/release/icyzeNGH/LiquidGram?include_prereleases&style=for-the-badge&label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&labelColor=282b30&color=4b515c)](https://github.com/icyzeNGH/LiquidGram/releases/latest)
+[![Загрузки](https://img.shields.io/github/downloads/icyzeNGH/LiquidGram/total?style=for-the-badge&label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8&labelColor=282b30&color=4b515c)](https://github.com/icyzeNGH/LiquidGram/releases)
+[![Звёзды](https://img.shields.io/github/stars/icyzeNGH/LiquidGram?style=for-the-badge&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B&labelColor=282b30&color=4b515c)](https://github.com/icyzeNGH/LiquidGram/stargazers)
+[![Лицензия](https://img.shields.io/badge/%D0%9B%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-GPL--3.0-4b515c?style=for-the-badge&labelColor=282b30)](LICENSE)
 
-- **Ребрендинг**: название LiquidGram, своя иконка, версия 0.8.1 (ресурс `0.8.1.0` и версия автоапдейтера), фиолетовый акцент по умолчанию (`#9B72F2` / `9978c8`).
-- **Собственный автоапдейтер**: проверка и загрузка обновлений идут с релизов [`icyzeNGH/LiquidGram`](https://github.com/icyzeNGH/LiquidGram), ассеты выбираются по префиксу `LiquidGram-` (`LiquidGram-<ver>-setup-x64.exe` / `LiquidGram-<ver>-portable-x64.zip`), скрипт портативного обновления переименован под `LiquidGram.exe`.
+[![Скачать для Windows](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-%D0%B4%D0%BB%D1%8F%20Windows-6D5DF6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/icyzeNGH/LiquidGram/releases/latest)
+[![Все релизы](https://img.shields.io/badge/%D0%92%D1%81%D0%B5%20%D1%80%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B-4b515c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/icyzeNGH/LiquidGram/releases)
+
+</div>
+
+---
+
+## Что такое LiquidGram?
+
+LiquidGram — неофициальная Windows-сборка на базе [MawGram](https://github.com/mawwki/MawGram) 0.7.0 (Telegram Desktop + ExteraGram), собранная **бинарным патчингом** готового портативного клиента — без пересборки из исходников. Внутри: обновлённое оформление, собственная иконка и автообновление с релизов этого репозитория.
+
+## Возможности
+
+- **Стиль интерфейса** — два режима в настройках: **LIQUID GLASS** и **MD3E по умолчанию** (пункт «ВЫКЛ»). Переключатель в *Настройки → Оформление*.
+- **LiquidGlass в ленте каналов** — фон ленты из размытых обоев с тинтом (как в списке чатов), стеклянные топбар, вкладки каналов (активная пилюля), панель ввода и закреплённое сообщение. Контекстное и всплывающие меню остались стандартными.
+- **Акцент чата следует теме** — при смене темы акцент подстраивается автоматически.
 - **Полупрозрачные строки** главного меню и сгруппированных списков настроек (в покое ~24% альфы, при наведении ~36%) вместо плотных серых плашек.
 - **«Фоны профилей»** — переключатель в *Настройки MargyGram → Фоны профилей* (`margy_profile_gradients`). Когда выключен, в профилях не показываются градиенты Margy и кастомные фоны Telegram Premium (цветовые профили, коллекционные фоны, emoji-паттерны). **По умолчанию выключен.**
 - **Коты на панели ввода** отключены по умолчанию (`cats_enabled: false`).
-- **LiquidGlass в ленте каналов**: фон ленты — размытые обои с тинтом (как в списке чатов), стеклянные топбар, вкладки каналов (активная пилюля), панель ввода и закреплённое сообщение. Контекстное и всплывающие меню остались стандартными.
+- **Закрытие в трей** — крестик всегда прячет окно в трей и не завершает приложение (иконка в трее создаётся всегда), даже если в старом профиле был выбран режим без трея.
+- **Собственный автоапдейтер** — проверка и загрузка обновлений идут с релизов [`icyzeNGH/LiquidGram`](https://github.com/icyzeNGH/LiquidGram) с проверкой SHA-256 и откатом при ошибке.
+- **Ребрендинг** — название LiquidGram, новая иконка со стеклянной буквой «L», версия `0.8.1` в ресурсах и апдейтере, фиолетовый акцент по умолчанию (`#9B72F2`).
 
 ## Скачать
 
-Готовые файлы лежат в разделе [Releases](../../releases):
+Готовые файлы — в разделе [Releases](https://github.com/icyzeNGH/LiquidGram/releases/latest):
 
 | Файл | Описание |
 |---|---|
@@ -22,7 +46,22 @@
 
 > **В обоих архивах нет `tdata`** — данные аккаунта не входят в сборку. При первом запуске войдите в свой аккаунт; профиль создастся рядом с `LiquidGram.exe` в папке `tdata`.
 
-## Автообновление
+<br>
+
+<details>
+<summary><b>Установка и первый запуск</b></summary>
+
+1. Скачайте `LiquidGram-0.8.1-setup-x64.exe` (установщик) или `LiquidGram-0.8.1-portable-x64.zip` (портативная версия).
+2. Для портативной версии — распакуйте архив в любую папку и запустите `LiquidGram.exe`.
+3. При первом запуске войдите в аккаунт Telegram. Папка `tdata` создастся рядом с `LiquidGram.exe`.
+4. В *Настройки → Оформление* выберите стиль: **LIQUID GLASS** или **ВЫКЛ** (MD3E по умолчанию).
+
+**Перенос профиля:** можно скопировать папку `tdata/` из другого клиента рядом с `LiquidGram.exe` (портативная версия). Не запускайте клиент с чужой папкой `tdata`.
+
+</details>
+
+<details>
+<summary><b>Автообновление</b></summary>
 
 Встроенный апдейтер (`Настройки → Обновления`) проверяет `https://api.github.com/repos/icyzeNGH/LiquidGram/releases/latest` (или список релизов, если включены бета-версии), сверяет тег с версией `0.8.1` и скачивает подходящий ассет релиза:
 
@@ -37,7 +76,10 @@
 - `exd_update_beta` — `true`: смотреть список релизов (включая pre-release) вместо `latest`.
 - `exd_update_skip` — тег версии, которую не предлагать.
 
-## Настройки
+</details>
+
+<details>
+<summary><b>Настройки</b></summary>
 
 Конфиг Extera/Margy: `tdata\extera.json` (создаётся при первом запуске).
 
@@ -45,7 +87,38 @@
 - `cats_enabled` — коты на панели ввода (по умолчанию `false`).
 - `maw_accent_color` — акцент; при отсутствии используется фиолетовый по умолчанию.
 
-## Сборка
+</details>
+
+<details>
+<summary><b>Частые вопросы</b></summary>
+
+<details>
+<summary><b>Как переключить режим стиля?</b></summary>
+
+Откройте **Настройки → Оформление**. Доступны два режима: **LIQUID GLASS** и **ВЫКЛ** (MD3E по умолчанию). Акцент чата подстраивается под выбранную тему.
+
+</details>
+
+<details>
+<summary><b>Почему окно не закрывается, а прячется?</b></summary>
+
+Так и задумано: крестик прячет окно в трей, приложение продолжает работать. Полностью выйти можно через меню иконки в трее → «Выйти».
+
+</details>
+
+<details>
+<summary><b>Безопасны ли автообновления? Не сотрутся ли чаты и плагины?</b></summary>
+
+Перед установкой обновления клиент проверяет контрольную сумму SHA-256. Файлы клиента заменяются поверх, при этом `tdata/`, `extera.json` и пользовательские данные остаются нетронутыми.
+
+</details>
+
+</details>
+
+<br>
+
+<details>
+<summary><b>Сборка (бинарный патчинг)</b></summary>
 
 Требования: Windows x64, Python 3.10+ (`pip install -r requirements.txt`), [Inno Setup 6](https://jrsoftware.org/isinfo.php) (для установщика).
 
@@ -62,10 +135,10 @@ python build/build.py --skip-setup --mawgram-zip C:\path\to\MawGram-portable-x64
 
 1. Распаковку портативного MawGram (версия апстрима — `--mawgram-version`, по умолчанию `0.7.0`).
 2. `tools/rebrand/patch.py --version <ver> --repo <owner/repo>` — ребрендинг, редирект всех ссылок апдейтера/репозитория на `icyzeNGH/LiquidGram`, версия в ресурсе и в апдейтере, иконка, фиолетовый акцент, новая секция `.lgdata`.
-3. `tools/rebrand/features_patch.py` — фичи: прозрачность строк, хуки «Фонов профилей», дефолты `cats_enabled=false` и `margy_profile_gradients=false`, новая секция `.lgcode`.
+3. `tools/rebrand/features_patch.py` — фичи: прозрачность строк, хуки «Фонов профилей», дефолты `cats_enabled=false` и `margy_profile_gradients=false`, LiquidGlass, темы/акцент, переключатель LIQUID GLASS/ВЫКЛ, закрытие в трей, новая секция `.lgcode`.
 4. Сборку `dist/LiquidGram-<ver>-portable-x64.zip` и `dist/LiquidGram-<ver>-setup-x64.exe`.
 
-## Обновление версии LiquidGram (без обновления апстрима)
+### Обновление версии LiquidGram (без обновления апстрима)
 
 Версия LiquidGram задаётся параметром `--version` (по умолчанию `0.8.1`) и прокидывается в `patch.py`; менять константы в патчерах не нужно:
 
@@ -82,7 +155,7 @@ python build/build.py --version 0.8.1 --mawgram-version 0.7.0
 
 Затем обновите `README.md`, `build/liquidgram.iss` (дефолты) и опубликуйте релиз `v0.8.1` с собранными файлами из `dist/` и `SHA256SUMS-0.8.1.txt`.
 
-## Обновление версии апстрима MawGram/Telegram
+### Обновление версии апстрима MawGram/Telegram
 
 Патчи в `tools/rebrand/*.py` — бинарные и привязаны к конкретным RVA/байтам MawGram 0.7.0 (и его строковым таблицам `tools/rebrand/*.json`). При обновлении апстрима нужно:
 
@@ -92,11 +165,11 @@ python build/build.py --version 0.8.1 --mawgram-version 0.7.0
 
 Патчеры проверяют исходные байты/строки перед заменой и упадут с ошибкой, если версия апстрима не подходит.
 
-## API-ключи Telegram
+### API-ключи Telegram
 
 Форк использует встроенные ключи (`api_id`/`api_hash`) из апстрима; собственные ключи с `my.telegram.org` можно добавить в исходники (`Maw::EffectiveApiId`/`EffectiveApiHash` в `extera/maw_api_credentials.h`), но для бинарной сборки это потребовало бы пересборки или отдельного патча строк. На 0.8.1 оставлены встроенные ключи.
 
-## Структура
+### Структура
 
 ```
 assets/icon/              иконки LiquidGram (ico + png)
@@ -108,10 +181,16 @@ tools/rebrand/features_patch.py   фичи (секция .lgcode + патчи)
 tools/rebrand/*.json              таблицы RVA/литералов для patch.py (0.7.0)
 ```
 
-## Бэкапы и откат
+### Бэкапы и откат
 
 - Для отката к версии до фич используйте оригинальный `MawGram-portable-x64.zip` (апстрим) или резервные копии, которые не входят в репозиторий.
 
+</details>
+
+<br>
+
 ## Благодарности и лицензия
 
-Проект основан на [MawGram](https://github.com/mawwki/MawGram) (GPL-3.0) и [Telegram Desktop](https://github.com/telegramdesktop/tdesktop). Распространяется под GPL-3.0; исходники апстрима и скрипты патчинга доступны в этом репозитории.
+Проект основан на [MawGram](https://github.com/mawwki/MawGram) (GPL-3.0) и [Telegram Desktop](https://github.com/telegramdesktop/tdesktop). Спасибо [exteraGram](https://github.com/exteraSquad/exteraGram) за функции и формат плагинов.
+
+Распространяется под [GPL-3.0](LICENSE); исходники апстрима и скрипты патчинга доступны в этом репозитории.
