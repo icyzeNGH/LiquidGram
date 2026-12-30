@@ -2,10 +2,10 @@
 ; Built by build/build.py which passes AppVersion, SourceDir, OutputDir, RepoRoot.
 
 #ifndef AppVersion
-  #define AppVersion "0.8.1"
+  #define AppVersion "0.8.2"
 #endif
 #ifndef SourceDir
-  #define SourceDir "..\build\work\portable\LiquidGram-0.8.1-portable"
+  #define SourceDir "..\build\work\portable\LiquidGram-0.8.2-portable"
 #endif
 #ifndef OutputDir
   #define OutputDir "..\dist"
