@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/readme/hero-ru.svg" width="100%" alt="LiquidGram — Telegram-клиент на базе MawGram">
+<img src="docs/readme/hero-ru.svg?v=2" width="100%" alt="LiquidGram — Telegram-клиент на базе MawGram">
 
 [![Версия](https://img.shields.io/github/v/release/icyzeNGH/LiquidGram?include_prereleases&style=for-the-badge&label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&labelColor=282b30&color=4b515c)](https://github.com/icyzeNGH/LiquidGram/releases/latest)
 [![Загрузки](https://img.shields.io/github/downloads/icyzeNGH/LiquidGram/total?style=for-the-badge&label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8&labelColor=282b30&color=4b515c)](https://github.com/icyzeNGH/LiquidGram/releases)
