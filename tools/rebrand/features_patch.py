@@ -42,7 +42,6 @@ PEER_PATTERN_CALL_SITE = 0x25D50FF     # call PeerData::profileBackgroundEmojiId
 PEER_PATTERN_ORIG = 0x17A4DA0
 PROFILE_GRADIENTS_ENABLED = 0x2F504B0  # Maw::Margy::ProfileGradientsEnabled()
 DEFAULTS_CATS_ENABLED_IMM = 0x421664C  # bool true immediate in Defaults() for cats_enabled
-DEFAULTS_RAM_LIMITER_IMM = 0x4218300  # bool false immediate in Defaults() for maw_ram_limiter_enabled
 DEFAULTS_MARGY_GRADIENTS_IMM = 0x421860F  # bool true immediate in Defaults() for margy_profile_gradients
 
 # --- 0.8.1: close button always hides to tray ---
@@ -1141,9 +1140,6 @@ def main() -> int:
 
     # --- 3. Cats default off (compiled default true -> false) ---
     patch(DEFAULTS_CATS_ENABLED_IMM, b"\x01", b"\x00", "cats_enabled default")
-
-    # --- 8. RAM limiter on by default (0.9.0, light background memory trim) ---
-    patch(DEFAULTS_RAM_LIMITER_IMM, b"\x00", b"\x01", "ram limiter default on")
 
     # --- 2b. Profile backgrounds default off (margy_profile_gradients true -> false) ---
     patch(DEFAULTS_MARGY_GRADIENTS_IMM, b"\x01", b"\x00", "margy_profile_gradients default")
