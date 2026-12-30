@@ -1,10 +1,10 @@
 # LiquidGram
 
-Неофициальная сборка Windows-клиента **LiquidGram 0.8.0** на базе [MawGram 0.7.0](https://github.com/mawwki/MawGram) (Telegram Desktop + ExteraGram). Собирается бинарным патчингом готового портативного MawGram — без пересборки из исходников.
+Неофициальная сборка Windows-клиента **LiquidGram 0.8.1** на базе [MawGram 0.7.0](https://github.com/mawwki/MawGram) (Telegram Desktop + ExteraGram). Собирается бинарным патчингом готового портативного MawGram — без пересборки из исходников.
 
 ## Что внутри
 
-- **Ребрендинг**: название LiquidGram, своя иконка, версия 0.8.0 (ресурс `0.8.0.0` и версия автоапдейтера), фиолетовый акцент по умолчанию (`#9B72F2` / `9978c8`).
+- **Ребрендинг**: название LiquidGram, своя иконка, версия 0.8.1 (ресурс `0.8.1.0` и версия автоапдейтера), фиолетовый акцент по умолчанию (`#9B72F2` / `9978c8`).
 - **Собственный автоапдейтер**: проверка и загрузка обновлений идут с релизов [`icyzeNGH/LiquidGram`](https://github.com/icyzeNGH/LiquidGram), ассеты выбираются по префиксу `LiquidGram-` (`LiquidGram-<ver>-setup-x64.exe` / `LiquidGram-<ver>-portable-x64.zip`), скрипт портативного обновления переименован под `LiquidGram.exe`.
 - **Полупрозрачные строки** главного меню и сгруппированных списков настроек (в покое ~24% альфы, при наведении ~36%) вместо плотных серых плашек.
 - **«Фоны профилей»** — переключатель в *Настройки MargyGram → Фоны профилей* (`margy_profile_gradients`). Когда выключен, в профилях не показываются градиенты Margy и кастомные фоны Telegram Premium (цветовые профили, коллекционные фоны, emoji-паттерны). **По умолчанию выключен.**
@@ -17,14 +17,14 @@
 
 | Файл | Описание |
 |---|---|
-| `LiquidGram-0.8.0-setup-x64.exe` | Установщик (Inno Setup): ставит в `%LOCALAPPDATA%\Programs\LiquidGram`, создаёт ярлыки, без прав администратора. |
-| `LiquidGram-0.8.0-portable-x64.zip` | Портативная версия. Распаковать и запустить `LiquidGram.exe`. |
+| `LiquidGram-0.8.1-setup-x64.exe` | Установщик (Inno Setup): ставит в `%LOCALAPPDATA%\Programs\LiquidGram`, создаёт ярлыки, без прав администратора. |
+| `LiquidGram-0.8.1-portable-x64.zip` | Портативная версия. Распаковать и запустить `LiquidGram.exe`. |
 
 > **В обоих архивах нет `tdata`** — данные аккаунта не входят в сборку. При первом запуске войдите в свой аккаунт; профиль создастся рядом с `LiquidGram.exe` в папке `tdata`.
 
 ## Автообновление
 
-Встроенный апдейтер (`Настройки → Обновления`) проверяет `https://api.github.com/repos/icyzeNGH/LiquidGram/releases/latest` (или список релизов, если включены бета-версии), сверяет тег с версией `0.8.0` и скачивает подходящий ассет релиза:
+Встроенный апдейтер (`Настройки → Обновления`) проверяет `https://api.github.com/repos/icyzeNGH/LiquidGram/releases/latest` (или список релизов, если включены бета-версии), сверяет тег с версией `0.8.1` и скачивает подходящий ассет релиза:
 
 - для установленной версии (рядом есть `unins000.exe`) — `LiquidGram-<ver>-setup-x64.exe`;
 - для портативной — `LiquidGram-<ver>-portable-x64.zip` (распаковывается и применяется скриптом PowerShell после выхода приложения, с проверкой SHA-256, бэкапом и откатом при ошибке запуска).
@@ -50,10 +50,10 @@
 Требования: Windows x64, Python 3.10+ (`pip install -r requirements.txt`), [Inno Setup 6](https://jrsoftware.org/isinfo.php) (для установщика).
 
 ```powershell
-# LiquidGram 0.8.0 из кэшированного/указанного MawGram 0.7.0
+# LiquidGram 0.8.1 из кэшированного/указанного MawGram 0.7.0
 python build/build.py --mawgram-zip C:\path\to\MawGram-portable-x64.zip
 # или скачать апстрим автоматически (--mawgram-version по умолчанию 0.7.0):
-python build/build.py --version 0.8.0 --mawgram-version 0.7.0
+python build/build.py --version 0.8.1 --mawgram-version 0.7.0
 # только портативка, без установщика:
 python build/build.py --skip-setup --mawgram-zip C:\path\to\MawGram-portable-x64.zip
 ```
@@ -67,20 +67,20 @@ python build/build.py --skip-setup --mawgram-zip C:\path\to\MawGram-portable-x64
 
 ## Обновление версии LiquidGram (без обновления апстрима)
 
-Версия LiquidGram задаётся параметром `--version` (по умолчанию `0.8.0`) и прокидывается в `patch.py`; менять константы в патчерах не нужно:
+Версия LiquidGram задаётся параметром `--version` (по умолчанию `0.8.1`) и прокидывается в `patch.py`; менять константы в патчерах не нужно:
 
 - `kExteraBase` в апдейтере (`0.7.0` → `X.Y.Z`, только версии из 5 символов вида `0.7.6`) — перезаписывается на месте;
 - строки `LiquidGram/0.7.0` и `Mozilla/5.0 LiquidGram/0.7.0` → `LiquidGram/<ver>`;
 - ресурс версии exe: `FileVersion`/`ProductVersion` = `<ver>.0`, `VS_FIXEDFILEINFO` = `<ver>.0`;
 - имена ассетов: `LiquidGram-<ver>-setup-x64.exe`, `LiquidGram-<ver>-portable-x64.zip`.
 
-Пример выпуска 0.8.0:
+Пример выпуска 0.8.1:
 
 ```powershell
-python build/build.py --version 0.8.0 --mawgram-version 0.7.0
+python build/build.py --version 0.8.1 --mawgram-version 0.7.0
 ```
 
-Затем обновите `README.md`, `build/liquidgram.iss` (дефолты) и опубликуйте релиз `v0.8.0` с собранными файлами из `dist/` и `SHA256SUMS-0.8.0.txt`.
+Затем обновите `README.md`, `build/liquidgram.iss` (дефолты) и опубликуйте релиз `v0.8.1` с собранными файлами из `dist/` и `SHA256SUMS-0.8.1.txt`.
 
 ## Обновление версии апстрима MawGram/Telegram
 
@@ -94,7 +94,7 @@ python build/build.py --version 0.8.0 --mawgram-version 0.7.0
 
 ## API-ключи Telegram
 
-Форк использует встроенные ключи (`api_id`/`api_hash`) из апстрима; собственные ключи с `my.telegram.org` можно добавить в исходники (`Maw::EffectiveApiId`/`EffectiveApiHash` в `extera/maw_api_credentials.h`), но для бинарной сборки это потребовало бы пересборки или отдельного патча строк. На 0.8.0 оставлены встроенные ключи.
+Форк использует встроенные ключи (`api_id`/`api_hash`) из апстрима; собственные ключи с `my.telegram.org` можно добавить в исходники (`Maw::EffectiveApiId`/`EffectiveApiHash` в `extera/maw_api_credentials.h`), но для бинарной сборки это потребовало бы пересборки или отдельного патча строк. На 0.8.1 оставлены встроенные ключи.
 
 ## Структура
 

@@ -44,6 +44,11 @@ PROFILE_GRADIENTS_ENABLED = 0x2F504B0  # Maw::Margy::ProfileGradientsEnabled()
 DEFAULTS_CATS_ENABLED_IMM = 0x421664C  # bool true immediate in Defaults() for cats_enabled
 DEFAULTS_MARGY_GRADIENTS_IMM = 0x421860F  # bool true immediate in Defaults() for margy_profile_gradients
 
+# --- 0.8.1: close button always hides to tray ---
+TRAY_CREATE_GUARD = 0x3D58C1D      # je 0x3d58c27 in Core::Tray::create (workMode == WindowOnly)
+HIDE_NO_QUIT_GUARD = 0x3AA3616     # jne 0x3aa384a in Window::MainWindow::hideNoQuit
+HIDE_NO_QUIT_SKIP = 0x3AA384A
+
 LABEL_GRADIENTS_RVA = 0x7ECB020
 LABEL_LEN_SITES = (0x2F46F1E, 0x2F24B7B)  # Margy settings box, onboarding row
 
@@ -1282,6 +1287,17 @@ def main() -> int:
                 except Exception:
                     continue
                 patch(rva, needle, repl, "rename LIQUID GLASS")
+
+    # --- 7d. Close button always hides to tray (0.8.1) ---
+    # Tray::create: drop "workMode == WindowOnly" guard -> always create tray icon.
+    patch(TRAY_CREATE_GUARD, b"\x74\x08", b"\x90\x90", "tray create always")
+    # MainWindow::hideNoQuit: drop workMode check -> always try minimizeToTray.
+    patch(
+        HIDE_NO_QUIT_GUARD,
+        b"\x0f\x85\x2e\x02\x00\x00",
+        b"\x90" * 6,
+        "close always to tray",
+    )
 
     # --- Append new executable section ---
     raw_off = align_up(len(data), pe.OPTIONAL_HEADER.FileAlignment)
