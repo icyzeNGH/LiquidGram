@@ -51,6 +51,8 @@ HIDE_NO_QUIT_GUARD = 0x3AA3616     # jne 0x3aa384a in Window::MainWindow::hideNo
 HIDE_NO_QUIT_SKIP = 0x3AA384A
 # --- 0.8.3: window always stays on the taskbar (TrayOnly no longer hides it) ---
 WORKMODE_TRAYONLY_GUARD = 0x2C7A570  # je 0x2c7a5c8 in MainWindow::workmodeUpdated (TrayOnly)
+# --- 0.9.1: updater always uses portable zip flow (never Inno setup reinstall) ---
+UPDATER_FORCE_PORTABLE_JMP = 0x2E54684  # je 0x2e546e4 (isInstalledSetup false) -> jmp always
 
 LABEL_GRADIENTS_RVA = 0x7ECB020
 LABEL_LEN_SITES = (0x2F46F1E, 0x2F24B7B)  # Margy settings box, onboarding row
@@ -1311,6 +1313,14 @@ def main() -> int:
         b"\x74\x56",
         b"\x90\x90",
         "taskbar always visible",
+    )
+    # Updater Apply(): skip the "unins000.exe exists => run setup installer" branch
+    # so updates always use the portable zip flow (proper relaunch + rollback).
+    patch(
+        UPDATER_FORCE_PORTABLE_JMP,
+        b"\x74\x5e",
+        b"\xeb\x5e",
+        "updater portable flow",
     )
 
     # --- Append new executable section ---
