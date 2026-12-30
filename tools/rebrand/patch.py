@@ -2,7 +2,7 @@
 """Rebrand the portable MawGram exe into LiquidGram.exe (no compilation).
 
 The patch is tied to the upstream MawGram build (currently 0.7.0).  The
-LiquidGram version (default 0.7.7) and the GitHub repository used by the
+LiquidGram version (default 0.8.0) and the GitHub repository used by the
 built-in updater (default icyzeNGH/LiquidGram) are configurable so future
 LiquidGram releases can be cut without recompiling.
 """
@@ -26,8 +26,8 @@ ap.add_argument("--tools-dir", default=os.path.join(os.path.dirname(os.path.absp
 ap.add_argument("--icon-dir", default=os.path.normpath(os.path.join(
     os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets", "icon")),
     help="directory with liquidgram.ico and liquidgram_256_post7.png")
-ap.add_argument("--version", default="0.7.7",
-                help="LiquidGram version written to the updater and version resource (default 0.7.7)")
+ap.add_argument("--version", default="0.8.0",
+                help="LiquidGram version written to the updater and version resource (default 0.8.0)")
 ap.add_argument("--repo", default="icyzeNGH/LiquidGram",
                 help="GitHub owner/repo used by the built-in updater (default icyzeNGH/LiquidGram)")
 args = ap.parse_args()
@@ -147,7 +147,7 @@ def full_lit_text(l):
 
 
 # The setup-asset check in the updater looks for a literal name prefix.  Our
-# release assets are versioned (LiquidGram-0.7.7-setup-x64.exe), so accept any
+# release assets are versioned (LiquidGram-0.8.0-setup-x64.exe), so accept any
 # "LiquidGram-" prefixed .exe instead of the upstream "MawGram-setup-x64".
 SETUP_PREFIX_OLD = "MawGram-setup-x64"
 SETUP_PREFIX_NEW = "LiquidGram-"
