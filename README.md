@@ -18,6 +18,10 @@
 
 LiquidGram — неофициальная Windows-сборка на базе [MawGram](https://github.com/mawwki/MawGram) 0.7.0 (Telegram Desktop + ExteraGram), собранная **бинарным патчингом** готового портативного клиента — без пересборки из исходников. Внутри: обновлённое оформление, собственная иконка и автообновление с релизов этого репозитория.
 
+<div align="center">
+<img src="docs/readme/hdr-screens-ru.svg" width="100%" alt="Скриншоты и темы">
+</div>
+
 ## Скриншоты и темы
 
 **12 тем · клик для увеличения**
@@ -51,6 +55,10 @@ LiquidGram — неофициальная Windows-сборка на базе [Ma
 
 Акцент чата следует выбранной теме. Переключатель стиля — в *Настройки → Оформление*.
 
+<div align="center">
+<img src="docs/readme/hdr-features-ru.svg" width="100%" alt="Возможности">
+</div>
+
 ## Возможности
 
 <p align="center">
@@ -69,6 +77,10 @@ LiquidGram — неофициальная Windows-сборка на базе [Ma
 - **Закрытие в трей** — крестик всегда прячет окно в трей и не завершает приложение (иконка в трее создаётся всегда), даже если в старом профиле был выбран режим без трея.
 - **Собственный автоапдейтер** — проверка и загрузка обновлений идут с релизов [`icyzeNGH/LiquidGram`](https://github.com/icyzeNGH/LiquidGram) с проверкой SHA-256 и откатом при ошибке.
 - **Ребрендинг** — название LiquidGram, новая иконка со стеклянной буквой «L», версия `0.8.1` в ресурсах и апдейтере, фиолетовый акцент по умолчанию (`#9B72F2`).
+
+<div align="center">
+<img src="docs/readme/hdr-download-ru.svg" width="100%" alt="Установка и загрузка">
+</div>
 
 ## Скачать
 
@@ -152,6 +164,10 @@ LiquidGram — неофициальная Windows-сборка на базе [Ma
 
 <br>
 
+<div align="center">
+<img src="docs/readme/hdr-faq-ru.svg" width="100%" alt="FAQ и сборка">
+</div>
+
 <details>
 <summary><b>Сборка (бинарный патчинг)</b></summary>
 
@@ -223,6 +239,10 @@ tools/rebrand/*.json              таблицы RVA/литералов для p
 </details>
 
 <br>
+
+<div align="center">
+<img src="docs/readme/hdr-credits-ru.svg" width="100%" alt="Благодарности и лицензия">
+</div>
 
 ## Благодарности и лицензия
 
