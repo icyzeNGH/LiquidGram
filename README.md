@@ -20,20 +20,36 @@ LiquidGram — неофициальная Windows-сборка на базе [Ma
 
 ## Скриншоты и темы
 
-**4 темы · клик для увеличения**
+**12 тем · клик для увеличения**
 
 <table>
 <tr>
+<td align="center" width="50%"><a href="docs/screenshots/goluboy.png"><img src="docs/screenshots/goluboy.png" alt="Голубой"></a><br><b>Голубой</b> — Светлый лазурный</td>
 <td align="center" width="50%"><a href="docs/screenshots/siniy.png"><img src="docs/screenshots/siniy.png" alt="Синий"></a><br><b>Синий</b> — Глубокий сапфир</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/biryuzovyy.png"><img src="docs/screenshots/biryuzovyy.png" alt="Бирюзовый"></a><br><b>Бирюзовый</b> — Морская волна</td>
 <td align="center" width="50%"><a href="docs/screenshots/zelenyy.png"><img src="docs/screenshots/zelenyy.png" alt="Зелёный"></a><br><b>Зелёный</b> — Изумрудный лес</td>
 </tr>
 <tr>
+<td align="center" width="50%"><a href="docs/screenshots/rozovyy.png"><img src="docs/screenshots/rozovyy.png" alt="Розовый"></a><br><b>Розовый</b> — Бархатный неон</td>
+<td align="center" width="50%"><a href="docs/screenshots/fioletovyy.png"><img src="docs/screenshots/fioletovyy.png" alt="Фиолетовый"></a><br><b>Фиолетовый</b> — Аметист</td>
+</tr>
+<tr>
 <td align="center" width="50%"><a href="docs/screenshots/malinovyy.png"><img src="docs/screenshots/malinovyy.png" alt="Малиновый"></a><br><b>Малиновый</b> — Яркий рубин</td>
+<td align="center" width="50%"><a href="docs/screenshots/yantarnyy.png"><img src="docs/screenshots/yantarnyy.png" alt="Янтарный"></a><br><b>Янтарный</b> — Тёплое золото</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/korallovyy.png"><img src="docs/screenshots/korallovyy.png" alt="Коралловый"></a><br><b>Коралловый</b> — Тёплый закат</td>
+<td align="center" width="50%"><a href="docs/screenshots/indigo.png"><img src="docs/screenshots/indigo.png" alt="Индиго"></a><br><b>Индиго</b> — Ночной космос</td>
+</tr>
+<tr>
 <td align="center" width="50%"><a href="docs/screenshots/avrora.png"><img src="docs/screenshots/avrora.png" alt="Аврора"></a><br><b>Аврора</b> — Северное сияние</td>
+<td align="center" width="50%"><a href="docs/screenshots/kremovyy.png"><img src="docs/screenshots/kremovyy.png" alt="Кремовый"></a><br><b>Кремовый</b> — Светлая бумага</td>
 </tr>
 </table>
 
-В настройках оформления доступны и другие темы, а также акцент, следующий за выбранной темой.
+Акцент чата следует выбранной теме. Переключатель стиля — в *Настройки → Оформление*.
 
 ## Возможности
 
