@@ -23,6 +23,23 @@ Windows x64 · LiquidGlass · MD3E по умолчанию
 
 LiquidGram — неофициальная Windows-сборка на базе [MawGram](https://github.com/mawwki/MawGram) 0.7.0 (Telegram Desktop + ExteraGram), собранная **бинарным патчингом** готового портативного клиента — без пересборки из исходников. Внутри: обновлённое оформление, собственная иконка и автообновление с релизов этого репозитория.
 
+## Скриншоты и темы
+
+**4 темы · клик для увеличения**
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/siniy.png"><img src="docs/screenshots/siniy.png" alt="Синий"></a><br><b>Синий</b> — Глубокий сапфир</td>
+<td align="center" width="50%"><a href="docs/screenshots/zelenyy.png"><img src="docs/screenshots/zelenyy.png" alt="Зелёный"></a><br><b>Зелёный</b> — Изумрудный лес</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/malinovyy.png"><img src="docs/screenshots/malinovyy.png" alt="Малиновый"></a><br><b>Малиновый</b> — Яркий рубин</td>
+<td align="center" width="50%"><a href="docs/screenshots/avrora.png"><img src="docs/screenshots/avrora.png" alt="Аврора"></a><br><b>Аврора</b> — Северное сияние</td>
+</tr>
+</table>
+
+В настройках оформления доступны и другие темы, а также акцент, следующий за выбранной темой.
+
 ## Возможности
 
 - **Стиль интерфейса** — два режима в настройках: **LIQUID GLASS** и **MD3E по умолчанию** (пункт «ВЫКЛ»). Переключатель в *Настройки → Оформление*.
