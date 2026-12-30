@@ -1,11 +1,6 @@
 <div align="center">
 
-<img src="assets/icon/liquidgram_256.png" width="140" alt="LiquidGram">
-
-# LiquidGram
-
-**Независимая сборка Telegram-клиента на базе MawGram (Telegram Desktop + ExteraGram)**  
-Windows x64 · LiquidGlass · MD3E по умолчанию
+<img src="docs/readme/hero-ru.svg" width="100%" alt="LiquidGram — Telegram-клиент на базе MawGram">
 
 [![Версия](https://img.shields.io/github/v/release/icyzeNGH/LiquidGram?include_prereleases&style=for-the-badge&label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&labelColor=282b30&color=4b515c)](https://github.com/icyzeNGH/LiquidGram/releases/latest)
 [![Загрузки](https://img.shields.io/github/downloads/icyzeNGH/LiquidGram/total?style=for-the-badge&label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8&labelColor=282b30&color=4b515c)](https://github.com/icyzeNGH/LiquidGram/releases)
@@ -41,6 +36,13 @@ LiquidGram — неофициальная Windows-сборка на базе [Ma
 В настройках оформления доступны и другие темы, а также акцент, следующий за выбранной темой.
 
 ## Возможности
+
+<p align="center">
+<img src="docs/readme/card-glass.svg" width="49%" alt="LiquidGlass в ленте"> <img src="docs/readme/card-themes.svg" width="49%" alt="Темы и акцент">
+</p>
+<p align="center">
+<img src="docs/readme/card-tray.svg" width="49%" alt="Закрытие в трей"> <img src="docs/readme/card-update.svg" width="49%" alt="Автообновление">
+</p>
 
 - **Стиль интерфейса** — два режима в настройках: **LIQUID GLASS** и **MD3E по умолчанию** (пункт «ВЫКЛ»). Переключатель в *Настройки → Оформление*.
 - **LiquidGlass в ленте каналов** — фон ленты из размытых обоев с тинтом (как в списке чатов), стеклянные топбар, вкладки каналов (активная пилюля), панель ввода и закреплённое сообщение. Контекстное и всплывающие меню остались стандартными.

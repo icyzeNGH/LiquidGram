@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="LiquidGlass в ленте">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1226"/><stop offset="1" stop-color="#1A1236"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#5ED1FD" stop-opacity="0.42"/><stop offset="1" stop-color="#5ED1FD" stop-opacity="0"/></radialGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ED1FD"/><stop offset="1" stop-color="#6D5BFB"/></linearGradient>
+<clipPath id="clip"><rect x="0" y="0" width="640" height="300" rx="34"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="640" height="300" fill="url(#bg)"/>
+<circle cx="590" cy="10" r="230" fill="url(#glow)"/>
+<g transform="translate(34 34)">
+<rect x="0" y="0" width="64" height="64" rx="18" fill="url(#acc)"/>
+<rect x="0" y="0" width="64" height="64" rx="18" fill="none" stroke="#FFFFFF" stroke-opacity="0.35"/>
+<rect x="18" y="16" width="28" height="36" rx="8" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M25 24 L25 44 L36 44" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="118" y="78" fill="#FFFFFF" font-size="30" font-weight="700" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">LiquidGlass в ленте</text>
+<text x="42" y="166" fill="#C7D2EE" font-size="21" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">Стеклянные топбар, вкладки,</text>
+<text x="42" y="200" fill="#C7D2EE" font-size="21" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">панель ввода и закреп</text>
+</g>
+<rect x="1.5" y="1.5" width="637" height="297" rx="33" fill="none" stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="1.5"/>
+</svg>

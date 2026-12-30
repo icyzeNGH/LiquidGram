@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="LiquidGram">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#070B18"/><stop offset="0.55" stop-color="#100E28"/><stop offset="1" stop-color="#231046"/>
+</linearGradient>
+<radialGradient id="g1" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#5ED1FD" stop-opacity="0.55"/><stop offset="1" stop-color="#5ED1FD" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8B5CF6" stop-opacity="0.55"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+<radialGradient id="g3" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#F073B5" stop-opacity="0.35"/><stop offset="1" stop-color="#F073B5" stop-opacity="0"/></radialGradient>
+<linearGradient id="icon" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#5ED1FD"/><stop offset="0.5" stop-color="#6D5BFB"/><stop offset="1" stop-color="#9B5CFF"/>
+</linearGradient>
+<linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip"><rect x="0" y="0" width="1280" height="420" rx="44"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1280" height="420" fill="url(#bg)"/>
+<circle cx="160" cy="40" r="360" fill="url(#g1)"/>
+<circle cx="1110" cy="380" r="420" fill="url(#g2)"/>
+<circle cx="930" cy="10" r="280" fill="url(#g3)"/>
+<g opacity="0.5">
+<rect x="1010" y="90" width="210" height="120" rx="26" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<rect x="1030" y="112" width="90" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.35"/>
+<rect x="1030" y="138" width="160" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.16"/>
+<rect x="1030" y="158" width="130" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.12"/>
+<rect x="1070" y="252" width="170" height="96" rx="26" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.16"/>
+<rect x="1092" y="274" width="64" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.30"/>
+<rect x="1092" y="298" width="120" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.14"/>
+</g>
+<g>
+<rect x="82" y="118" width="184" height="184" rx="46" fill="url(#icon)"/>
+<rect x="82" y="118" width="184" height="184" rx="46" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2"/>
+<path d="M94 150 C94 132 108 122 128 122 L220 122 C236 122 246 130 250 142 C190 150 140 176 110 222 C98 204 92 178 94 150 Z" fill="url(#gloss)"/>
+<path d="M146 168 L146 250 L214 250" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M146 168 L146 250 L214 250" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="318" y="212" fill="#FFFFFF" font-size="86" font-weight="700" letter-spacing="-2" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">LiquidGram</text>
+<text x="322" y="260" fill="#C9D4F5" font-size="26" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">Telegram-клиент на базе MawGram · LiquidGlass · MD3E по умолчанию</text>
+<g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600">
+<rect x="322" y="290" width="156" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.20"/>
+<text x="400" y="317" fill="#EAF0FF" text-anchor="middle">Windows x64</text>
+<rect x="490" y="290" width="104" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.20"/>
+<text x="542" y="317" fill="#EAF0FF" text-anchor="middle">v0.8.1</text>
+<rect x="606" y="290" width="118" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.20"/>
+<text x="665" y="317" fill="#EAF0FF" text-anchor="middle">GPL-3.0</text>
+<rect x="736" y="290" width="222" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.20"/>
+<text x="847" y="317" fill="#EAF0FF" text-anchor="middle">Автообновление</text>
+</g>
+</g>
+<rect x="1.5" y="1.5" width="1277" height="417" rx="43" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+</svg>

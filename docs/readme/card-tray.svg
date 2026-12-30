@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Закрытие в трей">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1226"/><stop offset="1" stop-color="#1A1236"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3FE7B4" stop-opacity="0.42"/><stop offset="1" stop-color="#3FE7B4" stop-opacity="0"/></radialGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3FE7B4"/><stop offset="1" stop-color="#31D2C3"/></linearGradient>
+<clipPath id="clip"><rect x="0" y="0" width="640" height="300" rx="34"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="640" height="300" fill="url(#bg)"/>
+<circle cx="590" cy="10" r="230" fill="url(#glow)"/>
+<g transform="translate(34 34)">
+<rect x="0" y="0" width="64" height="64" rx="18" fill="url(#acc)"/>
+<rect x="0" y="0" width="64" height="64" rx="18" fill="none" stroke="#FFFFFF" stroke-opacity="0.35"/>
+<path d="M32 16 L32 38" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+<path d="M22 30 L32 40 L42 30" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 44 L16 48 C16 51 18 52 21 52 L43 52 C46 52 48 51 48 48 L48 44" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="118" y="78" fill="#FFFFFF" font-size="30" font-weight="700" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">Закрытие в трей</text>
+<text x="42" y="166" fill="#C7D2EE" font-size="21" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">Крестик прячет окно в трей</text>
+<text x="42" y="200" fill="#C7D2EE" font-size="21" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">и не завершает приложение</text>
+</g>
+<rect x="1.5" y="1.5" width="637" height="297" rx="33" fill="none" stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="1.5"/>
+</svg>
