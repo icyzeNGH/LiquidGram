@@ -566,6 +566,26 @@ STYLE_CLICK_RESUME = 0x2E6D63E
 STYLE_OFF_LABEL = "\u0412\u042b\u041a\u041b"  # ВЫКЛ
 
 THEME_KEY = "maw_accent_color"
+HEADING_TEXT = "\u0426\u0412\u0415\u0422\u041e\u0412\u042b\u0415 \u0422\u0415\u041c\u042b"  # ЦВЕТОВЫЕ ТЕМЫ
+ACCENT_LABEL = "\u0410\u041a\u0426\u0415\u041d\u0422\u041d\u042b\u0419 \u0426\u0412\u0415\u0422"  # АКЦЕНТНЫЙ ЦВЕТ
+ACCENT_HEX = ("#9B72F2", "#E89B82", "#D48C9E", "#7DAEA3", "#6BA3D6", "#A6979C")
+ACCENT_HEX_DEFAULT = 5
+ONB_GLASS_TEXT = "LiquidGlass"
+ONB_MD3_TEXT = "MD3E (DEFAULT)"
+# heading lambda (rpl::map in accent subtitle): hook to a constant "ЦВЕТОВЫЕ ТЕМЫ"
+HEADING_LAMBDA = 0x2E6D860
+HEADING_OLD = bytes.fromhex("48895c240848896c24104c894c24204c8944241856574156")
+QCOLOR_DIALOG_GETCOLOR = 0x6C29330
+QCOLOR_NAME = 0x6EA8500
+QSTRING_TO_UPPER = 0x7285630  # QString toUpper: rcx=out QString*, rdx=this QString*
+ACCENT_TITLE_RVA = 0x7ECE8D0  # existing UTF-16 literal "Акцентный цвет"
+ACCENT_TITLE_LEN = 13
+# onboarding style step: 2 cards (LiquidGlass / MD3E (DEFAULT))
+ONB_NAME0_LEA = 0x2F1BC46
+ONB_NAME1_LEA = 0x2F1BC62
+ONB_CARD_MLS = 0x2F1BCE2
+ONB_LOOP_CMP = 0x2F1CC61
+DEFAULTS_MAW_GLASS_IMM = 0x4217103
 # name, subtitle, hex, bg, inset, circle, pill, title, sub, dark
 THEMES = (
     ("\u0413\u043e\u043b\u0443\u0431\u043e\u0439", "\u0421\u0432\u0435\u0442\u043b\u044b\u0439 \u043b\u0430\u0437\u0443\u0440\u043d\u044b\u0439", "#5ED1FD", "0C1E2C", "132434", "5ED1FD", "63CFFD", "FFFFFF", "A7BAC1", True),
@@ -580,6 +600,8 @@ THEMES = (
     ("\u0418\u043d\u0434\u0438\u0433\u043e", "\u041d\u043e\u0447\u043d\u043e\u0439 \u043a\u043e\u0441\u043c\u043e\u0441", "#8D9BFC", "121429", "161B38", "8D9BFC", "8B97F9", "FFFFFF", "CFD1E6", True),
     ("\u0410\u0432\u0440\u043e\u0440\u0430", "\u0421\u0435\u0432\u0435\u0440\u043d\u043e\u0435 \u0441\u0438\u044f\u043d\u0438\u0435", "#3FE7B4", "091B1B", "11262B", "3FE7B4", "3EE7AE", "FFFFFF", "BBCFCE", True),
     ("\u041a\u0440\u0435\u043c\u043e\u0432\u044b\u0439", "\u0421\u0432\u0435\u0442\u043b\u0430\u044f \u0431\u0443\u043c\u0430\u0433\u0430", "#9D4C0A", "F6EFE5", "FBF8EF", "9D4C0A", "923F09", "1A1612", "5F584E", False),
+    ("\u0422\u0451\u043c\u043d\u043e-\u0444\u0438\u043e\u043b\u0435\u0442\u043e\u0432\u044b\u0439", "\u041d\u043e\u0447\u043d\u043e\u0439 \u0431\u0430\u0440\u0445\u0430\u0442", "#8B5CF6", "100823", "1A0F36", "8B5CF6", "7C3AED", "FFFFFF", "C4B5E0", True),
+    ("\u0427\u0451\u0440\u043d\u043e-\u0431\u0435\u043b\u044b\u0439", "\u041c\u043e\u043d\u043e\u0445\u0440\u043e\u043c", "#E5E5E5", "0A0A0A", "161616", "E6E6E6", "D4D4D4", "FFFFFF", "A3A3A3", True),
 )
 THEME_DATA_OFF = align_up(FUN_ABOUT_OFF + (len(FUN_ABOUT) + 1) * 2, 16)
 THEME_DBL_VALUES = (
@@ -587,6 +609,9 @@ THEME_DBL_VALUES = (
     ("60", 60.0), ("34", 34.0), ("28", 28.0), ("152", 152.0), ("14", 14.0),
     ("8", 8.0), ("70", 70.0), ("27", 27.0), ("44", 44.0), ("136", 136.0),
     ("96", 96.0), ("121", 121.0), ("18", 18.0), ("half", 0.5),
+    ("2", 2.0), ("7", 7.0), ("20", 20.0), ("15", 15.0), ("12", 12.0),
+    ("12_5", 12.5), ("1188", 1188.0), ("1240", 1240.0), ("4_5", 4.5),
+    ("1", 1.0), ("9", 9.0),
 )
 
 
@@ -623,6 +648,23 @@ def _layout_themes() -> tuple[bytes, dict]:
     # QColor16 slot written by AccentColor() when ColorizerForTheme runs
     qcolor_off = add(struct.pack("<IHHHHHH", 1, 0xFFFF, 0xA6A6, 0x9797, 0x9C9C, 0, 0), 16)
     off_label_off = add(u16s(STYLE_OFF_LABEL))
+    heading_off = add(u16s(HEADING_TEXT))
+    accent_label_off = add(u16s(ACCENT_LABEL))
+    acc_hex_offs = [add(u16s(h)) for h in ACCENT_HEX]
+    while len(buf) % 4:
+        buf.append(0)
+    acc_hex_table_off = base + len(buf)
+    for o in acc_hex_offs:
+        buf += struct.pack("<I", o)
+    acc_col_table_off = base + len(buf)
+    for h in ACCENT_HEX:
+        buf += struct.pack("<I", int(h[1:], 16))
+    while len(buf) % 4:
+        buf.append(0)
+    onb_glass_off = base + len(buf)
+    buf += ONB_GLASS_TEXT.encode("utf-8") + b"\x00"
+    onb_md3_off = base + len(buf)
+    buf += ONB_MD3_TEXT.encode("utf-8") + b"\x00"
     dbl_offs = {}
     for k, v in THEME_DBL_VALUES:
         while len(buf) % 8:
@@ -634,6 +676,12 @@ def _layout_themes() -> tuple[bytes, dict]:
         "table": table_off,
         "qcolor": qcolor_off,
         "off_label": off_label_off,
+        "heading": heading_off,
+        "accent_label": accent_label_off,
+        "acc_hex_table": acc_hex_table_off,
+        "acc_col_table": acc_col_table_off,
+        "onb_glass": onb_glass_off,
+        "onb_md3": onb_md3_off,
         "dbl": dbl_offs,
     }
 
@@ -643,6 +691,12 @@ THEME_KEY_OFF = THEME_LAYOUT["key"]
 THEME_TABLE_OFF = THEME_LAYOUT["table"]
 THEME_QCOLOR_OFF = THEME_LAYOUT["qcolor"]
 STYLE_OFF_LABEL_OFF = THEME_LAYOUT["off_label"]
+HEADING_OFF = THEME_LAYOUT["heading"]
+ACCENT_LABEL_OFF = THEME_LAYOUT["accent_label"]
+ACCENT_HEX_TABLE_OFF = THEME_LAYOUT["acc_hex_table"]
+ACCENT_COL_TABLE_OFF = THEME_LAYOUT["acc_col_table"]
+ONB_GLASS_OFF = THEME_LAYOUT["onb_glass"]
+ONB_MD3_OFF = THEME_LAYOUT["onb_md3"]
 THEME_DBL = THEME_LAYOUT["dbl"]
 STYLE_FACTOR_OFF = THEME_DBL["half"]
 
@@ -739,6 +793,16 @@ def build_theme_paint_stub(start: int) -> bytes:
         e(rsp_imm32(0x50, 1))
         e(rsp_imm32(0x5C, 0))
 
+    def set_color_rgb(r: int, g: int, b: int) -> None:
+        e(rsp_imm32(0x50, 1))
+        e(rsp_imm32(0x54, 0xFFFF | ((r * 0x101) << 16)))
+        e(rsp_imm32(0x58, (g * 0x101) | ((b * 0x101) << 16)))
+        e(rsp_imm32(0x5C, 0))
+
+    def div_dbl(xmm: int, name: str) -> None:
+        at = f.here()
+        e(b"\xF2\x0F\x5E" + bytes([0x05 | (xmm << 3)]) + struct.pack("<i", dbl(name) - (at + 8)))
+
     def pen_brush() -> None:
         e(lea_rsp(1, 0x78) + lea_rsp(2, 0x50))
         f.call(QP_SET_PEN)
@@ -799,7 +863,7 @@ def build_theme_paint_stub(start: int) -> bytes:
     f.call(WIDGET_HEIGHT)
     e(rsp_store32(0, 0x94))
     e(rsp_cmp_imm8(0x90, 64))
-    f.jcc_label(0x8C, "finish")
+    f.jcc_label(0x8C, "cleanup")
     # cardW = (W - 48) >> 1
     e(rsp_load32(0, 0x90) + b"\x83\xE8\x30\xD1\xE8")
     e(rsp_store32(0, 0x9C))
@@ -898,9 +962,162 @@ def build_theme_paint_stub(start: int) -> bytes:
     draw_text(8, 12, FONT_NORMAL_PTR, 44)
     # loop
     e(rsp_load32(0, 0xA0) + b"\xFF\xC0" + rsp_store32(0, 0xA0))
-    e(b"\x83\xF8\x0C")
+    e(b"\x83\xF8\x0E")
     f.jcc_label(0x8C, "loop")
-    f.label("finish")
+    # ===== 1.0.0 accent row =====
+    # current accent QColor -> [rsp+0x100], packed rgb -> [rsp+0xE0]
+    e(lea_rsp(1, 0x100))
+    f.call(GLASS_ACCENT_COLOR_FN)
+    e(b"\x0F\xB7\x84\x24" + struct.pack("<I", 0x106))
+    e(b"\xC1\xE8\x08\xC1\xE0\x10")
+    e(b"\x0F\xB7\x8C\x24" + struct.pack("<I", 0x108))
+    e(b"\xC1\xE9\x08\xC1\xE1\x08\x09\xC8")
+    e(b"\x0F\xB7\x8C\x24" + struct.pack("<I", 0x10A))
+    e(b"\xC1\xE9\x08\x09\xC8")
+    e(rsp_store32(0, 0xE0))
+    # small label
+    ld_dbl(0, "16")
+    e(movsd_store(0, 0x30))
+    ld_dbl(0, "1188")
+    e(movsd_store(0, 0x38))
+    e(rsp_load32(0, 0x90) + b"\x83\xE8\x20" + b"\xF2\x0F\x2A\xC0" + movsd_store(0, 0x40))
+    ld_dbl(0, "20")
+    e(movsd_store(0, 0x48))
+    f.rip_lea(2, NEW_SECTION_RVA + ACCENT_LABEL_OFF)
+    e(b"\x41\xB8" + struct.pack("<I", len(ACCENT_LABEL)))
+    e(lea_rsp(1, 0x160))
+    f.call(QSTRING_FROM_UTF16)
+    set_color_rgb(0x9A, 0x9A, 0xA6)
+    e(lea_rsp(1, 0x78) + lea_rsp(2, 0x50))
+    f.call(QP_SET_PEN)
+    at = f.here()
+    e(b"\x48\x8B\x05" + struct.pack("<i", FONT_SEMIBOLD_PTR - (at + 7)))
+    e(b"\x48\x8B\x10\x48\x85\xD2\x74\x0A")
+    e(lea_rsp(1, 0x78))
+    f.call(QP_SET_FONT)
+    e(b"\x48\xC7\x44\x24\x20\x00\x00\x00\x00")
+    e(b"\x41\xB8\x81\x00\x00\x00")
+    e(lea_rsp(1, 0x78) + lea_rsp(2, 0x30) + lea_rsp(9, 0x160))
+    f.call(QP_DRAW_TEXT)
+    e(lea_rsp(1, 0x160))
+    f.call(QSTRING_DTOR)
+    # cellW = (W-32)/7, cx = 16 + cellW/2
+    e(rsp_load32(0, 0x90) + b"\x83\xE8\x20\xF2\x0F\x2A\xC0")
+    div_dbl(0, "7")
+    e(movsd_store(0, 0xE8))
+    e(movsd_load(0, 0xE8))
+    div_dbl(0, "2")
+    add_dbl(0, "16")
+    e(movsd_store(0, 0x180))
+    e(rsp_imm32(0xE4, 0))
+    f.label("acc_loop")
+    e(rsp_load32(0, 0xE4) + b"\x83\xF8\x06")
+    f.jcc_label(0x84, "acc_custom")
+    # preset idx -> rgb + selected flag
+    e(rsp_load32(0, 0xE4))
+    f.rip_lea(1, NEW_SECTION_RVA + ACCENT_COL_TABLE_OFF)
+    e(b"\x8B\x04\x81")
+    e(rsp_store32(0, 0x18C))
+    e(b"\x33\xD2")
+    e(b"\x3B\x84\x24" + struct.pack("<I", 0xE0))
+    e(b"\x0F\x94\xC2")
+    e(rsp_store32(2, 0x188))
+    f.jmp_label("acc_draw")
+    f.label("acc_custom")
+    e(rsp_load32(0, 0xE0))
+    f.rip_lea(1, NEW_SECTION_RVA + ACCENT_COL_TABLE_OFF)
+    e(b"\xBA\x01\x00\x00\x00")
+    for k in range(6):
+        if k == 0:
+            e(b"\x3B\x01")
+        else:
+            e(b"\x3B\x41" + bytes([k * 4]))
+        f.jcc_label(0x84, "acc_cnot")
+    f.jmp_label("acc_cset")
+    f.label("acc_cnot")
+    e(b"\x31\xD2")
+    f.label("acc_cset")
+    e(rsp_store32(2, 0x188))
+    e(b"\x85\xD2")
+    f.jcc_label(0x84, "acc_cdef")
+    e(rsp_load32(0, 0xE0))
+    f.jmp_label("acc_cstore")
+    f.label("acc_cdef")
+    e(b"\xB8" + struct.pack("<I", 0x5B5B66))
+    f.label("acc_cstore")
+    e(rsp_store32(0, 0x18C))
+    f.label("acc_draw")
+    # selection ring
+    e(rsp_load32(0, 0x188) + b"\x85\xC0")
+    f.jcc_label(0x84, "acc_no_ring")
+    set_color_rgb(255, 255, 255)
+    pen_brush()
+    e(movsd_load(0, 0x180))
+    sub_dbl(0, "15")
+    e(movsd_store(0, 0x30))
+    ld_dbl(0, "1240")
+    sub_dbl(0, "15")
+    e(movsd_store(0, 0x38))
+    ld_dbl(0, "30")
+    e(movsd_store(0, 0x40) + movsd_store(0, 0x48))
+    e(lea_rsp(1, 0x78) + lea_rsp(2, 0x30))
+    f.call(QP_DRAW_ELLIPSE)
+    f.label("acc_no_ring")
+    # fill color from rgb at [rsp+0x18C]
+    e(rsp_load32(0, 0x18C))
+    e(b"\x8B\xC8\xC1\xE9\x10\x81\xE1\xFF\x00\x00\x00\x69\xC9\x01\x01\x00\x00\xC1\xE1\x10\x81\xC9\xFF\xFF\x00\x00")
+    e(rsp_store32(1, 0x54))
+    e(b"\x8B\xD0\xC1\xEA\x08\x81\xE2\xFF\x00\x00\x00\x69\xD2\x01\x01\x00\x00\x25\xFF\x00\x00\x00\x69\xC0\x01\x01\x00\x00\xC1\xE0\x10\x09\xC2")
+    e(rsp_store32(2, 0x58))
+    e(rsp_imm32(0x50, 1))
+    e(rsp_imm32(0x5C, 0))
+    pen_brush()
+    ld_dbl(1, "12")
+    e(rsp_load32(0, 0x188) + b"\x85\xC0")
+    f.jcc_label(0x84, "acc_rad_ok")
+    ld_dbl(1, "12_5")
+    f.label("acc_rad_ok")
+    e(movsd_load(0, 0x180) + b"\xF2\x0F\x5C\xC1" + movsd_store(0, 0x30))
+    ld_dbl(0, "1240")
+    e(b"\xF2\x0F\x5C\xC1" + movsd_store(0, 0x38))
+    e(b"\x0F\x28\xC1\xF2\x0F\x58\xC0" + movsd_store(0, 0x40) + movsd_store(0, 0x48))
+    e(lea_rsp(1, 0x78) + lea_rsp(2, 0x30))
+    f.call(QP_DRAW_ELLIPSE)
+    # plus on custom picker
+    e(rsp_load32(0, 0xE4) + b"\x83\xF8\x06")
+    f.jcc_label(0x85, "acc_skip_plus")
+    set_color_rgb(255, 255, 255)
+    pen_brush()
+    e(movsd_load(0, 0x180))
+    sub_dbl(0, "4_5")
+    e(movsd_store(0, 0x30))
+    ld_dbl(0, "1240")
+    sub_dbl(0, "1")
+    e(movsd_store(0, 0x38))
+    ld_dbl(0, "9")
+    e(movsd_store(0, 0x40))
+    ld_dbl(0, "2")
+    e(movsd_store(0, 0x48))
+    finish_rr("1")
+    e(movsd_load(0, 0x180))
+    sub_dbl(0, "1")
+    e(movsd_store(0, 0x30))
+    ld_dbl(0, "1240")
+    sub_dbl(0, "4_5")
+    e(movsd_store(0, 0x38))
+    ld_dbl(0, "2")
+    e(movsd_store(0, 0x40))
+    ld_dbl(0, "9")
+    e(movsd_store(0, 0x48))
+    finish_rr("1")
+    f.label("acc_skip_plus")
+    e(movsd_load(0, 0x180))
+    e(b"\xF2\x0F\x58\x84\x24" + struct.pack("<I", 0xE8))
+    e(movsd_store(0, 0x180))
+    e(rsp_load32(0, 0xE4) + b"\xFF\xC0" + rsp_store32(0, 0xE4))
+    e(rsp_load32(0, 0xE4) + b"\x83\xF8\x07")
+    f.jcc_label(0x8C, "acc_loop")
+    f.label("cleanup")
     e(lea_rsp(1, 0x78))
     f.call(QP_DTOR)
     f.label("ret1")
@@ -912,6 +1129,7 @@ def build_theme_paint_stub(start: int) -> bytes:
 def build_theme_click_stub(start: int) -> bytes:
     f = _Flow(start, 0x118)
     e = f.emit
+
     e(mov_rsp_store(1, 0x40) + mov_rsp_store(2, 0x48))
     e(b"\x66\x83\x7A\x08\x03")
     f.jcc_label(0x85, "ret0")
@@ -926,8 +1144,12 @@ def build_theme_click_stub(start: int) -> bytes:
     f.jcc_label(0x8D, "ret0")
     e(rsp_load32(1, 0x58) + b"\x83\xE9\x08")
     f.jcc_label(0x88, "ret0")
-    e(b"\x81\xF9\xFC\x03\x00\x00")
-    f.jcc_label(0x8D, "ret0")
+    e(b"\x81\xF9\xF8\x04\x00\x00")  # y-8 > 0x4F8 (strip height 0x500)
+    f.jcc_label(0x87, "ret0")
+    # y >= 1186 -> accent row
+    e(b"\x81\xBC\x24\x58\x00\x00\x00\xA2\x04\x00\x00")
+    f.jcc_label(0x83, "accent")
+    # ---- theme cards ----
     # col = (x-16 >= cardW+8)
     e(rsp_load32(2, 0x50) + b"\x83\xEA\x30\xD1\xEA")
     e(b"\x44\x8D\x42\x08\x45\x31\xC9\x44\x39\xC0\x41\x0F\x93\xC1")
@@ -957,10 +1179,10 @@ def build_theme_click_stub(start: int) -> bytes:
     f.call(QSTRING_DTOR)
     e(lea_rsp(1, 0x68))
     f.call(QSTRING_DTOR)
-    # night mode: dark for 0..10, light for 11
+    # night mode: dark for 0..12, light for 13
     f.call(IS_NIGHT_MODE)
     e(b"\x0F\xB6\xC0\x41\xBA\x01\x00\x00\x00")
-    e(rsp_cmp_imm8(0x5C, 11))
+    e(rsp_cmp_imm8(0x5C, 13))
     f.jcc_label(0x85, "dark")
     e(b"\x45\x31\xD2")
     f.label("dark")
@@ -970,6 +1192,90 @@ def build_theme_click_stub(start: int) -> bytes:
     f.call(TOGGLE_NIGHT_MODE)
     f.call(KEEP_APPLIED)
     f.jmp_label("theme_done")
+    # ---- accent swatches ----
+    f.label("accent")
+    # idx = ((x-16)*7)/(W-32), clamp [0,6]
+    e(rsp_load32(0, 0x54) + b"\x83\xE8\x10\x6B\xC0\x07")
+    e(rsp_load32(1, 0x50) + b"\x83\xE9\x20\x85\xC9")
+    f.jcc_label(0x8E, "acc_zero_idx")
+    e(b"\x31\xD2\xF7\xF1")
+    e(b"\x83\xF8\x06")
+    f.jcc_label(0x86, "acc_idx_ok")
+    e(b"\xB8\x06\x00\x00\x00")
+    f.jmp_label("acc_idx_store")
+    f.label("acc_zero_idx")
+    e(b"\x31\xC0")
+    f.label("acc_idx_ok")
+    f.label("acc_idx_store")
+    e(rsp_store32(0, 0x5C))
+    e(rsp_load32(0, 0x5C) + b"\x83\xF8\x06")
+    f.jcc_label(0x84, "acc_custom")
+    # preset: hex from table
+    e(rsp_load32(0, 0x5C))
+    f.rip_lea(1, NEW_SECTION_RVA + ACCENT_HEX_TABLE_OFF)
+    e(b"\x8B\x14\x81")
+    f.rip_lea(0, NEW_SECTION_RVA)
+    e(b"\x48\x01\xC2")
+    e(b"\x41\xB8\x07\x00\x00\x00")
+    e(lea_rsp(1, 0x80))
+    f.call(QSTRING_FROM_UTF16)
+    f.call(CORE_APP)
+    e(mov_rsp_store(0, 0x60))
+    at = f.here()
+    e(b"\x48\x8D\x15" + struct.pack("<i", (NEW_SECTION_RVA + THEME_KEY_OFF) - (at + 7)))
+    e(b"\x41\xB8\x10\x00\x00\x00")
+    e(lea_rsp(1, 0x68))
+    f.call(QSTRING_FROM_UTF16)
+    e(mov_rsp_load(1, 0x60) + lea_rsp(2, 0x68) + lea_rsp(8, 0x80))
+    f.call(SETTINGS_SET_STRING)
+    e(lea_rsp(1, 0x80))
+    f.call(QSTRING_DTOR)
+    e(lea_rsp(1, 0x68))
+    f.call(QSTRING_DTOR)
+    f.jmp_label("refresh")
+    # custom color dialog
+    f.label("acc_custom")
+    e(lea_rsp(1, 0x98))
+    f.call(GLASS_ACCENT_COLOR_FN)
+    f.rip_lea(2, ACCENT_TITLE_RVA)
+    e(b"\x41\xB8" + struct.pack("<I", ACCENT_TITLE_LEN))
+    e(lea_rsp(1, 0xB8))
+    f.call(QSTRING_FROM_UTF16)
+    e(lea_rsp(1, 0xA8))
+    e(lea_rsp(2, 0x98))
+    e(b"\x4C\x8B\x44\x24\x40\x4D\x8B\x00")  # mov r8,[rsp+0x40]; mov r8,[r8]
+    e(lea_rsp(9, 0xB8))
+    e(b"\x48\xC7\x44\x24\x20\x00\x00\x00\x00")
+    f.call(QCOLOR_DIALOG_GETCOLOR)
+    e(lea_rsp(1, 0xB8))
+    f.call(QSTRING_DTOR)
+    e(b"\x83\xBC\x24" + struct.pack("<I", 0xA8) + b"\x00")  # cmp dword [rsp+0xA8],0
+    f.jcc_label(0x84, "acc_cancel")
+    f.call(CORE_APP)
+    e(mov_rsp_store(0, 0x60))
+    # QColor::name: rcx=this QColor*, rdx=out QString*, r8d=HexRgb
+    e(lea_rsp(1, 0xA8) + lea_rsp(2, 0xD0) + b"\x45\x31\xC0")
+    f.call(QCOLOR_NAME)
+    e(lea_rsp(1, 0xE8) + lea_rsp(2, 0xD0))
+    f.call(QSTRING_TO_UPPER)
+    at = f.here()
+    e(b"\x48\x8D\x15" + struct.pack("<i", (NEW_SECTION_RVA + THEME_KEY_OFF) - (at + 7)))
+    e(b"\x41\xB8\x10\x00\x00\x00")
+    e(lea_rsp(1, 0x68))
+    f.call(QSTRING_FROM_UTF16)
+    e(mov_rsp_load(1, 0x60) + lea_rsp(2, 0x68) + lea_rsp(8, 0xE8))
+    f.call(SETTINGS_SET_STRING)
+    e(lea_rsp(1, 0xE8))
+    f.call(QSTRING_DTOR)
+    e(lea_rsp(1, 0xD0))
+    f.call(QSTRING_DTOR)
+    e(lea_rsp(1, 0x68))
+    f.call(QSTRING_DTOR)
+    f.jmp_label("refresh")
+    f.label("acc_cancel")
+    e(b"\xB8\x01\x00\x00\x00")
+    f.jmp_label("done")
+    # ---- shared refresh ----
     f.label("refresh")
     f.call(RESET_TO_DEFAULT)
     f.call(KEEP_APPLIED)
@@ -1023,6 +1329,20 @@ def build_style_click_stub(start: int) -> bytes:
     return bytes(b)
 
 
+def build_heading_stub(start: int) -> bytes:
+    # accent heading map lambda -> constant "ЦВЕТОВЫЕ ТЕМЫ" (out=r dx, label=r8, hex=r9)
+    f = _Flow(start, 0x28)
+    e = f.emit
+    e(b"\x48\x89\xD1")                      # mov rcx, rdx (out QString)
+    e(mov_rsp_store(2, 0x20))
+    f.rip_lea(2, NEW_SECTION_RVA + HEADING_OFF)
+    e(b"\x41\xB8" + struct.pack("<I", len(HEADING_TEXT)))
+    f.call(QSTRING_FROM_UTF16)
+    e(b"\x48\x8B\x44\x24\x20")
+    e(add_rsp(f.frame) + b"\xC3")
+    return f.resolve()
+
+
 def build_code_blob(version_text: str) -> tuple[bytes, dict[str, int]]:
     blob = bytearray()
     offsets: dict[str, int] = {}
@@ -1040,6 +1360,7 @@ def build_code_blob(version_text: str) -> tuple[bytes, dict[str, int]]:
         ("tabs_active", build_tabs_active_stub),
         ("theme_paint", build_theme_paint_stub),
         ("theme_click", build_theme_click_stub),
+        ("heading", build_heading_stub),
         ("colorizer", build_colorizer_stub),
         ("style_click", build_style_click_stub),
     ]
@@ -1249,8 +1570,48 @@ def main() -> int:
     patch(
         THEME_STRIP_HEIGHT,
         b"\xc7\x44\x24\x3c\x2a\x00\x00\x00",
-        b"\xc7\x44\x24\x3c\x06\x04\x00\x00",
+        b"\xc7\x44\x24\x3c\x00\x05\x00\x00",
         "swatch strip height",
+    )
+    # 1.0.0: heading "ЦВЕТОВЫЕ ТЕМЫ" (drop " · #hex" suffix)
+    patch(
+        HEADING_LAMBDA,
+        HEADING_OLD,
+        b"\xe9" + rel32(HEADING_LAMBDA, stubs["heading"]) + b"\x90" * (len(HEADING_OLD) - 5),
+        "theme heading lambda",
+    )
+    # 1.0.0: onboarding style step -> 2 cards (LiquidGlass / MD3E DEFAULT)
+    onb0 = NEW_SECTION_RVA + ONB_GLASS_OFF
+    onb1 = NEW_SECTION_RVA + ONB_MD3_OFF
+    patch(
+        ONB_NAME0_LEA,
+        bytes.fromhex("488d05fbe3fa04"),
+        b"\x48\x8d\x05" + struct.pack("<i", onb0 - (ONB_NAME0_LEA + 7)),
+        "onboarding card 0 name",
+    )
+    patch(
+        ONB_NAME1_LEA,
+        bytes.fromhex("488d052fe4fa04"),
+        b"\x48\x8d\x05" + struct.pack("<i", onb1 - (ONB_NAME1_LEA + 7)),
+        "onboarding card 1 name",
+    )
+    patch(
+        ONB_CARD_MLS,
+        bytes.fromhex("f20f591d168cce04"),
+        bytes.fromhex("0f1f840000000000"),
+        "onboarding cards full height",
+    )
+    patch(
+        ONB_LOOP_CMP,
+        bytes.fromhex("4183fe04"),
+        bytes.fromhex("4183fe02"),
+        "onboarding 2 cards",
+    )
+    patch(
+        DEFAULTS_MAW_GLASS_IMM - 4,
+        bytes.fromhex("c644242001"),
+        bytes.fromhex("c644242000"),
+        "maw_glass default off (MD3E)",
     )
 
     # --- 7b. Chat/bubble accent follows maw_accent_color (selected theme) ---

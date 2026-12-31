@@ -147,7 +147,7 @@ def make_setup(version: str, app_dir: Path, dist: Path) -> Path:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--version", default="0.9.2", help="LiquidGram version (default 0.9.2)")
+    ap.add_argument("--version", default="1.0.0", help="LiquidGram version (default 1.0.0)")
     ap.add_argument("--mawgram-version", default="0.7.0",
                     help="upstream MawGram version to download (default 0.7.0)")
     ap.add_argument("--repo", default="icyzeNGH/LiquidGram",
